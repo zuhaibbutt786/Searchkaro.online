@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T01:19:54.462118+00:00",
-  "updated_at_pkt": "2026-12-02 06:17 AM PKT",
+  "updated_at": "2026-12-03T06:21:17.610910+00:00",
+  "updated_at_pkt": "2026-12-03 11:17 AM PKT",
   "count": 500,
-  "new_in_this_run": 29,
+  "new_in_this_run": 28,
   "sources": [
     "https://trends.google.com/trending/rss?geo=PK",
     "https://trends.google.com/trending/rss?geo=IN",
@@ -11,6 +11,1116 @@
     "https://trends.google.com/trending/rss?geo=SA"
   ],
   "items": [
+    {
+      "title": "UK may need to work into 70s as population growth stalls",
+      "slug": "uk-may-need-to-work-into-70s-as-population-growth-stalls",
+      "topic": "uk ageing population retirement forecast",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Leading fiscal forecasters say a stagnant population may push retirement ages higher. The government faces pressure to adjust pension policy as life expectancy rises.",
+      "meta_description": "Top economists warn that an ageing UK population could force many Britons to stay in work until their 70s unless the nation reaches 100 million people.",
+      "keywords": [
+        "UK ageing",
+        "retirement age",
+        "population forecast",
+        "pension reform",
+        "labour market"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFTiYl0-yV7QLzok0NOwgM0snmf2mS4nkjbCI3cLRZx6bSW4TdpMrFE3GhJy8",
+      "related": [
+        {
+          "title": "Retirement in 70s may be needed unless UK population hits 100 million",
+          "url": "https://news.sky.com/story/britons-may-have-to-work-into-their-70s-top-economist-warns-13619409",
+          "source": "Sky News"
+        },
+        {
+          "title": "Britons Need to Work to Their 70s, Top Fiscal Forecaster Warns",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/britons-need-to-work-to-their-70s-top-fiscal-forecaster-warns",
+          "source": "Bloomberg.com"
+        }
+      ],
+      "word_count": 724,
+      "page": "p/uk-may-need-to-work-into-70s-as-population-growth-stalls.html"
+    },
+    {
+      "title": "Two arrested in UK on suspicion of assisting Iranian intelligence",
+      "slug": "two-arrested-in-uk-on-suspicion-of-assisting-iranian-intelligence",
+      "topic": "iran news",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Two people have been arrested in the United Kingdom on suspicion of assisting Iran's intelligence service. The move highlights ongoing efforts by UK authorities to disrupt foreign intelligence activities on British soil.",
+      "meta_description": "UK police have detained two individuals on suspicion of aiding Iran's intelligence service, marking a significant development in counter-espionage efforts.",
+      "keywords": [
+        "Iran news",
+        "UK arrests",
+        "intelligence service",
+        "counter-espionage",
+        "national security"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlxy_i_N8-lFJuNbBC3Znkn_FFJBQBvY2pcKFg-HnwhhNnsWX7CIluLktuz8o",
+      "related": [
+        {
+          "title": "Two arrested in UK on suspicion of assisting Iran",
+          "url": "https://www.bbc.com/news/articles/c3x29pkel15do",
+          "source": "BBC"
+        },
+        {
+          "title": "Two arrested on suspicion of assisting Iran's intelligence service",
+          "url": "https://news.sky.com/story/two-arrested-on-suspicion-of-assisting-iranian-intelligence-service-13619202",
+          "source": "Sky News"
+        },
+        {
+          "title": "UK police arrest two on suspicion of aiding Iranian intelligence",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uk-police-arrest-two-on-suspicion-of-aiding-iranian-intelligence",
+          "source": "Al Jazeera"
+        }
+      ],
+      "word_count": 788,
+      "page": "p/two-arrested-in-uk-on-suspicion-of-assisting-iranian-intelligence.html"
+    },
+    {
+      "title": "Trump Media Clears $900M Debt With Bitcoin Financing",
+      "slug": "trump-media-clears-900m-debt-with-bitcoin-financing",
+      "topic": "btc",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Trump Media has resolved nearly $900 million in outstanding debt through a combination of Bitcoin financing and cash reserves. The strategic move precedes a major corporate merger and involves significant exposure to cryptocurrency markets.",
+      "meta_description": "Trump Media has paid off nearly $900 million in debt using Bitcoin financing and cash. The move includes a $200 million loan backed by digital assets.",
+      "keywords": [
+        "Trump Media",
+        "Bitcoin",
+        "Debt repayment",
+        "Crypto financing",
+        "US Markets"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDqla1vdLmjd7TLZIRBiobZKgpE-gG1nmn2B2EtQACr1vNXYZHXu80Ac0dAJM",
+      "related": [
+        {
+          "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies",
+          "url": "https://www.nytimes.com/2026/12/02/business/trump-media-loans-coinbaise-blockchain.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
+          "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger",
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trump-media-pays-off-nearly-900-million-in-debt-with-bitcoin-financing-and-cash-ahead-of-merger/",
+          "source": "Forbes"
+        }
+      ],
+      "word_count": 707,
+      "page": "p/trump-media-clears-900m-debt-with-bitcoin-financing.html"
+    },
+    {
+      "title": "Treble leaves Billy Loughnane three short of history as Sir Gordon…",
+      "slug": "treble-leaves-billy-loughnane-three-short-of-history-as-sir-gordon",
+      "topic": "billy loughnane",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Coverage linked to \"billy loughnane\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "billy loughnane: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "billy loughnane",
+        "billy loughnane news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBPsLz3zVIZUfm1Szj9orBFsYqp2ajus1WDVBYgorXXRikGm9FNSE5YsF97rM",
+      "related": [
+        {
+          "title": "Treble leaves Billy Loughnane three short of history as Sir Gordon Richards' 79-year-old record comes within touching distance",
+          "url": "https://www.racingpost.com/news/reports/treble-leaves-billy-loughnane-three-short-of-history-as-sir-gordon-richards-79-year-old-record-comes-within-touching-distance-ah9Td4p7DynQ/",
+          "source": "Racing Post"
+        },
+        {
+          "title": "Billy Loughnane is three wins away from British Flat racing history after a Kempton treble - find out his other chances on the card",
+          "url": "https://www.racingpost.com/news/people/jockeys/six-more-wins-for-billy-loughnane-to-make-british-flat-racing-history-and-he-has-several-short-price-favourites-at-kempton-on-tuesday-a69pU8d9J7Gy/",
+          "source": "Racing Post"
+        },
+        {
+          "title": "Ban reduced, record in sight and an 800,000gns Godolphin future star? Billy Loughnane's topsy-turvy day ends on a high",
+          "url": "https://www.racingpost.com/news/reports/ban-reduced-record-in-sight-and-an-800000gns-godolphin-future-star-billy-loughnanes-topsy-turvy-day-ends-on-a-high-aKH609j0WzuX/",
+          "source": "Racing Post"
+        }
+      ],
+      "word_count": 363,
+      "page": "p/treble-leaves-billy-loughnane-three-short-of-history-as-sir-gordon.html"
+    },
+    {
+      "title": "Timberwolves rely on Trey Lyles as roster shifts",
+      "slug": "timberwolves-rely-on-trey-lyles-as-roster-shifts",
+      "topic": "trey lyles",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Trey Lyles is playing a pivotal role in stabilizing the Minnesota Timberwolves' frontcourt during a period of roster adjustment. Recent efficiency reports highlight his contribution as the team manages the integration of new players.",
+      "meta_description": "Trey Lyles is helping smooth the transition for teammate Joan Beringer as the Minnesota Timberwolves navigate early-season roster changes and efficiency updates",
+      "keywords": [
+        "Trey Lyles",
+        "Minnesota Timberwolves",
+        "Joan Beringer",
+        "NBA",
+        "Player Efficiency"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHfo0B6rzry11WbQ1h-OFqDt76C4I5APGK-xntwEGvEG5VafH1CzKrT4vyVmE",
+      "related": [
+        {
+          "title": "Trey Lyles is making Joan Beringer's transition to a bigger role smoother",
+          "url": "https://dunkingwithwolves.com/trey-lyles-is-making-joan-beringer-s-transition-to-a-bigger-role-smoother",
+          "source": "Dunking with Wolves"
+        },
+        {
+          "title": "Timberwolves weekly player net rating update: Dosunmu tops the chart",
+          "url": "https://www.twincities.com/2026/11/30/timberwolves-weekly-player-net-rating-update-dosunmu-tops-the-chart/",
+          "source": "Pioneer Press"
+        },
+        {
+          "title": "Timberwolves Track Player Efficiency After 21 Games",
+          "url": "https://www.limapagi.id/en/timberwolves-player-efficiency-21-games",
+          "source": "Limapagi"
+        }
+      ],
+      "word_count": 904,
+      "page": "p/timberwolves-rely-on-trey-lyles-as-roster-shifts.html"
+    },
+    {
+      "title": "Timberwolves Rally from 24-Point Hole to Edge Clippers in Thrilling Finish",
+      "slug": "timberwolves-rally-from-24-point-hole-to-edge-clippers-in-thrilling-finish",
+      "topic": "clippers vs timberwolves",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Despite missing star guard LaMelo Ball, the Timberwolves rallied from a 24‑point hole to clinch a narrow victory over the Clippers on Dec 2. The comeback has ignited betting interest across the UK.",
+      "meta_description": "On Dec 2, 2026, the Minnesota Timberwolves erased a 24‑point deficit to beat the LA Clippers, even as LaMelo Ball sat out with an ankle injury, sparking bets.",
+      "keywords": [
+        "Clippers",
+        "Timberwolves",
+        "NBA",
+        "LaMelo Ball",
+        "December 2 2026"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsv9On3qtOl60s8c0Zo92naeKIEDv4j98NzARB8CWaiVJQwzFfZ1_YfGz3BTo",
+      "related": [
+        {
+          "title": "Live: Wolves erase 24-point deficit, battling Clippers in 4th quarter",
+          "url": "https://www.startribune.com/minnesota-timberwolves-clippers-score-today-lamelo-ball-anthony-edwards-injury-ayo-dosunmnu-stats/601928132",
+          "source": "Star Tribune"
+        },
+        {
+          "title": "NBA Parlay Picks: +415 Prediction for Wednesday, December 2",
+          "url": "https://www.actionnetwork.com/nba/nba-parlay-picks-415-prediction-for-wednesday-december-2",
+          "source": "Action Network"
+        },
+        {
+          "title": "LaMelo Ball (ankle) out Wednesday vs. Clippers",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/lamelo-ball-ankle-out-wednesday-vs-clippers",
+          "source": "NBC Sports"
+        }
+      ],
+      "word_count": 984,
+      "page": "p/timberwolves-rally-from-24-point-hole-to-edge-clippers-in-thrilling-finish.html"
+    },
+    {
+      "title": "Tamil Nadu extends paddy crop insurance deadline for farmers",
+      "slug": "tamil-nadu-extends-paddy-crop-insurance-deadline-for-farmers",
+      "topic": "பயிர்",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "The Tamil Nadu government has extended the final date for paddy crop insurance enrollment, allowing 5.63 lakh farmers to secure coverage. Agriculture officials state the extension was necessary to ensure maximum participation among rice gro",
+      "meta_description": "Tamil Nadu agriculture officials confirm 5.63 lakh farmers enrolled in crop insurance after the final deadline was extended. The move aims to protect paddy grow",
+      "keywords": [
+        "crop insurance",
+        "Tamil Nadu",
+        "paddy farmers",
+        "agriculture ministry",
+        "PMFBY"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGpLsqsLDBSkemOnkL1HVJhktd1E_XPJSrtygfvkyvUMrMjSFHN0FAW1cxNQs",
+      "related": [
+        {
+          "title": "நீட்டிக்கப்பட்ட காலத்தில் 5.63 லட்சம் விவசாயிகள் பயிா்க் காப்பீடு:\nவேளாண் அமைச்சா் தகவல்",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/02/563-lakh-farmers-enroll-in-crop-insurance-during-extended-period-agriculture-minister",
+          "source": "DinaMani"
+        },
+        {
+          "title": "TN Crop Insurance| விவசாயிகளே இத பண்ணிட்டீங்களா? - இதான் லாஸ்ட்.. மிஸ் பண்ணிடாதீங்க",
+          "url": "https://www.thanthitv.com/news/breaking/farmers-have-you-done-this-yet-this-is-the-last-chance-dont-miss-out",
+          "source": "Thanthi TV"
+        },
+        {
+          "title": "நெற்பயிர்க் காப்பீட்டுக்கான கடைசி தேதி நீட்டிப்பு: 5.63 லட்சம் விவசாயிகள் பதிவு",
+          "url": "https://www.dailythanthi.com/news/tamilnadu/last-date-for-paddy-crop-insurance-extended-563-lakh-farmers-registered",
+          "source": "Daily Thanthi"
+        }
+      ],
+      "word_count": 773,
+      "page": "p/tamil-nadu-extends-paddy-crop-insurance-deadline-for-farmers.html"
+    },
+    {
+      "title": "Svitolina Details Monfils Breakup in Candid Interview",
+      "slug": "svitolina-details-monfils-breakup-in-candid-interview",
+      "topic": "elina svitolina",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Ukrainian tennis player Elina Svitolina has opened up about her relationship with Gael Monfils, sharing personal details that have drawn significant attention from fans and media outlets.",
+      "meta_description": "Tennis star Elina Svitolina has shared private details about her split with Gael Monfils, revealing emotional insights and addressing public speculation in a re",
+      "keywords": [
+        "Elina Svitolina",
+        "Gael Monfils",
+        "tennis",
+        "breakup",
+        "interview"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvnEsOB_IEfTC_04kJd6ufkfL2avGaLprCgQ3T0RIHxmNXBx6k7P_WLrLGVQA",
+      "related": [
+        {
+          "title": "He was jealous: Svitolina humiliates Monfils in explosive post-split interview",
+          "url": "https://www.indiatoday.in/sports/tennis/story/elina-svitolina-interview-gael-monfils-divorce-sabalenka-man-3052570-2026-12-03",
+          "source": "India Today"
+        },
+        {
+          "title": "“He’d Like to Win Me Back”: Elina Svitolina Shares Private Details On Gael Monfils Breakup",
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5044520009609-he-d-like-to-win-me-back-elina-svitolina-shares-private-details-on-gael-monfils-breakup",
+          "source": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "Elina Svitolina Opens Up About Love and Her Relationship with Gaël Monfils in Interview with Gordon",
+          "url": "https://112.ua/en/elina-svitolina-v-intervu-gordonu-rozpovila-pro-stosunki-z-gaelem-monfisom-i-kohanna-202118",
+          "source": "112.ua"
+        }
+      ],
+      "word_count": 818,
+      "page": "p/svitolina-details-monfils-breakup-in-candid-interview.html"
+    },
+    {
+      "title": "Spotify adds Audio Twin to 2026 Wrapped for Pakistani users",
+      "slug": "spotify-adds-audio-twin-to-2026-wrapped-for-pakistani-users",
+      "topic": "spotify wrapped audio twin",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Spotify has rolled out its Audio Twin feature as part of the 2026 Wrapped experience for Pakistani listeners. The addition arrives alongside Bad Bunny's record‑breaking 19.5 billion streams, reshaping how users discover music.",
+      "meta_description": "Spotify's Audio Twin debuts with 2026 Wrapped in Pakistan, pairing users with personalized soundtracks and highlighting Bad Bunny's record 19.5 billion streams.",
+      "keywords": [
+        "Spotify Wrapped",
+        "Audio Twin",
+        "Pakistan music streaming",
+        "Bad Bunny",
+        "2026 music stats"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "5000+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRciid2qxzAl3n4RKjHQCyRVol6XiVOMrYyCuLyDSuvIi5WEbXf8qlZMzWZ9nE",
+      "related": [
+        {
+          "title": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "source": "Spotify"
+        },
+        {
+          "title": "Bad Bunny is Spotify's most-streamed artist of the year with more than 19.5bn streams",
+          "url": "https://images.dawn.com/news/1196235/bad-bunny-is-spotifys-most-streamed-artist-of-the-year-with-more-than-195bn-streams",
+          "source": "Dawn"
+        },
+        {
+          "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+          "url": "https://www.bbc.com/news/articles/c6jrej28x8xro",
+          "source": "BBC"
+        }
+      ],
+      "word_count": 874,
+      "page": "p/spotify-adds-audio-twin-to-2026-wrapped-for-pakistani-users.html"
+    },
+    {
+      "title": "Santos FC Edge Ahead as Botafogo Confirmed Relegated in Final Round",
+      "slug": "santos-fc-edge-ahead-as-botafogo-confirmed-relegated-in-final-round",
+      "topic": "santos fc vs botafogo standings",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Santos FC secured a crucial win in the last round, moving them higher in the standings. Meanwhile, Botafogo’s loss confirmed their drop to the second division.",
+      "meta_description": "Santos FC climbs the Brasileirão table while Botafogo’s relegation is sealed after the dramatic final round, reshaping the league’s top‑six and bottom‑four batt",
+      "keywords": [
+        "Santos FC",
+        "Botafogo",
+        "Brasileirão",
+        "relegation",
+        "standings"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLw_gny3V_97Ru8wzCIXKXGyUrNm-D85-oYA-Ns7E1ZdauXVjYFSgsIqIYxUI",
+      "related": [
+        {
+          "title": "Americas Football Round Up: Final Round Madness in Brazil as Botafogo Are Relegated",
+          "url": "https://sports.yahoo.com/soccer/articles/americas-football-round-final-round-050125921.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Brasileirão Série A Run-In – Title Race, G-6 Libertadores, Z-4 Relegation & Fixtures | All Football",
+          "url": "https://m.dongqiudi.com/en/brasileirao-run-in",
+          "source": "懂球帝"
+        },
+        {
+          "title": "A Dramatic Final Day Awaits In The Brasileirão",
+          "url": "https://onefootball.com/en/news/a-dramatic-final-day-awaits-in-the-brasileirao-43879883",
+          "source": "OneFootball"
+        }
+      ],
+      "word_count": 852,
+      "page": "p/santos-fc-edge-ahead-as-botafogo-confirmed-relegated-in-final-round.html"
+    },
+    {
+      "title": "Rainy Holiday Season Tests South Africa's Outdoor Festivities",
+      "slug": "rainy-holiday-season-tests-south-africas-outdoor-festivities",
+      "topic": "weather",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Heavy rain and chilly evenings are influencing South Africa's festive season. Event planners are adjusting outdoor celebrations to keep spirits high despite the wet conditions.",
+      "meta_description": "A surge in rain and cooler temperatures across South Africa is shaping holiday celebrations, prompting organizers to adapt events as weather trends dominate sea",
+      "keywords": [
+        "weather",
+        "South Africa",
+        "holiday events",
+        "rain",
+        "festivals"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "10000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHWK29ZNisUTds-MK-fc3PDfnEnIngybHfxDy7qQAgWTPelnxmvUW5Cb7RJvs",
+      "related": [
+        {
+          "title": "Fireworks and tree lighting draw crowds as Crossroads Village marks 50 years of Christmas",
+          "url": "https://midmichigannow.com/news/local/fireworks-and-tree-lighting-draw-crowds-as-crossroads-village-marks-50-years-of-christmas",
+          "source": "WSMH"
+        },
+        {
+          "title": "Soggy weather doesn’t dampen holiday spirit at Crossroads Village",
+          "url": "https://geneseecountyview.com/articles/news/soggy-weather-doesnt-dampen-holiday-spirit-at-crossroads-village/",
+          "source": "Genesee County View"
+        },
+        {
+          "title": "Crossroads Christmas Lights Showcase",
+          "url": "https://www.crossroadstoday.com/entertainment/contests/crossroads-christmas-lights-showcase/article_f9286572-8f73-43d4-bc8d-d5bec9879746.html",
+          "source": "crossroadstoday.com"
+        }
+      ],
+      "word_count": 721,
+      "page": "p/rainy-holiday-season-tests-south-africas-outdoor-festivities.html"
+    },
+    {
+      "title": "OpenAI Expands Dots Agent, ChatGPT Reaches 100 Million Paid Users",
+      "slug": "openai-expands-dots-agent-chatgpt-reaches-100-million-paid-users",
+      "topic": "openai",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "OpenAI has begun expanding access to its new always-on agent, Dots, to a broader audience. This move coincides with ChatGPT reaching a significant milestone of 100 million paid users.",
+      "meta_description": "OpenAI is rolling out its always-on Dots agent to more users while ChatGPT hits a milestone of 100 million paid subscribers, intensifying the global AI race.",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Dots agent",
+        "AI market share",
+        "Pakistan tech"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-PM8e7_pEvVeYI6_RG-HExnA3rno9bzpixIvM9yMmnr7DJUfCkR1w2X6dSxw",
+      "related": [
+        {
+          "title": "Bringing dots to more people in ChatGPT",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "source": "OpenAI"
+        },
+        {
+          "title": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "ChatGPT hits 100 million paid users and expands its Dots agent as it battles for AI market share",
+          "url": "https://www.businessinsider.com/chatgpt-hits-100-million-paid-users-2026-12",
+          "source": "Business Insider"
+        }
+      ],
+      "word_count": 726,
+      "page": "p/openai-expands-dots-agent-chatgpt-reaches-100-million-paid-users.html"
+    },
+    {
+      "title": "Mercury's Scorpio Transit Set to Influence Five Zodiac Signs Through December",
+      "slug": "mercurys-scorpio-transit-set-to-influence-five-zodiac-signs-through-december",
+      "topic": "બુધ",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Astrologers say Mercury's shift into Scorpio will affect fortunes across several zodiac signs. The period runs from Dec 2 to Dec 22, covering the end‑year holiday season.",
+      "meta_description": "From Dec 2 to Dec 22, બુધ (Mercury) moves into Scorpio, prompting astrologers in India to forecast career and financial gains for five zodiac signs, with Capric",
+      "keywords": [
+        "Mercury transit",
+        "Scorpio",
+        "zodiac predictions",
+        "Indian astrology",
+        "December 2026"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxWbBGr9qEZipds7xPl9aA_BAeCjnAMlXe1pNQfQH9bD5zdYfn3DGiwJ4GLMU",
+      "related": [
+        {
+          "title": "બુધ બદલશે ભાગ્યરેખા!: આજથી 22 ડિસેમ્બર સુધી વૃશ્ચિકમાં રહેશે; મકર, કુંભ અને મીનને થશે મોટો લાભ, તમારી રાશિ ...",
+          "url": "https://www.divyabhaskar.co.in/dharm-darshan/news/mercury-transit-scorpio-zodiac-horoscope-astrology-prediction-2026-139852151.html",
+          "source": "Divya Bhaskar"
+        },
+        {
+          "title": "આજથી ચમકશે આ 5 રાશિનું ભાગ્ય, 21 ડિસેમ્બર સુધી બુધનું ગોચર અપાવશે ધનલાભ!",
+          "url": "https://www.gujaratsamachar.com/news/astro/Mercury-Transit-in-Scorpio-Dec-2-2026-These-5-Zodiac-Signs-Will-See-Career-and-Financial-Gains-23931102962",
+          "source": "Gujarat Samachar"
+        },
+        {
+          "title": "02 ડિસેમ્બર 2026 ના રોજ બુધવારે ગણેશજીની કૃપાથી કઈ રાશિઓને મળશે પ્રમોશન અને ધનલાભ? વાંચો આજનું ભાગ્યફળ",
+          "url": "https://tv9gujarati.com/photo-gallery/gujarati-horoscope-today-02-december-2026-daily-rashifal-predictions-for-all-12-zodiac-signs-1556215.html",
+          "source": "TV9 Gujarati"
+        }
+      ],
+      "word_count": 764,
+      "page": "p/mercurys-scorpio-transit-set-to-influence-five-zodiac-signs-through-december.html"
+    },
+    {
+      "title": "Justin Bieber's SKYLRK Audio Launches Nationwide at Target",
+      "slug": "justin-biebers-skylrk-audio-launches-nationwide-at-target",
+      "topic": "skylrk wired headphones",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "The SKYLRK Audio brand, co-founded by Justin Bieber, is expanding its retail presence across the United States. The nationwide rollout begins on December 6 with a focus on wired audio products and portable speakers.",
+      "meta_description": "Justin Bieber's SKYLRK Audio brand goes nationwide at Target on December 6, featuring wired earbuds and the DOMO speaker. The launch marks a major retail expans",
+      "keywords": [
+        "SKYLRK Audio",
+        "Justin Bieber",
+        "Target launch",
+        "wired headphones",
+        "DOMO speaker"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3tcAG4m-bbFov4K9ieBb5WEq_Ra5A-2yEocQH4aVL-p-SQbkS8z56cYpnArI",
+      "related": [
+        {
+          "title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+          "url": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+          "source": "Hypebeast"
+        },
+        {
+          "title": "Justin Bieber's SKYLRK Wired Earbuds: First Drop Looks Pink",
+          "url": "https://www.pap-magazine.com/en/article/justin-bieber-skylrk-wired-earbuds-pink-first-drop",
+          "source": "PAP Magazine"
+        },
+        {
+          "title": "SKYLRK AUDIO Goes Nationwide at Target on December 6 With the DOMO Speaker in 2 Sizes",
+          "url": "https://stupiddope.com/2026/12/skylrk-audio-goes-nationwide-at-target-on-december-6-with-the-domo-speaker-in-2-sizes/",
+          "source": "stupidDOPE"
+        }
+      ],
+      "word_count": 912,
+      "page": "p/justin-biebers-skylrk-audio-launches-nationwide-at-target.html"
+    },
+    {
+      "title": "Jamie Laing expands Candy Kittens after reality TV success",
+      "slug": "jamie-laing-expands-candy-kittens-after-reality-tv-success",
+      "topic": "jamie laing",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Jamie Laing, the former Made in Chelsea star, has expanded his confectionery venture Candy Kittens following a Graze acquisition. The move marks a significant shift from his reality TV roots to a growing business empire.",
+      "meta_description": "Jamie Laing, known from Made in Chelsea, is growing his confectionery brand Candy Kittens following a Graze acquisition, signalling a new chapter beyond reality",
+      "keywords": [
+        "Jamie Laing",
+        "Candy Kittens",
+        "Graze acquisition",
+        "Made in Chelsea",
+        "British reality TV"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI_izpY05jNwjExNIdgZ0jSAHlk9G8-xOfldwlBshA94tzY62VjYd_tWG59OA",
+      "related": [
+        {
+          "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+          "url": "https://www.bbc.com/news/articles/crlyex48927go",
+          "source": "BBC"
+        },
+        {
+          "title": "Jamie Laing Expands Candy Kittens Through Graze Acquisition",
+          "url": "https://suaragarut.id/en/jamie-laing-candy-kittens-graze-acquisition",
+          "source": "SuaraGarut.ID"
+        },
+        {
+          "title": "Jamie Laing Builds Candy Kittens After Reality TV Fame",
+          "url": "https://demokratis.co.id/en/jamie-laing-candy-kittens-business",
+          "source": "Demokratis.co.id"
+        }
+      ],
+      "word_count": 594,
+      "page": "p/jamie-laing-expands-candy-kittens-after-reality-tv-success.html"
+    },
+    {
+      "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+      "slug": "iran-war-live-houthi-missile-debris-hits-riyadh-office-tower-four-injured",
+      "topic": "iran",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Coverage linked to \"iran\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "iran: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "iran",
+        "iran news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpoqdNEF1pfXTT1RY9VdRHiWTm454x5gSs9sSAYffEMwjqSWUVlFszEvDO4Wc",
+      "related": [
+        {
+          "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Saudi Arabia Condemns Continued Houthi Attacks on Its Territory, Calls for Concrete Security Council Action",
+          "url": "https://www.spa.gov.sa/en/N2741851",
+          "source": "وكالة الأنباء السعودية"
+        },
+        {
+          "title": "Saudi Arabia Urges UN Security Council to Designate Houthis a Terrorist Group and Cut Off Arms and Funding",
+          "url": "https://sabq.org/en/article/saudi-arabia-urges-un-security-council-to-designate-houthis-a-terrorist-group",
+          "source": "صحيفة سبق الإلكترونية"
+        }
+      ],
+      "word_count": 340,
+      "page": "p/iran-war-live-houthi-missile-debris-hits-riyadh-office-tower-four-injured.html"
+    },
+    {
+      "title": "India to unveil squad for Sri Lanka ODI series in December",
+      "slug": "india-to-unveil-squad-for-sri-lanka-odi-series-in-december",
+      "topic": "श्रीलंका क्रिकेट टीम",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "India is set to reveal its lineup for the December ODI series against Sri Lanka, while questions linger over the roles of Siraj, Reddy and Jadeja. The matches follow India’s recent tour of New Zealand and could influence World Cup selection",
+      "meta_description": "India will announce its squad for the upcoming ODI series against Sri Lanka in December, with key players under scrutiny as the team prepares for a high‑stakes ",
+      "keywords": [
+        "India cricket",
+        "Sri Lanka team",
+        "ODI series",
+        "Mohammed Siraj",
+        "Ravindra Jadeja"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_JI0eihaf_zEo4lszCtRg2dFYxY4wB5rz6UYIWqxvEbXrzv01S8MI_gQAnzY",
+      "related": [
+        {
+          "title": "IND vs SL वनडे सीरीज के लिए टीम इंडिया का ऐलान होगा, इसी महीने खेले जाएंगे मुकाबले",
+          "url": "https://www.indiatv.in/sports/cricket/india-vs-sri-lanka-odi-series-team-india-squad-announce-soon-4-december-2026-12-03-1257773",
+          "source": "India TV Hindi"
+        },
+        {
+          "title": "विश्व कप नज़दीक, भारत के सामने सिराज, रेड्डी और जाडेजा को लेकर सवाल",
+          "url": "https://www.cricinfo.com/hindi/story/ind-vs-sl-odis-india-need-to-answer-questions-about-mohammed-siraj-nitish-kumar-reddy-and-ravindra-jadeja-1565392",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "न्यूजीलैंड दौरे के बाद अब श्रीलंका से भिड़ेगी टीम इंडिया, मैदान पर लौटेंगे रोहित-विराट; जानें मैच डिटेल",
+          "url": "https://navbharatlive.com/sports/cricket/team-india-next-schedule-india-vs-sri-lanka-odi-t20-series-2026-rohit-virat-rdu99",
+          "source": "Navbharat Live"
+        }
+      ],
+      "word_count": 808,
+      "page": "p/india-to-unveil-squad-for-sri-lanka-odi-series-in-december.html"
+    },
+    {
+      "title": "Hasina shifts return date, sets stage for political showdown in Bangladesh",
+      "slug": "hasina-shifts-return-date-sets-stage-for-political-showdown-in-bangladesh",
+      "topic": "शेख़ हसीना",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Former Bangladesh Prime Minister Sheikh Hasina has altered her timeline for returning to Dhaka, moving the date from December 16 to any day before December 31. The shift has intensified speculation regarding the legal and political conseque",
+      "meta_description": "Former PM Sheikh Hasina postpones her return to Bangladesh from December 16 to a date before December 31, sparking speculation about a live broadcast of her tri",
+      "keywords": [
+        "Sheikh Hasina",
+        "Bangladesh",
+        "Tarique Rahman",
+        "Political Crisis",
+        "Dhaka"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS12CbEAQkrUFoDVL3ioMzaZXZNipkzS3GLsMVfHHrRPzZI-4sa_Zn0_YMhJQg",
+      "related": [
+        {
+          "title": "शेख़ हसीना लौटीं, तो उनकी फांसी का होगा लाइव टेलीकास्ट: बांग्लादेश पीएम के सहयोगी का दावा",
+          "url": "https://www.bbc.com/hindi/articles/c6d91z9wle5qo",
+          "source": "BBC"
+        },
+        {
+          "title": "16 दिसंबर को बांग्लादेश नहीं जाएंगी पूर्व प्रधानमंत्री शेख हसीना, अब 31 दिसंबर से पहले किसी भी दिन लौट सकती हैं",
+          "url": "https://www.aajtak.in/world/story/sheikh-hasina-postpones-december-16-return-to-bangladesh-says-will-be-back-before-december-31-ntc-apdy-rptc-2712757-2026-12-03",
+          "source": "AajTak"
+        },
+        {
+          "title": "शेख हसीना ने बदला बांग्लादेश लौटने का प्लान, अब तारिक रहमान को बड़ा सरप्राइज देने की तैयारी, जानें नया खेल",
+          "url": "https://hindi.news18.com/world/south-asia-sheikh-hasina-changes-bangladesh-return-plan-new-dec-16-to-31-december-window-new-twist-for-tarique-rahman-11028641.html",
+          "source": "News18 Hindi"
+        }
+      ],
+      "word_count": 862,
+      "page": "p/hasina-shifts-return-date-sets-stage-for-political-showdown-in-bangladesh.html"
+    },
+    {
+      "title": "GTA 6 Players Locate the Karin Contender Truck in Vice City’s Outskirts",
+      "slug": "gta-6-players-locate-the-karin-contender-truck-in-vice-citys-outskirts",
+      "topic": "gta6 karin contender",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "The Karin Contender, a high‑performance truck, has been pinpointed by players in GTA 6. Guides now detail its exact spawn points and how it fits into the game’s broader vehicle roster.",
+      "meta_description": "Players of Grand Theft Auto VI discover where the Karin Contender truck can be found, offering a new option for missions and off‑road play across the US gaming ",
+      "keywords": [
+        "GTA 6",
+        "Karin Contender",
+        "truck location",
+        "gaming guide",
+        "Rockstar Games"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQFBK3RAfSixBHPSD55evW2YHkvbj5JlXPjPbvhCDVKyRhZyFH_7s-Gj6Jt8",
+      "related": [
+        {
+          "title": "Best Truck in GTA 6 – Where to Find Karin Contender",
+          "url": "https://www.vice.com/en/article/best-truck-in-gta-6-karin-contender-location/",
+          "source": "VICE"
+        },
+        {
+          "title": "Where to Find the Karin Contender in GTA 6",
+          "url": "https://www.rockpapershotgun.com/gta-6-karin-contender",
+          "source": "Rock Paper Shotgun"
+        },
+        {
+          "title": "Where to get a Karin Contender in GTA 6",
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/",
+          "source": "GamesRadar+"
+        }
+      ],
+      "word_count": 908,
+      "page": "p/gta-6-players-locate-the-karin-contender-truck-in-vice-citys-outskirts.html"
+    },
+    {
+      "title": "Four Injured in Riyadh After Houthi Rocket Fragmentation",
+      "slug": "four-injured-in-riyadh-after-houthi-rocket-fragmentation",
+      "topic": "وكالة الأنباء السعودية",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "A Houthi‑launched rocket fired toward Riyadh fragmented over a commercial building, injuring four people. The incident highlights ongoing tensions between Saudi Arabia and the Houthi movement in Yemen.",
+      "meta_description": "Four people were injured when fragments from a Houthi‑launched rocket struck a building in Riyadh, according to the Saudi Press Agency and local authorities.",
+      "keywords": [
+        "Riyadh",
+        "Houthi",
+        "rocket attack",
+        "Saudi Press Agency",
+        "civil defence"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "2000+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMj7PpddRP20iT8npT6aRDbbgjgp_7foX-meS9JK3-I4rXyaVfOvHn22iXG2Y",
+      "related": [
+        {
+          "title": "الدفاع المدني: 4 إصابات بسقوط شظايا اعتراض صاروخ أطلقه الحوثيون باتجاه الرياض",
+          "url": "https://www.alarabiya.net/saudi-today/2026/12/03/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%88%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%83%D8%B1%D9%88%D8%B2-%D8%A7%D8%B7%D9%84%D9%82%D8%AA%D9%87-%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D8%A7%D8%AA%D8%AC%D8%A7%D9%87-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
+          "source": "العربية"
+        },
+        {
+          "title": "السعودية.. الإعلان عن حصيلة المصابين بسبب سقوط الشظايا",
+          "url": "https://www.skynewsarabia.com/middle-east/1908695-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AD%D8%B5%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%B3%D9%82%D9%88%D8%B7-%D8%A7%D9%84%D8%B4%D8%B8%D8%A7%D9%8A%D8%A7",
+          "source": "سكاي نيوز عربية"
+        },
+        {
+          "title": "عام / الدفاع المدني: سقوط شظايا اعتراض وتدمير صاروخ طواف (كروز) أطلقته الميليشيا الحوثية الإرهابية باتجاه مدينة الرياض على أحد الأبراج المكتبية نتج عنه (4) إصابات",
+          "url": "https://www.spa.gov.sa/N2741990",
+          "source": "وكالة الأنباء السعودية"
+        }
+      ],
+      "word_count": 521,
+      "page": "p/four-injured-in-riyadh-after-houthi-rocket-fragmentation.html"
+    },
+    {
+      "title": "FGEHA Relocates Plots to Save Banyan Trees, Reclaims Land in Rawalpindi",
+      "slug": "fgeha-relocates-plots-to-save-banyan-trees-reclaims-land-in-rawalpindi",
+      "topic": "federal government employees housing authority (fgeha)",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "The Federal Government Employees Housing Authority has approved the relocation of three G‑14 plots to safeguard ancient banyan trees while also launching an anti‑encroachment drive in Rawalpindi that reclaimed government land. Both moves hi",
+      "meta_description": "Federal Government Employees Housing Authority (FGEHA) relocates three G‑14 plots to protect 300‑year‑old banyan trees and conducts a successful anti‑encroachme",
+      "keywords": [
+        "FGEHA",
+        "housing authority",
+        "land reclamation",
+        "environmental preservation",
+        "Rawalpindi"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQuqbYdyweFZtdYOesXc1mtcYZ5XrWnvV6CeMJDetSHoAfOLeORp7jOP8LwYNQ",
+      "related": [
+        {
+          "title": "FGEHA Board Approves Relocation of Three G-14 Plots to Save Ancient Banyan Trees",
+          "url": "https://www.urdupoint.com/en/pakistan/fgeha-relocates-three-plots-to-preserve-300-y-2301853.html",
+          "source": "UrduPoint"
+        },
+        {
+          "title": "FGEHA successfully conducts anti-encroachment operation in Rawalpindi, reclaims valuable govt land",
+          "url": "https://www.app.com.pk/national/fgeha-successfully-conducts-anti-encroachment-operation-in-rawalpindi-reclaims-valuable-govt-land/",
+          "source": "| Associated Press Of Pakistan"
+        }
+      ],
+      "word_count": 721,
+      "page": "p/fgeha-relocates-plots-to-save-banyan-trees-reclaims-land-in-rawalpindi.html"
+    },
+    {
+      "title": "England spinner Adil Rashid climbs to world No.1 in ICC T20I rankings",
+      "slug": "england-spinner-adil-rashid-climbs-to-world-no1-in-icc-t20i-rankings",
+      "topic": "adil rashid icc t20i number one",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Adil Rashid has become the joint world number one bowler in the ICC T20I rankings, sharing the top spot with Afghanistan’s Rashid Khan. The shift reflects recent performances and a reshuffle of leading pace and spin bowlers.",
+      "meta_description": "England left‑arm spinner Adil Rashid has risen to the top of the ICC T20I rankings, joining Afghanistan’s Rashid Khan at No.1 and shifting the spin hierarchy.",
+      "keywords": [
+        "Adil Rashid",
+        "ICC T20I rankings",
+        "cricket",
+        "England",
+        "Afghanistan"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWe0zf1rjL8nS6kw8kto3ziHRDYmZxVPlvYhyCjRDl7gmsa0r_GNkKm6pKovE",
+      "related": [
+        {
+          "title": "England spinner joins Afghanistan ace with No.1 T20I ranking",
+          "url": "https://www.icc-cricket.com/news/england-spinner-joins-afghanistan-ace-with-no-1-t20i-ranking",
+          "source": "ICC"
+        },
+        {
+          "title": "Jasprit Bumrah Out Of Top 3, KL Rahul Climbs Six Places In Updated ICC Rankings",
+          "url": "https://www.etvbharat.com/en/sports/updated-icc-rankings-jasprit-bumrah-out-of-top-3-kl-rahul-jump-up-to-six-places-enn26120202000",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "Which Indian batters dropped and gained places in latest Test rankings?",
+          "url": "https://inshorts.com/en/news/which-indian-batters-dropped-and-gained-places-in-latest-test-rankings--1796208888625",
+          "source": "Inshorts"
+        }
+      ],
+      "word_count": 530,
+      "page": "p/england-spinner-adil-rashid-climbs-to-world-no1-in-icc-t20i-rankings.html"
+    },
+    {
+      "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand…",
+      "slug": "cryptoquant-says-bitcoin-price-could-fall-toward-50000-if-demand",
+      "topic": "btc price",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Coverage linked to \"btc price\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "btc price: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "btc price",
+        "btc price news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQgGQmH_Q6jN9rhWQRvMP2XNSRzOObMG-2GNJcywsxfOfyZEfofmooikcJcws",
+      "related": [
+        {
+          "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
+          "url": "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531",
+          "source": "The Block"
+        },
+        {
+          "title": "$472 Billion AUM Standard Chartered’s Kendrick: The Case For A Bitcoin Bottom",
+          "url": "https://bitcoinmagazine.com/videos/472-billion-aum-standard-chartereds-kendrick-the-case-for-a-bitcoin-bottom",
+          "source": "Bitcoin Magazine"
+        },
+        {
+          "title": "BTC Looks Directionless After 7 Weeks of Losses",
+          "url": "https://www.galaxy.com/insights/research/bitcoin-bear-market-7-weekly-losses-50-week-moving-average-break-2026",
+          "source": "Galaxy"
+        }
+      ],
+      "word_count": 331,
+      "page": "p/cryptoquant-says-bitcoin-price-could-fall-toward-50000-if-demand.html"
+    },
+    {
+      "title": "Cold wave and fog blanket North India as rain alerts hit South",
+      "slug": "cold-wave-and-fog-blanket-north-india-as-rain-alerts-hit-south",
+      "topic": "मौसम",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "North India is shrouded in dense fog and a cold wave, halting trains and flights. Meanwhile, rain alerts in Tamil Nadu, Kerala and Puducherry threaten to disrupt coastal communities.",
+      "meta_description": "A sudden cold wave and dense fog have enveloped North India, while rain alerts are issued for Tamil Nadu, Kerala and Puducherry, affecting travel and daily life",
+      "keywords": [
+        "cold wave",
+        "fog",
+        "rain alerts",
+        "India weather",
+        "travel disruption"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjkTHMrf0I3fsENK3XbKFP-Kg1T2F0PwWIzgXvvPla1-7vdXcAwCoDiM1k34A",
+      "related": [
+        {
+          "title": "एमपी के 15 शहर देहरादून से ज्यादा ठंडे: हिमाचल-लद्दाख में बर्फबारी, तमिलनाडु-केरल में बारिश का अलर्ट; जानें...",
+          "url": "https://www.bhaskar.com/g/national/news/south-india-rain-alert-lucknow-train-cancellation-weather-update-139867287.html",
+          "source": "Dainik Bhaskar"
+        },
+        {
+          "title": "पश्चिमी विक्षोभ से बिगड़ने वाला है उत्तर भारत का मौसम, बर्फबारी से बढ़ेगी ठंड; 5 राज्यों में आंधी-तूफान के",
+          "url": "https://www.indiatv.in/india/national/imd-weather-forecast-heavy-rainfall-alert-in-tamil-nadu-kerala-puducherry-cold-wave-and-fog-alert-in-delhi-haryana-punjab-2026-12-03-1257776",
+          "source": "India TV Hindi"
+        },
+        {
+          "title": "कोहरे की चादर में लिपटा उत्तर भारत, दिल्ली-NCR से यूपी-पंजाब तक धुंध",
+          "url": "https://www.aajtak.in/india/news/story/india-weather-update-dense-fog-in-north-india-rain-alert-in-himalayan-states-and-south-india-ntc-apdy-dskc-2712776-2026-12-03",
+          "source": "AajTak"
+        }
+      ],
+      "word_count": 505,
+      "page": "p/cold-wave-and-fog-blanket-north-india-as-rain-alerts-hit-south.html"
+    },
+    {
+      "title": "Bitcoin rebounds above $60,000 as AI trading stalls",
+      "slug": "bitcoin-rebounds-above-60000-as-ai-trading-stalls",
+      "topic": "bitcoin",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Bitcoin surged past $60,000 following a slowdown in AI‑based trading. The move is echoed in crypto‑related stocks and raises questions about future quantum threats.",
+      "meta_description": "Bitcoin climbs past $60,000 after AI-driven trading slows, while crypto stocks mirror the bear market and investors watch quantum‑computing risks, US markets re",
+      "keywords": [
+        "bitcoin",
+        "cryptocurrency",
+        "market",
+        "AI trading",
+        "quantum computing"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW5w5SsycZ4KvjDZMo1Cve3Oe3MEHm5DrZ7oHVHOyT4yotGcWZcfnG_6xBcJg",
+      "related": [
+        {
+          "title": "Bitcoin Swings Around $60,000 as AI Trade Falters",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/bitcoin-swings-around-60-000-as-ai-trade-falters",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Crypto Stocks Track Bitcoin’s Bear Market, Not the S&P 500",
+          "url": "https://etfdb.com/coinshares-crypto-etf-hub/coinshares-channel/crypto-stocks-track-bitcoin-bear-market-not-sp-500",
+          "source": "ETF Database"
+        },
+        {
+          "title": "Bitcoin gets a respite, rallies past $60,000 as it dodges quantum threats",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-gets-respite-rallies-past-165930753.html",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "word_count": 754,
+      "page": "p/bitcoin-rebounds-above-60000-as-ai-trading-stalls.html"
+    },
+    {
+      "title": "Binance admits $6.3 billion loss after North Korean hack, fund half full",
+      "slug": "binance-admits-63-billion-loss-after-north-korean-hack-fund-half-full",
+      "topic": "crypto exchange binance",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Binance CEO Richard Teng apologized for a $6.3 billion breach attributed to a North Korean group. The incident has left the exchange's safety fund only half replenished, raising concerns for investors in India.",
+      "meta_description": "Binance has confirmed a $6.3 billion loss from a North Korean cyber‑attack, leaving its safety fund only half full and prompting caution among Indian crypto inv",
+      "keywords": [
+        "Binance",
+        "crypto breach",
+        "security fund",
+        "Bitcoin caution",
+        "India investors"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQajgZ45nDa2m7kQqPUVlUiQAVBPxOvmOW-QISqtkFOIHQMyHGFPFGexDWpOXs",
+      "related": [
+        {
+          "title": "Richard Teng apologizes for $6.3 billion Binance breach as safety fund sits half full",
+          "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+          "source": "CoinDesk"
+        },
+        {
+          "title": "The Math Held - Binance Still Lost $6.3 Billion",
+          "url": "https://www.investing.com/analysis/the-math-held--binance-still-lost-63-billion-200692594",
+          "source": "Investing.com"
+        },
+        {
+          "title": "Bitcoins: Why investors should exercise caution",
+          "url": "https://dailypioneer.com/business/bitcoins-why-investors-should-exercise-caution",
+          "source": "The Pioneer"
+        }
+      ],
+      "word_count": 736,
+      "page": "p/binance-admits-63-billion-loss-after-north-korean-hack-fund-half-full.html"
+    },
+    {
+      "title": "Amazon launches Ergo AI model amid rising AI competition",
+      "slug": "amazon-launches-ergo-ai-model-amid-rising-ai-competition",
+      "topic": "amazon ergo ai",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "Amazon has introduced Ergo, an open-weight artificial intelligence model designed for speed and cost efficiency. The move arrives as global regulators tighten oversight on AI services.",
+      "meta_description": "Amazon unveils the Ergo open-weight AI model, promising faster, cheaper training while preparing for potential regulatory pressures, a development watched close",
+      "keywords": [
+        "Amazon Ergo",
+        "AI model",
+        "open-weight",
+        "Trainium4",
+        "Pakistan tech"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRikHx_c8d02L4LnADBFvyzJjbqhKk5-0h49u8gzYM_3rkPLsHtgfiRprsaLWA",
+      "related": [
+        {
+          "title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "About Amazon"
+        },
+        {
+          "title": "Amazon releases open-weight AI model as potential China crackdown looms",
+          "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Amazon Expects Trainium4 to Deliver 10 Times the Compute of Trainium3",
+          "url": "https://www.hpcwire.com/off-the-wire/amazon-expects-trainium4-to-deliver-10-times-the-compute-of-trainium3/",
+          "source": "HPCwire"
+        }
+      ],
+      "word_count": 765,
+      "page": "p/amazon-launches-ergo-ai-model-amid-rising-ai-competition.html"
+    },
+    {
+      "title": "Al Waraq Fire Tragedy Deepens as Families Struggle to Reclaim Remains",
+      "slug": "al-waraq-fire-tragedy-deepens-as-families-struggle-to-reclaim-remains",
+      "topic": "أرملة",
+      "date": "2026-12-03",
+      "date_pkt": "2026-12-03 11:17 AM PKT",
+      "excerpt": "The aftermath of the devastating Al Waraq fire has left families in a state of shock, with reports of significant delays and errors in the handling of victims' remains. One widow received a shocking phone call shortly after burying her husb",
+      "meta_description": "Families of Al Waraq fire victims face emotional trauma as they navigate the complex process of identifying and collecting bodies from the morgue in Egypt.",
+      "keywords": [
+        "Al Waraq fire",
+        "Egypt",
+        "morgue identification",
+        "widow tragedy",
+        "disaster response"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvAqJ6wcDVeBlK25nmhCEGKr-NDFy_Iiis2CZylRgPpdxI36Mgtr4pXfAYK4Q",
+      "related": [
+        {
+          "title": "بعد دفن زوجها بلحظات.. مكالمة صادمة تفجع أرملة حريق الوراق",
+          "url": "https://www.okaz.com.sa/variety/na/2278496",
+          "source": "عكاظ"
+        },
+        {
+          "title": "كارثة استلام جثمان متوفى بحريق الوراق.. دفنوا أبوهم ناقص ساق وبعد ساعات طلبوهم لاستلامها من المشرحة",
+          "url": "https://www.alnaharegypt.com/1206932",
+          "source": "جريدة النهار المصرية"
+        },
+        {
+          "title": "«عاوزين ناخد حبيبنا».. أسرة عزمي ضحية حريق الوراق تطالب بسرعة تسلم جثمانه ودفنه",
+          "url": "https://www.almasryalyoum.com/news/details/4421557",
+          "source": "المصري اليوم"
+        }
+      ],
+      "word_count": 997,
+      "page": "p/al-waraq-fire-tragedy-deepens-as-families-struggle-to-reclaim-remains.html"
+    },
     {
       "title": "وفاة وارن بافيت.. رحيل الملياردير الأميركي وأسطورة الاستثمار عن 96 عاماً",
       "slug": "96",
@@ -18739,1106 +19849,6 @@
       ],
       "word_count": 345,
       "page": "p/see-princess-annes-rare-photos-with-peter-phillips-as-her-only-son.html"
-    },
-    {
-      "title": "Raj Shamani's 'Figuring Out' Podcast Hits 22 Million YouTube Subscribers, Surpasses Global Leaders",
-      "slug": "raj-shamanis-figuring-out-podcast-hits-22-million-youtube-subscribers-surpasses-global-lea",
-      "topic": "raj shamani",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "The Indian podcast Figuring Out has reached 22 million subscribers on YouTube, making it the platform's most‑followed show. The milestone places host Raj Shamani ahead of global names such as Joe Rogan and Steven Bartlett.",
-      "meta_description": "Indian podcaster Raj Shamani's show Figuring Out becomes the most‑subscribed YouTube podcast with 22 million followers, overtaking Joe Rogan and Steven Bartlett",
-      "keywords": [
-        "Raj Shamani",
-        "Figuring Out",
-        "YouTube podcast",
-        "digital media",
-        "Pakistan"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2q6sP1THA5Nv0KLEic0OH5qUQN_yNC0r2-A0dRpnjoR2j0nUZGJwxUp5VSqI",
-      "related": [
-        {
-          "title": "Figuring Out with Raj Shamani becomes first podcast in the world to reach 22 million YouTube subscribers",
-          "url": "https://podnews.net/press-release/raj-shamani-youtube-22",
-          "source": "Podnews"
-        },
-        {
-          "title": "Indian podcaster Raj Shamani beats Joe Rogan and Steven Bartlett to become no. 1",
-          "url": "https://americanbazaaronline.com/2026/11/14/indian-podcaster-raj-shamani-beats-joe-rogan-and-steven-bartlett-to-become-no-1-492312/",
-          "source": "The American Bazaar"
-        },
-        {
-          "title": "Raj Shamani’s Figuring Out becomes world’s most-subscribed YouTube podcast with 22 million subscribers",
-          "url": "https://www.storyboard18.com/brand-marketing/raj-shamanis-figuring-out-becomes-worlds-most-subscribed-youtube-podcast-with-22-million-subscribers-114736.htm",
-          "source": "Storyboard18"
-        }
-      ],
-      "word_count": 764,
-      "page": "p/raj-shamanis-figuring-out-podcast-hits-22-million-youtube-subscribers-surpasses-global-lea.html"
-    },
-    {
-      "title": "Qualcomm India to cut 1,000 jobs, offers 15‑month severance to some staff",
-      "slug": "qualcomm-india-to-cut-1000-jobs-offers-15month-severance-to-some-staff",
-      "topic": "qualcomm layoffs severance package",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Qualcomm has announced a significant reduction in its Indian workforce, citing global restructuring. The move has left many employees scrambling for new opportunities.",
-      "meta_description": "Qualcomm announced layoffs in India, affecting more than 1,000 employees. Some workers received a 15‑month severance package, while others faced sudden terminat",
-      "keywords": [
-        "Qualcomm layoffs",
-        "India job cuts",
-        "severance package",
-        "tech industry",
-        "employee impact"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "5000+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT56_2oAFtB39q46C_u43bAouNuNBEVfNRBrTpjfPs2ygKjvDo799jJsWRat6Q",
-      "related": [
-        {
-          "title": "'I’m getting married next week': Employee says manager confirmed layoff days before wedding, shares ordea",
-          "url": "https://timesofindia.indiatimes.com/life-style/people/im-getting-married-next-week-employee-says-manager-confirmed-layoff-days-before-wedding-shares-ordeal/articleshow/135827400.cms",
-          "source": "The Times of India"
-        },
-        {
-          "title": "IITian Who Wanted To Quit Qualcomm Gets 15 Months' Salary After Layoff: \"I Was Extremely Overjoyed\"",
-          "url": "https://www.ndtv.com/feature/iitian-who-wanted-to-quit-qualcomm-gets-15-months-salary-after-layoff-i-was-extremely-overjoyed-12329218",
-          "source": "NDTV"
-        },
-        {
-          "title": "Qualcomm India layoffs: Over 1,000 jobs at risk amid global cuts",
-          "url": "https://www.thehindu.com/business/Industry/qualcomm-india-layoffs-over-1000-jobs-at-risk-amid-global-cuts/article71689532.ece",
-          "source": "The Hindu"
-        }
-      ],
-      "word_count": 532,
-      "page": "p/qualcomm-india-to-cut-1000-jobs-offers-15month-severance-to-some-staff.html"
-    },
-    {
-      "title": "Prime Video’s cryptic message casts doubt on Panchayat season 5 release",
-      "slug": "prime-videos-cryptic-message-casts-doubt-on-panchayat-season-5-release",
-      "topic": "panchayat season 5 release date",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Fans of the popular Indian comedy series Panchayat are awaiting a confirmed release date for the fifth season. Prime Video’s cryptic announcement has sparked speculation across social media.",
-      "meta_description": "Prime Video’s recent cryptic update has left fans of the hit comedy series Panchayat uncertain about a season 5 release date, with no official confirmation yet.",
-      "keywords": [
-        "Panchayat season 5",
-        "Prime Video",
-        "OTT release",
-        "Indian comedy series",
-        "season 5 release date"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3UaZE9GjhSQdw29zwFT4ERmvqzX7_QjGdKO6zVPmkaYxhMliX41p0hD_NDSk",
-      "related": [
-        {
-          "title": "Prime Video’s cryptic message puts Panchayat season 5 in doubt",
-          "url": "https://indiantelevision.com/iworld/prime-videos-cryptic-message-puts-panchayat-season-5-in-doubt/",
-          "source": "Indian Television Dot Com"
-        },
-        {
-          "title": "Panchayat Season 5 OTT release date update: When and where to watch Jitendra Kumar, Neena Gupta's hit ser",
-          "url": "https://m.economictimes.com/magazines/panache/panchayat-season-5-ott-release-date-update-when-and-where-to-watch-jitendra-kumar-neena-guptas-hit-series-online/articleshow/135850211.cms",
-          "source": "The Economic Times"
-        },
-        {
-          "title": "Panchayat Season 5 Release Date, Cast & OTT Details | Vi",
-          "url": "https://www.myvi.in/blog/panchayat-season-5-release-date-cast-ott",
-          "source": "Vi"
-        }
-      ],
-      "word_count": 676,
-      "page": "p/prime-videos-cryptic-message-casts-doubt-on-panchayat-season-5-release.html"
-    },
-    {
-      "title": "Pokhara Avengers and Kathmandu Gurkhas Clash in Domestic T20 Action",
-      "slug": "pokhara-avengers-and-kathmandu-gurkhas-clash-in-domestic-t20-action",
-      "topic": "pokhara avengers vs kathmandu gurkhas",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "The upcoming fixture between the Pokhara Avengers and Kathmandu Gurkhas has drawn significant attention from cricket enthusiasts. This match forms part of the ongoing domestic T20 season in Nepal.",
-      "meta_description": "Search interest spikes in India as cricket fans track the Pokhara Avengers versus Kathmandu Gurkhas match, highlighting the growing reach of domestic T20 league",
-      "keywords": [
-        "Pokhara Avengers",
-        "Kathmandu Gurkhas",
-        "Domestic T20",
-        "Cricket News",
-        "Nepal Cricket"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8mN0kCHRir73n3uzJvG8-sofeGMthIo0APs94JNYtT1dz44i2b-6mVpnwJNw",
-      "related": [
-        {
-          "title": "November 28, 2026: Brisbane Heat Women vs Perth Scorchers Women Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/cricket/events/brisbane-heat-women-vs-perth-scorchers-women-nov-28-2026/",
-          "source": "Robinhood"
-        },
-        {
-          "title": "Cricket match player highlights | GUJ vs ODSA, Elite Group D, Syed Mushtaq Ali Trophy Elite 2026",
-          "url": "https://www.cricbuzz.com/player-match-highlights/164481/2/14186/bowling",
-          "source": "Cricbuzz"
-        },
-        {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/164481/player/14186/bowling?inningsId=2",
-          "source": "Cricbuzz"
-        }
-      ],
-      "word_count": 752,
-      "page": "p/pokhara-avengers-and-kathmandu-gurkhas-clash-in-domestic-t20-action.html"
-    },
-    {
-      "title": "Pakistan's Strategic Shift Toward Middle Power Status Gains Momentum",
-      "slug": "pakistans-strategic-shift-toward-middle-power-status-gains-momentum",
-      "topic": "middle power",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Pakistan is increasingly positioning itself as a middle power to navigate complex geopolitical challenges. Analysts suggest this approach could bolster its standing in South Asia and beyond.",
-      "meta_description": "Pakistan is actively pursuing middle power status to enhance its diplomatic influence. This strategic shift aims to secure regional stability and economic growt",
-      "keywords": [
-        "Pakistan",
-        "middle power",
-        "foreign policy",
-        "diplomacy",
-        "regional influence"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStJBz6GQQxAVclGaYjCpwS00jFdPbiUACZIipLiiCzr1f17XEkqkMOugsmmvU",
-      "related": [
-        {
-          "title": "Middle power aspirations",
-          "url": "https://www.dawn.com/news/2044655",
-          "source": "Dawn"
-        }
-      ],
-      "word_count": 734,
-      "page": "p/pakistans-strategic-shift-toward-middle-power-status-gains-momentum.html"
-    },
-    {
-      "title": "PS5 Pro restock tracker: Where to buy the best console for 'GTA 6'",
-      "slug": "ps5-pro-restock-tracker-where-to-buy-the-best-console-for-gta-6",
-      "topic": "gta 6 xbox",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Coverage linked to \"gta 6 xbox\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "gta 6 xbox: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "gta 6 xbox",
-        "gta 6 xbox news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1ek2-BvAS-Hq9aYvIA3c8uJuZ7glDZGeCqLGQAVxkFRisYEHCbks8N9K1BZk",
-      "related": [
-        {
-          "title": "PS5 Pro restock tracker: Where to buy the best console for 'GTA 6'",
-          "url": "https://mashable.com/tech/ps5-pro-retailers-restock-where-to-buy",
-          "source": "Mashable"
-        },
-        {
-          "title": "Sony’s new oil-slick GTA VI controller might be its best design yet",
-          "url": "https://www.usatoday.com/story/shopping/trending/drops/2026/11/12/gta-vi-limited-edition-dualsense-controller-preorder/92744886007/",
-          "source": "USA Today"
-        },
-        {
-          "title": "How to get the limited edition Grand Theft Auto 6 PlayStation 5 controller",
-          "url": "https://www.independent.co.uk/bulletin/culture/gta-6-playstation-5-controller-b3084616.html",
-          "source": "The Independent"
-        }
-      ],
-      "word_count": 342,
-      "page": "p/ps5-pro-restock-tracker-where-to-buy-the-best-console-for-gta-6.html"
-    },
-    {
-      "title": "Northeast Ohio weather: Lake-effect showers continue this weekend",
-      "slug": "northeast-ohio-weather-lake-effect-showers-continue-this-weekend",
-      "topic": "cleveland weather",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Coverage linked to \"cleveland weather\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "cleveland weather: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "cleveland weather",
-        "cleveland weather news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR910D9aS5qYFJrhaKvci0iK4orDwrHBwWAnzSeeC8lAWvRa2iqZWRTnDebKSg",
-      "related": [
-        {
-          "title": "Northeast Ohio weather: Lake-effect showers continue this weekend",
-          "url": "https://www.cleveland19.com/2026/11/14/northeast-ohio-weather-lake-effect-showers-continue-this-weekend/",
-          "source": "Cleveland 19 News"
-        },
-        {
-          "title": "FORECAST: Lake effect showers continue",
-          "url": "https://fox8.com/news/forecast-its-gonna-be-a-cold-rainy-weekend/",
-          "source": "FOX 8 News"
-        },
-        {
-          "title": "Wintry weekend with lingering lake effect rain and snow showers",
-          "url": "https://www.news5cleveland.com/weather/some-of-us-will-see-our-first-flakes-all-of-us-feel-the-cold-though",
-          "source": "News 5 Cleveland WEWS"
-        }
-      ],
-      "word_count": 326,
-      "page": "p/northeast-ohio-weather-lake-effect-showers-continue-this-weekend.html"
-    },
-    {
-      "title": "Neetu Kapoor’s early wealth and early exit from Bollywood examined",
-      "slug": "neetu-kapoors-early-wealth-and-early-exit-from-bollywood-examined",
-      "topic": "neetu kapoor",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Neetu Kapoor, famed for her early stardom, amassed significant assets as a teenager before leaving the screen at 21. Her story resurfaces as fans revisit her rapid rise and abrupt retirement.",
-      "meta_description": "Neetu Kapoor, once a teenage Bollywood star, owned a Mercedes and multiple properties before marrying Rishi Kapoor at 21 and retiring from films, sparking renew",
-      "keywords": [
-        "Neetu Kapoor",
-        "Bollywood",
-        "Rishi Kapoor",
-        "Indian cinema",
-        "celebrity wealth"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4qhRJ-diRpYSCC3yXVD4CKQ9HEZdeQVRyq6Nz7f9itarUO7Lut9Uv6wOvLH8",
-      "related": [
-        {
-          "title": "Neetu Kapoor Says She Had A Mercedes At 15, Owned 4-5 Properties Before Marrying Rishi Kapoor At 21",
-          "url": "https://www.ndtv.com/lifestyle/neetu-kapoor-says-she-had-a-mercedes-at-15-owned-4-5-properties-before-marrying-rishi-kapoor-at-21-12322271",
-          "source": "NDTV"
-        },
-        {
-          "title": "Amitabh Bachchan’s co-star was one of Bollywood’s highest-paid actresses at 15, owned a Mercedes and five",
-          "url": "https://m.economictimes.com/magazines/panache/amitabh-bachchas-co-star-was-one-of-bollywoods-highest-paid-actresses-at-15-owned-a-mercedes-and-five-houses-left-showbiz-at-21-her-son-a-superstar-is-now-starring-in-most-expensive-indian-film/articleshow/135700312.cms",
-          "source": "The Economic Times"
-        },
-        {
-          "title": "Fame at 15, Retired at 21: Why Neetu Kapoor Left Bollywood",
-          "url": "https://www.indiaweekly.biz/neetu-kapoor-quit-acting-rishi-kapoor-marriage-reason/",
-          "source": "India Weekly"
-        }
-      ],
-      "word_count": 620,
-      "page": "p/neetu-kapoors-early-wealth-and-early-exit-from-bollywood-examined.html"
-    },
-    {
-      "title": "Los sistemas utilizados para mantener a EE.UU. en vuelo son anticuados.…",
-      "slug": "los-sistemas-utilizados-para-mantener-a-eeuu-en-vuelo-son-anticuados",
-      "topic": "aerolínea",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Coverage linked to \"aerolínea\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "aerolínea: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "aerolínea",
-        "aerolínea news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrM9laB00SPBMn2EWZ9Mnduy5wGWqSz4Vy4bwqUijOpvOrQsJXvWDs8871m50",
-      "related": [
-        {
-          "title": "Los sistemas utilizados para mantener a EE.UU. en vuelo son anticuados. Eso hace que solucionar el problema sea más difícil",
-          "url": "https://cnnespanol.cnn.com/2026/11/15/economia/sistemas-trafico-aereo-anticuados-trax",
-          "source": "CNN en Español"
-        },
-        {
-          "title": "EEUU espera que los vuelos vuelvan a la normalidad este domingo",
-          "url": "https://www.france24.com/es/minuto-a-minuto/20261115-eeuu-espera-que-los-vuelos-vuelvan-a-la-normalidad-este-domingo",
-          "source": "France 24"
-        },
-        {
-          "title": "Los pasajeros sufren largas esperas en Los Ángeles tras reanudación de los vuelos",
-          "url": "https://www.telemundo.com/noticias/edicion-noticias-telemundo/estados-unidos/video/los-pasajeros-sufren-largas-esperas-en-los-angeles-tras-reanudacion-de-los-vuelos-tmvo13244714",
-          "source": "Telemundo"
-        }
-      ],
-      "word_count": 338,
-      "page": "p/los-sistemas-utilizados-para-mantener-a-eeuu-en-vuelo-son-anticuados.html"
-    },
-    {
-      "title": "Lebanese President Sets New Parameters for UNIFIL and Arms in South",
-      "slug": "lebanese-president-sets-new-parameters-for-unifil-and-arms-in-south",
-      "topic": "قرار",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "The Lebanese president has outlined a new approach to the United Nations Interim Force in Lebanon (UNIFIL) and to weapons restrictions in the south. The move is expected to influence security dynamics across the region.",
-      "meta_description": "Lebanon's president announced a decision to reshape UNIFIL's role in the south and impose arms limits based on security, political, social and economic factors,",
-      "keywords": [
-        "Lebanon",
-        "UNIFIL",
-        "arms control",
-        "south Lebanon",
-        "regional security"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF7Pb1QcgYA4CtO_xHlBUM0T1kCdqspW--OnSOB2XNLXlNh8SMTPbh883WOXY",
-      "related": [
-        {
-          "title": "الجنوب بعد \"اليونيفيل\": امتحان السيادة",
-          "url": "https://www.alarabiya.net/politics/2026/11/15/%D8%A7%D9%84%D8%AC%D9%86%D9%88%D8%A8-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D9%81%D9%8A%D9%84-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9",
-          "source": "العربية"
-        },
-        {
-          "title": "الرئيس اللبناني يبحث مع نائبة الأمين العام للأمم المتحدة مستقبل «اليونيفيل» في الجنوب",
-          "url": "https://www.alriyadh.com/2215210",
-          "source": "جريدة الرياض"
-        },
-        {
-          "title": "الرئيس اللبناني: حصر السلاح باعتبارات أمنية وسياسية واجتماعية واقتصادية",
-          "url": "https://ajel.sa/international/49dhfniqq",
-          "source": "عاجل"
-        }
-      ],
-      "word_count": 551,
-      "page": "p/lebanese-president-sets-new-parameters-for-unifil-and-arms-in-south.html"
-    },
-    {
-      "title": "India U-19 clinches Asia Cup as Pakistan falls short in dramatic final",
-      "slug": "india-u-19-clinches-asia-cup-as-pakistan-falls-short-in-dramatic-final",
-      "topic": "india national under-19 cricket team",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "India's under-19 side edged Pakistan by a single run in a nail‑biting Asia Cup final. Post‑match celebrations by Indian players drew sharp rebuke from Pakistani observers.",
-      "meta_description": "India's under-19 cricket team won the Asia Cup final on the last ball, sparking criticism of their celebrations in Pakistan. The match reignites a fierce rivalr",
-      "keywords": [
-        "India U19 cricket",
-        "Asia Cup final",
-        "Pakistan U19",
-        "celebrations controversy",
-        "under-19 cricket"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIfxkbgiYYW9LNU4GM8LnrKTD6iM4P3a816wOoocxTb26bPDWId3ccbLKdmUM",
-      "related": [
-        {
-          "title": "Pakistan U19 narrowly miss out on Asia Cup title after thrilling last-ball finish",
-          "url": "https://www.pcb.com.pk/news-detail/pakistan-u19-narrowly-miss-out-on-asia-cup-title-after-thrilling-last-ball-finish.html",
-          "source": "Pakistan Cricket Board (PCB)"
-        },
-        {
-          "title": "'Disgraces spirit of the game': Indian players’ celebrations draw criticism after U-19 Asia Cup final victory over Pakistan",
-          "url": "https://www.dawn.com/news/2044707",
-          "source": "Dawn"
-        },
-        {
-          "title": "Ball by Ball Commentary & Live Score - IND19 vs PAK19, Final",
-          "url": "https://www.cricinfo.com/series/under-19s-asia-cup-2026-27-1558428/india-under-19s-vs-pakistan-under-19s-final-1558444/ball-by-ball-commentary",
-          "source": "Cricinfo"
-        }
-      ],
-      "word_count": 819,
-      "page": "p/india-u-19-clinches-asia-cup-as-pakistan-falls-short-in-dramatic-final.html"
-    },
-    {
-      "title": "Ian McNabb's Hall of Fame induction cancelled after Russell Brand remarks",
-      "slug": "ian-mcnabbs-hall-of-fame-induction-cancelled-after-russell-brand-remarks",
-      "topic": "ian mcnabb",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Ian McNabb's planned induction into the British Music Hall of Fame has been withdrawn following remarks about Russell Brand. The decision has also led to the cancellation of his UK tour dates.",
-      "meta_description": "Singer Ian McNabb has seen his UK Hall of Fame induction and upcoming tour cancelled after controversial comments about Russell Brand, sparking debate across Br",
-      "keywords": [
-        "Ian McNabb",
-        "Hall of Fame",
-        "Russell Brand",
-        "UK tour cancellation",
-        "music controversy"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "1000+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZdM9jbrVxyvFxHlnndQ0WBO07KMMq-YDfni1z2nped32BMub_JeYPC-3qBAE",
-      "related": [
-        {
-          "title": "Singer's Hall of Fame induction axed over Russell Brand comments",
-          "url": "https://www.bbc.co.uk/news/articles/c52e8kvwd7d1o",
-          "source": "BBC"
-        },
-        {
-          "title": "Singer's entire UK tour CANCELLED after comments on Russell Brand",
-          "url": "https://www.oxfordmail.co.uk/news/26724259.singers-entire-uk-tour-cancelled-russell-brand-comments/",
-          "source": "Oxford Mail"
-        },
-        {
-          "title": "Eighties star’s Welsh gig cancelled after controversial Russell Brand comments",
-          "url": "https://nation.cymru/culture/eighties-stars-welsh-gig-cancelled-after-controversial-russell-brand-comments/",
-          "source": "Nation.Cymru"
-        }
-      ],
-      "word_count": 849,
-      "page": "p/ian-mcnabbs-hall-of-fame-induction-cancelled-after-russell-brand-remarks.html"
-    },
-    {
-      "title": "Falkland Islands to Face Costa Rica in Upcoming Cricket Showdown",
-      "slug": "falkland-islands-to-face-costa-rica-in-upcoming-cricket-showdown",
-      "topic": "falkland islands vs costa rica",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "A new cricket fixture sees the Falkland Islands squad prepare to take on Costa Rica in a match that has yet to kick off. Fans and analysts are watching closely as both teams gear up for the showdown.",
-      "meta_description": "The Falkland Islands cricket team is set to play Costa Rica in a highly anticipated match that has yet to begin, drawing attention from fans across India and be",
-      "keywords": [
-        "Falkland Islands cricket",
-        "Costa Rica cricket",
-        "international cricket match",
-        "cricket fixtures",
-        "sports news"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjWAaZoVVIkBcLcua1KwvCMmQdmFz9xhKJpiMfjnxzOqYRq8622l8tR0nDbVY",
-      "related": [
-        {
-          "title": "Falkland Islands Vs Costa Rica, Match Yet to Begin",
-          "url": "https://navbharattimes.indiatimes.com/sports/cricket/live-score/flk-vs-crc/11-15-2026/scoreboard/matchid-fkctr11152026276027.cms",
-          "source": "Navbharat Times"
-        }
-      ],
-      "word_count": 531,
-      "page": "p/falkland-islands-to-face-costa-rica-in-upcoming-cricket-showdown.html"
-    },
-    {
-      "title": "England National Cricket Team Faces Australia in Pakistan ODI Series",
-      "slug": "england-national-cricket-team-faces-australia-in-pakistan-odi-series",
-      "topic": "انگلینڈ قومی کرکٹ ٹیم",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "England’s national cricket team faced Australia in a two‑match ODI series held in Pakistan. The second game saw England secure a 135‑run victory.",
-      "meta_description": "England national cricket team (انگلینڈ قومی کرکٹ ٹیم) faces Australia in a two‑match ODI series in Pakistan, with England winning the second game by 135 runs.",
-      "keywords": [
-        "England cricket",
-        "Australia cricket",
-        "ODI series",
-        "Pakistan cricket fans",
-        "international cricket"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpVYs2XCLXjwO8Xs1_Ty306SP5L7_IhCuYQjt4Sf9BwCUNFGxzxrPXNdRYuis",
-      "related": [
-        {
-          "title": "روزنامہ دنیا :- کھیلوں کی دنیا:-ون ڈے سیریز ،آسٹریلیا ،انگلینڈ کے کپتانوں کا منفرد فوٹو شوٹ",
-          "url": "https://dunya.com.pk/index.php/sports/2026-11-13/2743600",
-          "source": "Roznama Dunya"
-        },
-        {
-          "title": "پہلا ون ڈے: مہلی بیئرڈمین کی ڈیبیو پر شاندار بولنگ، آسٹریلیا نے انگلینڈ کو شکست دے دی",
-          "url": "https://www.express.pk/story/2844034/england-thrashed-by-australia-in-first-odi-2844034",
-          "source": "Express News"
-        },
-        {
-          "title": "دوسرا ون ڈے، انگلینڈ کا شاندار کم بیک، آسٹریلیا کو 135 رنز سے شکست",
-          "url": "https://mnews.pk/news/90467/",
-          "source": "M News"
-        }
-      ],
-      "word_count": 466,
-      "page": "p/england-national-cricket-team-faces-australia-in-pakistan-odi-series.html"
-    },
-    {
-      "title": "Carolina Panthers set to face New Orleans Saints in Week 10 showdown",
-      "slug": "carolina-panthers-set-to-face-new-orleans-saints-in-week-10-showdown",
-      "topic": "panthers vs saints",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "The Carolina Panthers are preparing to face the New Orleans Saints in Week 10 of the NFL season. Key defensive players such as Chase Young and Tyler Shough will be central to the matchup.",
-      "meta_description": "Carolina Panthers host New Orleans Saints in Week 10, with Chase Young and Tyler Shough expected to play key roles.",
-      "keywords": [
-        "Carolina Panthers",
-        "New Orleans Saints",
-        "NFL Week 10",
-        "Chase Young",
-        "Tyler Shough"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnTNrEe93wcVQLxXy2KMuPDIRwRHQ1uAJUGAxKDpm8rkvJzRx2D9PlK3LdN4k",
-      "related": [
-        {
-          "title": "5 things to watch as the Panthers take on the Saints in Week 10",
-          "url": "https://www.panthers.com/news/5-things-to-watch-as-the-panthers-take-on-the-saints-in-week-10-bryce-young-tyler-shough",
-          "source": "Panthers.com"
-        },
-        {
-          "title": "NFL predictions: Can a healthier Carolina Panthers team finally show up?",
-          "url": "https://sports.yahoo.com/articles/nfl-predictions-healthier-carolina-panthers-125132538.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "New Orleans Saints edge rushers Chase Young and Carl Granderson scoring big on pass rush",
-          "url": "https://www.neworleanssaints.com/news/new-orleans-saints-edge-rushers-chase-young-and-carl-granderson-scoring-big-on-pass-rush-this-season",
-          "source": "New Orleans Saints | NewOrleansSaints.com"
-        }
-      ],
-      "word_count": 545,
-      "page": "p/carolina-panthers-set-to-face-new-orleans-saints-in-week-10-showdown.html"
-    },
-    {
-      "title": "Atlanta Opens Warming Centers as Freeze Hits City",
-      "slug": "atlanta-opens-warming-centers-as-freeze-hits-city",
-      "topic": "weather atlanta",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "The city of Atlanta has activated two warming centers to protect residents from a sudden cold snap. Community groups and transit services are coordinating to reach those most at risk.",
-      "meta_description": "Atlanta officials have opened two warming centers as sub‑zero temperatures grip the city, with the Salvation Army and local transit agencies stepping in to aid ",
-      "keywords": [
-        "Atlanta weather",
-        "freezing temperatures",
-        "warming centers",
-        "Salvation Army",
-        "public safety"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_RC0GvxagHPXRf3X492xPPhxru2LYNal-qWfYZcPoQ7wNHPibZoD8E5G2keo",
-      "related": [
-        {
-          "title": "The City of Atlanta set to open two warming centers due to freezing temperatures",
-          "url": "https://www.11alive.com/article/news/community/the-city-of-atlanta-set-to-open-two-warming-centers-due-to-freezing-temperatures/85-9bed0f46-9dbb-419c-b4d7-398fc0beeab1",
-          "source": "11Alive.com"
-        },
-        {
-          "title": "Salvation Army Helps Warm Residents in Need as Temperatures Drop",
-          "url": "https://www.wfxg.com/news/salvation-army-helps-warm-residents-in-need-as-temperatures-drop/article_a1e3692b-df74-47d0-918f-21e21cb3cac5.html",
-          "source": "WFXG"
-        },
-        {
-          "title": "Augusta Transit to offer rides to overnight warming shelters",
-          "url": "https://www.wrdw.com/2026/11/13/augusta-transit-offer-rides-overnight-warming-shelters/",
-          "source": "WRDW"
-        }
-      ],
-      "word_count": 913,
-      "page": "p/atlanta-opens-warming-centers-as-freeze-hits-city.html"
-    },
-    {
-      "title": "Anthropic IPO filing draws investor focus on Dario Amodei's AI firm",
-      "slug": "anthropic-ipo-filing-draws-investor-focus-on-dario-amodeis-ai-firm",
-      "topic": "dario amodei",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Anthropic has released its IPO prospectus, placing CEO Dario Amodei at the center of a major market event. The filing offers a detailed look at the company's financials and growth strategy.",
-      "meta_description": "Anthropic's IPO filing highlights CEO Dario Amodei's strategy. UK investors watch closely as the AI sector seeks stability amid market volatility.",
-      "keywords": [
-        "Anthropic IPO",
-        "Dario Amodei",
-        "AI stocks",
-        "UK investors",
-        "tech sector"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaV8pbXsFnM4_ClCqrpweuYO5vQDV9IYqOKdCDe18TtH5vJXMgnA8q6nL9ZWY",
-      "related": [
-        {
-          "title": "The Individual Investors Who Are Hot on Anthropic’s IPO But Cool on AI",
-          "url": "https://www.wsj.com/finance/stocks/the-individual-investors-who-are-hot-on-anthropics-ipo-but-cool-on-ai-461f89b4",
-          "source": "WSJ"
-        },
-        {
-          "title": "A Human Reads the Anthropic I.P.O. Filing",
-          "url": "https://www.nytimes.com/2026/11/15/business/anthropic-ipo-filing-prospectus.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Anthropic’s IPO lands as the embattled AI trade looks for a much-needed bright spot",
-          "url": "https://www.cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html",
-          "source": "CNBC"
-        }
-      ],
-      "word_count": 729,
-      "page": "p/anthropic-ipo-filing-draws-investor-focus-on-dario-amodeis-ai-firm.html"
-    },
-    {
-      "title": "Alcaraz Confident for ATP Finals Despite Stomach Issues",
-      "slug": "alcaraz-confident-for-atp-finals-despite-stomach-issues",
-      "topic": "atp finals",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "World No. 1 Carlos Alcaraz remains focused on the upcoming Nitto ATP Finals, dismissing concerns over recent stomach problems. The event brings together elite tennis talent for the season finale.",
-      "meta_description": "Carlos Alcaraz expresses confidence ahead of the Nitto ATP Finals 2026 despite recent stomach issues. The tournament features top players like Zverev and Shelto",
-      "keywords": [
-        "ATP Finals",
-        "Carlos Alcaraz",
-        "Tennis",
-        "Nitto ATP Finals 2026",
-        "Sports News"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVA_Aya3F200-wf6NKbkeN15wCWFXVr0LgXR4Zf3bKHSDnhITSV-ZtziK_QLs",
-      "related": [
-        {
-          "title": "Carlos Alcaraz confident ahead of ATP Finals despite stomach issue",
-          "url": "https://sportstar.thehindu.com/tennis/carlos-alcaraz-comments-on-atp-finals-2026-injury-problems-stomach-issues/article71700857.ece",
-          "source": "Sportstar"
-        },
-        {
-          "title": "Alcaraz hits with junior World No. 1 Guto Miguel at Nitto ATP Finals",
-          "url": "https://www.atptour.com/en/news/zverev-alcaraz-shelton-nitto-atp-finals-2026-wednesday-practice-photos",
-          "source": "ATP Tour"
-        },
-        {
-          "title": "Nitto ATP Finals 2026 Practice Court Streaming | Nitto ATP Finals | Tennis",
-          "url": "https://www.nittoatpfinals.com/en/news/nitto-atp-finals-2026-practice-court-streaming",
-          "source": "Nitto ATP Finals"
-        }
-      ],
-      "word_count": 767,
-      "page": "p/alcaraz-confident-for-atp-finals-despite-stomach-issues.html"
-    },
-    {
-      "title": "Al-Nassr turns down Sadio Mané’s request as his Liverpool legacy endures",
-      "slug": "al-nassr-turns-down-sadio-manes-request-as-his-liverpool-legacy-endures",
-      "topic": "sadio mané",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Al-Nassr has refused the Senegalese forward’s request even after he offered significant concessions. The decision comes as Mané’s achievements at Liverpool continue to attract attention across the Indian subcontinent.",
-      "meta_description": "Saudi club Al-Nassr rejects Sadio Mané’s request despite his concessions, while the former Liverpool star’s impact remains a talking point in India.",
-      "keywords": [
-        "Sadio Mané",
-        "Al-Nassr",
-        "Liverpool",
-        "Saudi football",
-        "transfer news"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0pelXc0JMiLAOnRznLuPlCU0IUi9zXjpr3oUqv8-Z6tRMRp6Q7dnPg5kT5GQ",
-      "related": [
-        {
-          "title": "Despite his major concessions: Saudi club Al-Nassr rejects Sadio Mane's request",
-          "url": "https://www.goal.com/en-in/news/despite-his-major-concessions-saudi-club-al-nassr-rejects-sadio-mane-s-request/bltc4ed46acabdc5b2a",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Rejecting his major concessions: Saudi club Al-Nassr dismisses Sadio Mane",
-          "url": "https://www.goal.com/en-in/news/rejecting-his-major-concessions-saudi-club-al-nassr-dismisses-sadio-mane/bltc4ed46acabdc5b2a",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Sadio Mane: Why Klopp’s catalyst is among Liverpool’s greatest-ever attackers",
-          "url": "https://www.thisisanfield.com/2026/11/sadio-mane-liverpool-player-profile-greatest-ever/",
-          "source": "This Is Anfield"
-        }
-      ],
-      "word_count": 737,
-      "page": "p/al-nassr-turns-down-sadio-manes-request-as-his-liverpool-legacy-endures.html"
-    },
-    {
-      "title": "AEW Full Gear Results: November 14, 2026 – Will Ospreay Retains Against…",
-      "slug": "aew-full-gear-results-november-14-2026-will-ospreay-retains-against",
-      "topic": "aew full gear 2026 match card",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Coverage linked to \"aew full gear 2026 match card\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "aew full gear 2026 match card: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "aew full gear 2026 match card",
-        "aew full gear 2026 match card news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "2000+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUMGGUq8hYLuf5H0ZlQlouAZfafjeAj04bJixA0zlvU4A7_fkopY7MVOfszco",
-      "related": [
-        {
-          "title": "AEW Full Gear Results: November 14, 2026 – Will Ospreay Retains Against Kyle Fletcher, MJF Attacks Ospreay, Mercedes Moné Survives Shafir, The Cut Wins Anarchy in the Arena, Three New Champions, More",
-          "url": "https://www.allelitewrestling.com/post/aew-full-gear-results-november-14-2026",
-          "source": "AEW"
-        },
-        {
-          "title": "AEW Full Gear 2026 Winners, Live Grades, Reaction and Highlights",
-          "url": "https://bleacherreport.com/articles/25533139-aew-full-gear-2026-winners-live-grades-reaction-and-highlights",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "MJF Returns At AEW Full Gear",
-          "url": "https://www.fightful.com/wrestling/mjf-returns-at-aew-full-gear/",
-          "source": "Fightful"
-        }
-      ],
-      "word_count": 363,
-      "page": "p/aew-full-gear-results-november-14-2026-will-ospreay-retains-against.html"
-    },
-    {
-      "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is Alexandra…",
-      "slug": "3-best-movies-to-watch-on-disney-this-weekend-1-is-alexandra",
-      "topic": "alexandra daddario",
-      "date": "2026-11-15",
-      "date_pkt": "2026-11-15 06:27 PM PKT",
-      "excerpt": "Coverage linked to \"alexandra daddario\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "alexandra daddario: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "alexandra daddario",
-        "alexandra daddario news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgJ99Y1ntGAIV65gkPHRKMH-D6L4CikoeTjSwfswh-wmqj342EBsvYcHq8mYI",
-      "related": [
-        {
-          "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is Alexandra Daddario's Action Fantasy Epic)",
-          "url": "https://screenrant.com/best-disney-plus-movies-watch-weekend-november-14/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is A $1.5 Billion Space Opera With Sequels On The Way)",
-          "url": "https://screenrant.com/best-disney-plus-movies-watch-weekend-november-7/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "Taylor Kitsch, Alexandra Daddario, Christopher Walken Cast In 'Robber'",
-          "url": "https://deadline.com/2026/11/taylor-kitsch-alexandra-daddario-long-island-bank-robber-1237215411/",
-          "source": "Deadline"
-        }
-      ],
-      "word_count": 343,
-      "page": "p/3-best-movies-to-watch-on-disney-this-weekend-1-is-alexandra.html"
-    },
-    {
-      "title": "भारत, बांग्लादेश के साथ सकारात्मक, रचनात्मक और भविष्‍योन्‍मुखी संबंध…",
-      "slug": "news-1794661213",
-      "topic": "बांग्लादेश",
-      "date": "2026-11-14",
-      "date_pkt": "2026-11-14 05:59 PM PKT",
-      "excerpt": "Coverage linked to \"बांग्लादेश\" is circulating in IN. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "बांग्लादेश: coverage and context for readers in IN. Summary of related reports and what to verify next.",
-      "keywords": [
-        "बांग्लादेश",
-        "बांग्लादेश news",
-        "IN",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg0FKnwZ0fxraZQdR4AoQGD3FhXSLLruUCxaBY-Fg8i1OXhR8BRKvjcrzR45A",
-      "related": [
-        {
-          "title": "भारत, बांग्लादेश के साथ सकारात्मक, रचनात्मक और भविष्‍योन्‍मुखी संबंध चाहता है: विदेश मंत्रालय",
-          "url": "https://newsonair.gov.in/hi/india-seeks-a-positive-constructive-and-forward-looking-relationship-with-bangladesh-ministry-of-external-affairs/",
-          "source": "News On AIR"
-        },
-        {
-          "title": "बांग्लादेश के साथ सकारात्मक रिश्ता चाहता है भारत, सभी मुद्दों पर बातचीत के लिए तैयार: विदेश मंत्रालय",
-          "url": "https://ddnews.gov.in/india-seeks-a-positive-relationship-with-bangladesh-and-is-prepared-to-hold-discussions-on-all-issues-ministry-of-external-affairs/",
-          "source": "DD News"
-        },
-        {
-          "title": "बांग्लादेश के साथ नहीं टली है बातचीत, MEA ने बताया कब होगी अगली बैठक, ईरान से भारतीय नाविक की घर वापसी भी त...",
-          "url": "https://hindi.news18.com/news/nation/mea-briefing-updates-india-bangladesh-consular-talks-sco-invitation-to-pakistan-and-indian-sailor-return-from-iran-10984425.html",
-          "source": "News18 Hindi"
-        }
-      ],
-      "word_count": 431,
-      "page": "p/news-1794661213.html"
-    },
-    {
-      "title": "مصر تُسقط الجنسية عن شقيقين يقيمان في هولندا.. ما الأسباب",
-      "slug": "news-1794661269",
-      "topic": "أنس حبيب",
-      "date": "2026-11-14",
-      "date_pkt": "2026-11-14 05:59 PM PKT",
-      "excerpt": "Coverage linked to \"أنس حبيب\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "أنس حبيب: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "أنس حبيب",
-        "أنس حبيب news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRK_H3Fx6ynSC1szi8FRoQABhLI5eFk5pWCuBhvRfS0D66zsvsGdlBM7-pHHxA",
-      "related": [
-        {
-          "title": "مصر تُسقط الجنسية عن شقيقين يقيمان في هولندا.. ما الأسباب",
-          "url": "https://www.dw.com/ar/%D9%85%D8%A7-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%8A-%D9%8A%D9%8F%D8%AC%D9%8A%D8%B2-%D9%81%D9%8A%D9%87%D8%A7-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%B3%D8%AD%D8%A8-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9/a-79940353",
-          "source": "DW.com"
-        },
-        {
-          "title": "تصدرا وقائع حصار سفارات مصر.. إسقاط الجنسية عن شقيقين إخوانيين",
-          "url": "https://www.alarabiya.net/arab-and-world/egypt/2026/11/12/%D8%AA%D8%B5%D8%AF%D8%B1%D8%A7-%D9%88%D9%82%D8%A7%D8%A6%D8%B9-%D8%AD%D8%B5%D8%A7%D8%B1-%D8%B3%D9%81%D8%A7%D8%B1%D8%A7%D8%AA-%D9%85%D8%B5%D8%B1-%D8%A7%D8%B3%D9%82%D8%A7%D8%B7-%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A9-%D8%B9%D9%86-%D8%B4%D9%82%D9%8A%D9%82%D9%8A%D9%86-%D8%A7%D8%AE%D9%88%D8%A7%D9%86%D9%8A%D9%8A%D9%86",
-          "source": "العربية"
-        },
-        {
-          "title": "مصر تضيّق الخناق على «إخوان الخارج»",
-          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5340590-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B6%D9%8A%D9%91%D9%82-%D8%A7%D9%84%D8%AE%D9%86%D8%A7%D9%82-%D8%B9%D9%84%D9%89-%D8%A5%D8%AE%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC",
-          "source": "الشرق الأوسط"
-        }
-      ],
-      "word_count": 325,
-      "page": "p/news-1794661269.html"
-    },
-    {
-      "title": "لحظات درامية.. ركاب يتشبثون بسفينة سياحية ويسبحون للنجاة بعد انقلابها",
-      "slug": "news-1794661272",
-      "topic": "سفينة",
-      "date": "2026-11-14",
-      "date_pkt": "2026-11-14 05:59 PM PKT",
-      "excerpt": "Coverage linked to \"سفينة\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "سفينة: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "سفينة",
-        "سفينة news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSK64OUMh0kqEI-yKA15LDazXz6fNHeVfK2H1V-vAe7Z4hv82jKAv2wyDej8M0",
-      "related": [
-        {
-          "title": "لحظات درامية.. ركاب يتشبثون بسفينة سياحية ويسبحون للنجاة بعد انقلابها",
-          "url": "https://arabic.cnn.com/world/video/2026/11/14/v205296-passengers-struggle-in-water-cling-to-railing-as-cruise-boat-capsizes",
-          "source": "CNN Arabic"
-        },
-        {
-          "title": "بالفيديو ... 32 مصابا في نيو أورلينز بعد تصادم ناقلة نفط وسفينة سياحية",
-          "url": "https://www.alarabiya.net/social-media/2026/11/14/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-32-%D9%85%D8%B5%D8%A7%D8%A8%D8%A7-%D9%81%D9%8A-%D9%86%D9%8A%D9%88-%D8%A7%D9%88%D8%B1%D9%84%D9%8A%D9%86%D8%B2-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%88%D9%82%D8%A7%D8%B1%D8%A8-%D8%B3%D9%8A%D8%A7%D8%AD%D9%8A",
-          "source": "العربية"
-        },
-        {
-          "title": "فيديو يرصد حادث المسيسيبي \"المروع\".. اصطدام عنيف وانقلاب",
-          "url": "https://www.skynewsarabia.com/varieties/1904726-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%8A%D8%B1%D8%B5%D8%AF-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B3%D9%8A%D8%A8%D9%8A-%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B9-%D8%A7%D8%B5%D8%B7%D8%AF%D8%A7%D9%85-%D8%B9%D9%86%D9%8A%D9%81-%D9%88%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8",
-          "source": "سكاي نيوز عربية"
-        }
-      ],
-      "word_count": 323,
-      "page": "p/news-1794661272.html"
-    },
-    {
-      "title": "عام / صدور موافقة خادم الحرمين الشريفين على تسمية (جامعة الدفاع الوطني)…",
-      "slug": "news-1794661266",
-      "topic": "جامعة الدفاع الوطني",
-      "date": "2026-11-14",
-      "date_pkt": "2026-11-14 05:59 PM PKT",
-      "excerpt": "Coverage linked to \"جامعة الدفاع الوطني\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "جامعة الدفاع الوطني: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "جامعة الدفاع الوطني",
-        "جامعة الدفاع الوطني news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpOtvjWq9mRjHlTq_ciAoyHV2foFr2YSkJmf43RcC_tUmjK5buNRYxsRArId4",
-      "related": [
-        {
-          "title": "عام / صدور موافقة خادم الحرمين الشريفين على تسمية (جامعة الدفاع الوطني) باسم (جامعة الملك سلمان للدفاع الوطني)",
-          "url": "https://www.spa.gov.sa/N2726393",
-          "source": "وكالة الأنباء السعودية"
-        },
-        {
-          "title": "تسمية جامعة الدفاع الوطني باسم الملك سلمان",
-          "url": "https://www.akhbaar24.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%AA%D8%B3%D9%85%D9%8A%D8%A9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%B3%D9%84%D9%85%D8%A7%D9%86-775721",
-          "source": "أخبار 24"
-        },
-        {
-          "title": "موافقة خادم الحرمين على تسمية جامعة الدفاع الوطني باسم جامعة الملك سلمان للدفاع الوطني",
-          "url": "https://ajel.sa/local/np3unz7rv",
-          "source": "عاجل"
-        }
-      ],
-      "word_count": 341,
-      "page": "p/news-1794661266.html"
-    },
-    {
-      "title": "البرلمان العربي يتحرك لتصنيف الحوثيين منظمة إرهابية",
-      "slug": "news-1794661271",
-      "topic": "البرلمان العربي",
-      "date": "2026-11-14",
-      "date_pkt": "2026-11-14 05:59 PM PKT",
-      "excerpt": "Coverage linked to \"البرلمان العربي\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "البرلمان العربي: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "البرلمان العربي",
-        "البرلمان العربي news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSd0zhfRXqItx0DkdpyFvpl7JZPCjEbpw7AWJAQh6RYealUVVL08HoGd5bKjXg",
-      "related": [
-        {
-          "title": "البرلمان العربي يتحرك لتصنيف الحوثيين منظمة إرهابية",
-          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/5340868-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A-%D9%8A%D8%AA%D8%AD%D8%B1%D9%83-%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A%D8%A9",
-          "source": "الشرق الأوسط"
-        },
-        {
-          "title": "فرنسا: يجب زيادة الضغط على الحوثيين لوقف هجماتهم في المنطقة",
-          "url": "https://asharq.com/politics/202957/%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D9%8A%D8%AC%D8%A8-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B6%D8%BA%D8%B7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%84%D9%88%D9%82%D9%81-%D9%87%D8%AC%D9%85%D8%A7%D8%AA%D9%87%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9/",
-          "source": "الشرق للأخبار"
-        },
-        {
-          "title": "مبادرة أوروبية لتعزيز أمن باب المندب.. واليمن تطالب بتصنيف الحوثيين منظمة إرهابية",
-          "url": "https://ajel.sa/international/kmko4se58",
-          "source": "عاجل"
-        }
-      ],
-      "word_count": 326,
-      "page": "p/news-1794661271.html"
-    },
-    {
-      "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-      "slug": "us-has-floated-ukraine-ceding-donbas-for-nato-membership-zelensky-says",
-      "topic": "donbas",
-      "date": "2026-11-14",
-      "date_pkt": "2026-11-14 05:59 PM PKT",
-      "excerpt": "Coverage linked to \"donbas\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "donbas: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "donbas",
-        "donbas news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "5000+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkm6AMWDgxClwMBnVf5KvHFacmO4ZXamURDjScP1ZG32WKcVceXx771bmxDkM",
-      "related": [
-        {
-          "title": "US has floated Ukraine ceding Donbas for Nato membership, Zelensky says",
-          "url": "https://www.bbc.com/news/articles/cwvg2l312ylqo",
-          "source": "BBC"
-        },
-        {
-          "title": "Zelenskyy says a new European security framework floated by US could benefit Putin",
-          "url": "https://apnews.com/article/russia-ukraine-war-nato-us-zelenskyy-f9a8629626c087424f05adc85d127780",
-          "source": "AP News"
-        },
-        {
-          "title": "Three killed in Russia as Ukraine claims US floated NATO membership option",
-          "url": "https://www.aljazeera.com/news/2026/11/14/three-killed-in-russia-as-ukraine-claims-us-floated-nato-membership-option",
-          "source": "Al Jazeera"
-        }
-      ],
-      "word_count": 328,
-      "page": "p/us-has-floated-ukraine-ceding-donbas-for-nato-membership-zelensky-says.html"
-    },
-    {
-      "title": "Tennessee RB Daune Morris Out with Broken Leg Ahead of Texas A&M Clash",
-      "slug": "tennessee-rb-daune-morris-out-with-broken-leg-ahead-of-texas-am-clash",
-      "topic": "daune morris",
-      "date": "2026-11-14",
-      "date_pkt": "2026-11-14 05:59 PM PKT",
-      "excerpt": "Running back Daune Morris was hospitalized with a broken leg after a car crash. The injury forces him to miss the Volunteers' next matchup against Texas A&M.",
-      "meta_description": "Tennessee running back Daune Morris suffered a broken leg in a car accident, sidelining him for the upcoming Texas A&M game and adding to the Volunteers' injury",
-      "keywords": [
-        "Daune Morris",
-        "Tennessee Volunteers",
-        "Texas A&M",
-        "college football",
-        "injury"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1kmpPJJ9sfJJUimcz6IpwpM78-TGFuK-JJSdEkLdJC1rS01PU8VV2HDHdBJs",
-      "related": [
-        {
-          "title": "Tennessee RB Daune Morris suffers broken leg in car accident",
-          "url": "https://www.espn.com/college-football/story/_/id/50471707/source-tennessee-rb-daune-morris-vs-texas-am",
-          "source": "ESPN"
-        },
-        {
-          "title": "Tennessee Volunteers Just Got a HUGE Blow Before Texas A&M",
-          "url": "https://sports.yahoo.com/videos/tennessee-volunteers-just-got-huge-182617513.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Tennessee Football prepares for Texas A&M through injuries",
-          "url": "https://wcyb.com/sports/local-college/tennessee-football-prepares-for-texas-am-through-injuries",
-          "source": "WCYB"
-        }
-      ],
-      "word_count": 796,
-      "page": "p/tennessee-rb-daune-morris-out-with-broken-leg-ahead-of-texas-am-clash.html"
     }
   ]
 }
