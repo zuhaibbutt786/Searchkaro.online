@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Create a Windows .exe from a Node.js app – simple packaging guide | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to turn a Node.js script into a standalone .exe for Windows using tools like pkg or nexe, without shipping the full Node runtime." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, javascript,windows,node.js,exe" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/create-a-windows-exe-from-a-nodejs-app-simple-packaging-guide.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I bundle native npm modules (e.g., bcrypt) into the .exe?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but they must be compiled for the same Node version you target and listed as assets in the pkg configuration."}}, {"@type": "Question", "name": "Do I still need to install Node on the target computer?", "acceptedAnswer": {"@type": "Answer", "text": "No. The generated executable contains a minimal Node runtime, so the target machine only needs Windows."}}, {"@type": "Question", "name": "Is the .exe compatible with older Windows versions?", "acceptedAnswer": {"@type": "Answer", "text": "Target the appropriate Node version when building (e.g., node12-win-x86 for Windows 7) to ensure compatibility."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-04 · Q&A guide</p>
+    <h1>Create a Windows .exe from a Node.js app – simple packaging guide</h1>
+    <p class="lead">Learn how to turn a Node.js script into a standalone .exe for Windows using tools like pkg or nexe, without shipping the full Node runtime.</p>
+    <div class="content">
+<h2>Why turn a Node script into a true .exe?</h2>
+<p>A real executable removes the need for a separate Node installation, lets you double‑click the program, and simplifies distribution to users who may not be developers. Unlike a .bat wrapper, a compiled .exe contains the JavaScript code and a minimal Node runtime, so the target folder stays clean and you can ship a single file.</p>
+<h2>Pick the right bundler: pkg vs nexe</h2>
+<p>Both pkg (by Vercel) and nexe compile a Node program into a self‑contained binary. pkg is easier for most projects because it works out‑of‑the‑box with npm scripts and supports multiple target platforms. nexe offers more low‑level control (e.g., custom V8 flags) but requires a compiled Node source. Choose pkg for quick packaging; switch to nexe if you need fine‑tuned builds.</p>
+<h2>Step‑by‑step packaging with pkg</h2>
+<p>1. Install pkg globally: `npm i -g pkg`. 2. Add a &quot;bin&quot; entry in your package.json that points to the entry file (app.js). 3. Optionally list assets or native modules under &quot;pkg&quot; → &quot;assets&quot;. 4. Run the build command targeting Windows.
+The generated file will be named `app-win.exe` and can be moved anywhere.</p>
+<pre><code>npm i -g pkg
+
+// package.json snippet
+{
+  &quot;name&quot;: &quot;my‑app&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;bin&quot;: &quot;app.js&quot;,
+  &quot;pkg&quot;: {
+    &quot;assets&quot;: [&quot;views/**/*&quot;, &quot;config/*.json&quot;]
+  }
+}
+
+# Build for Windows (64‑bit)
+pkg . --targets node16-win-x64 --output App.exe</code></pre>
+<h2>Running the produced executable</h2>
+<p>The binary behaves exactly like `node app.js`. Pass arguments directly: `App.exe inputArg`. Because the runtime is baked in, the command works on any Windows machine, even those without Node installed. You can also create shortcuts, add an icon, or wrap the .exe in an installer if you prefer a polished user experience.</p>
+<h2>Advanced options and common pitfalls</h2>
+<p>• **Native addons** – binaries compiled with node‑gyp must be built for the same Node version you target; pkg can include them if you list them under &quot;assets&quot;. • **Icon** – on Windows you can embed an .ico using the `--icon` flag (`pkg … --icon myicon.ico`). • **Code signing** – after the .exe is built, sign it with `signtool` to avoid SmartScreen warnings. • **Large files** – the binary includes a compressed snapshot of your source; expect a size of 30‑50 MB for typical apps.</p>
+<p><strong>Takeaway:</strong> Use pkg (or nexe) to compile your Node.js script into a single Windows .exe, eliminating the need for a separate Node runtime.</p>
+<h2>People also ask</h2>
+<h3>Can I bundle native npm modules (e.g., bcrypt) into the .exe?</h3>
+<p>Yes, but they must be compiled for the same Node version you target and listed as assets in the pkg configuration.</p>
+<h3>Do I still need to install Node on the target computer?</h3>
+<p>No. The generated executable contains a minimal Node runtime, so the target machine only needs Windows.</p>
+<h3>Is the .exe compatible with older Windows versions?</h3>
+<p>Target the appropriate Node version when building (e.g., node12-win-x86 for Windows 7) to ensure compatibility.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/8173232/how-to-make-exe-files-from-a-node-js-app" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

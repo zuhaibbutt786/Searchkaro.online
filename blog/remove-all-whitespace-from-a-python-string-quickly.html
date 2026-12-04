@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Remove All Whitespace from a Python String Quickly | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to strip every space, tab, and newline from a string in Python using built-in methods and regex." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, python,python-3.x,strip" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/remove-all-whitespace-from-a-python-string-quickly.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I remove only spaces but keep tabs?", "acceptedAnswer": {"@type": "Answer", "text": "Use s.replace(' ', '') – tabs remain untouched."}}, {"@type": "Question", "name": "Can I keep newlines but remove spaces?", "acceptedAnswer": {"@type": "Answer", "text": "Use s.replace(' ', '') or re.sub(r' ', '', s). Newlines are unaffected."}}, {"@type": "Question", "name": "Does re.sub handle Unicode spaces?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the pattern \\s matches all Unicode whitespace characters."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-04 · Q&A guide</p>
+    <h1>Remove All Whitespace from a Python String Quickly</h1>
+    <p class="lead">Learn how to strip every space, tab, and newline from a string in Python using built-in methods and regex.</p>
+    <div class="content">
+<h2>Why .strip() Won’t Work</h2>
+<p>The built‑in .strip() only removes leading and trailing characters, not those in the middle of the string. To delete all whitespace you need a different approach.</p>
+<h2>Simple Replace for Spaces</h2>
+<p>If you only care about the space character, a one‑liner with replace is enough:</p>
+<pre><code>s = &#x27;strip my spaces&#x27;
+result = s.replace(&#x27; &#x27;, &#x27;&#x27;)
+print(result)  # stripmyspaces</code></pre>
+<h2>Regex for Any Whitespace</h2>
+<p>Python’s re module can target every whitespace character, including tabs and newlines:</p>
+<pre><code>import re
+s = &#x27;strip\tmy\nspaces&#x27;
+result = re.sub(r&#x27;\s+&#x27;, &#x27;&#x27;, s)
+print(result)  # stripmyspaces</code></pre>
+<h2>Split and Join Trick</h2>
+<p>Splitting on whitespace and rejoining removes all kinds of whitespace without importing re:</p>
+<pre><code>s = &#x27;strip\tmy\nspaces&#x27;
+result = &#x27;&#x27;.join(s.split())
+print(result)  # stripmyspaces</code></pre>
+<h2>Performance &amp; Edge Cases</h2>
+<p>For very large strings, re.sub is often fastest, but split/join is simpler. Remember that Unicode whitespace (e.g., non‑breaking space) is matched by \s in regex.</p>
+<p><strong>Takeaway:</strong> Use replace for spaces or re.sub/&#x27;&#x27;.join(split()) to strip all whitespace from a Python string efficiently.</p>
+<h2>People also ask</h2>
+<h3>How do I remove only spaces but keep tabs?</h3>
+<p>Use s.replace(&#x27; &#x27;, &#x27;&#x27;) – tabs remain untouched.</p>
+<h3>Can I keep newlines but remove spaces?</h3>
+<p>Use s.replace(&#x27; &#x27;, &#x27;&#x27;) or re.sub(r&#x27; &#x27;, &#x27;&#x27;, s). Newlines are unaffected.</p>
+<h3>Does re.sub handle Unicode spaces?</h3>
+<p>Yes, the pattern \s matches all Unicode whitespace characters.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/3739909/how-to-strip-all-whitespace-from-string" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

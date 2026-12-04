@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Control Whitespace in HTML: Spaces, Tabs, and CSS Tricks | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to preserve spaces, tabs, and line breaks in HTML using CSS and other techniques." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, html,css,whitespace,pre" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/control-whitespace-in-html-spaces-tabs-and-css-tricks.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I preserve tabs in a normal <div> element?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, apply white-space:pre or white-space:pre-wrap and insert tab characters directly in the markup."}}, {"@type": "Question", "name": "Is &nbsp; the same as a regular space?", "acceptedAnswer": {"@type": "Answer", "text": "No, &nbsp; is a non‑breaking space; it prevents line breaks at that point but otherwise behaves like a normal space."}}, {"@type": "Question", "name": "What if I need responsive indentation?", "acceptedAnswer": {"@type": "Answer", "text": "Use CSS padding or margin with relative units (em, rem) instead of fixed &nbsp; counts."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-04 · Q&A guide</p>
+    <h1>Control Whitespace in HTML: Spaces, Tabs, and CSS Tricks</h1>
+    <p class="lead">Learn how to preserve spaces, tabs, and line breaks in HTML using CSS and other techniques.</p>
+    <div class="content">
+<h2>The Problem</h2>
+<p>In HTML, browsers collapse consecutive spaces and ignore tabs, making it hard to display code snippets or formatted text. This is especially problematic when you need exact spacing for design or documentation.</p>
+<h2>&lt;pre&gt; and white-space:pre</h2>
+<p>The &lt;pre&gt; element preserves whitespace and line breaks by default. You can also apply the CSS property white-space:pre to any element to achieve the same effect without using &lt;pre&gt;. Both methods keep the text exactly as written in the source.</p>
+<h2>CSS Whitespace Properties</h2>
+<p>Beyond white-space:pre, CSS offers several values to control whitespace handling:
+- white-space:pre-wrap – preserves spaces and wraps long lines.
+- white-space:pre-line – collapses multiple spaces but keeps line breaks.
+- white-space:nowrap – collapses all whitespace and prevents wrapping.
+These properties give fine‑grained control over how text is rendered.</p>
+<pre><code>&lt;div style=&quot;white-space:pre-wrap&quot;&gt;
+  This    text  keeps   spaces
+  and
+  line breaks.
+&lt;/div&gt;</code></pre>
+<h2>Using &amp;nbsp; and Unicode</h2>
+<p>If you only need a few extra spaces, the non‑breaking space entity (&amp;nbsp;) is handy. For tabs, you can insert a Unicode tab character (&amp;#x9;) or use CSS to add left padding. Combining &amp;nbsp; and CSS gives precise spacing without affecting layout flow.</p>
+<pre><code>&lt;p&gt;Item&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;Description&lt;/p&gt;
+&lt;p style=&quot;padding-left:2em&quot;&gt;Indented text using CSS padding.&lt;/p&gt;</code></pre>
+<h2>Practical Examples</h2>
+<p>Below are common scenarios:
+1. Code block with tabs:
+2. Indented quotation:
+3. Fixed‑width text area.
+Each uses a mix of &lt;pre&gt;, white-space, and padding to achieve the desired look.</p>
+<pre><code>&lt;pre style=&quot;font-family:monospace;white-space:pre&quot;&gt;
+function example() {
+	console.log(&#x27;Tabs preserved&#x27;);
+}
+&lt;/pre&gt;
+&lt;blockquote style=&quot;margin-left:2em;white-space:pre-wrap&quot;&gt;
+	&quot;Quoted text with
+	indentation and line breaks.&quot;
+&lt;/blockquote&gt;</code></pre>
+<p><strong>Takeaway:</strong> Use &lt;pre&gt; or CSS white-space properties, combined with &amp;nbsp; or padding, to control spaces and tabs in HTML.</p>
+<h2>People also ask</h2>
+<h3>Can I preserve tabs in a normal &lt;div&gt; element?</h3>
+<p>Yes, apply white-space:pre or white-space:pre-wrap and insert tab characters directly in the markup.</p>
+<h3>Is &amp;nbsp; the same as a regular space?</h3>
+<p>No, &amp;nbsp; is a non‑breaking space; it prevents line breaks at that point but otherwise behaves like a normal space.</p>
+<h3>What if I need responsive indentation?</h3>
+<p>Use CSS padding or margin with relative units (em, rem) instead of fixed &amp;nbsp; counts.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/9792849/how-to-insert-spaces-tabs-in-text-using-html-css" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

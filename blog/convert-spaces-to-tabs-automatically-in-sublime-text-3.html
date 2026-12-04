@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Convert Spaces to Tabs Automatically in Sublime Text 3 | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to force Sublime Text 3 to replace spaces with tabs on open or save, using built‑in settings and a tiny plugin." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, sublimetext3,sublimetext,indentation,auto-indent" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/convert-spaces-to-tabs-automatically-in-sublime-text-3.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does reindent affect code formatting?", "acceptedAnswer": {"@type": "Answer", "text": "Reindent only changes indentation; it preserves line breaks and other syntax."}}, {"@type": "Question", "name": "Can I limit the conversion to specific file types?", "acceptedAnswer": {"@type": "Answer", "text": "Yes—add the listener to a plugin and check view.match_selector(\"*\", \"source.python\") before running reindent."}}, {"@type": "Question", "name": "What if I want to keep mixed tabs and spaces?", "acceptedAnswer": {"@type": "Answer", "text": "Disable the plugin or set \"convert_spaces_on_save\" to false in the view’s settings."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-04 · Q&A guide</p>
+    <h1>Convert Spaces to Tabs Automatically in Sublime Text 3</h1>
+    <p class="lead">Learn how to force Sublime Text 3 to replace spaces with tabs on open or save, using built‑in settings and a tiny plugin.</p>
+    <div class="content">
+<h2>Why the Built‑In Setting Falls Short</h2>
+<p>The setting &quot;translate_tabs_to_spaces&quot; only controls new indentation. Existing spaces in a file stay untouched, so you still see mixed whitespace after opening a file that was edited elsewhere.</p>
+<h2>Set the Core Settings</h2>
+<p>Enable tab‑based indentation and let Sublime detect the file’s style. Place the following in Preferences → Settings – User:</p>
+<pre><code>{
+  &quot;translate_tabs_to_spaces&quot;: false,
+  &quot;detect_indentation&quot;: true,
+  &quot;auto_indent&quot;: true,
+  &quot;smart_indent&quot;: true
+}</code></pre>
+<h2>Reindent to Convert Spaces</h2>
+<p>The &quot;reindent&quot; command rewrites the file according to the current settings, turning runs of spaces into tabs. Run it manually with:</p>
+<p>Ctrl+Shift+P → Reindent Lines</p>
+<p>To automate it, use a small event listener:</p>
+<pre><code>import sublime
+import sublime_plugin
+
+class ConvertSpacesOnSave(sublime_plugin.EventListener):
+    def on_pre_save(self, view):
+        if view.settings().get(&#x27;convert_spaces_on_save&#x27;):
+            view.run_command(&#x27;reindent&#x27;, {&quot;single_line&quot;: False})</code></pre>
+<h2>Hook It into Open and Save</h2>
+<p>Attach the same logic to the on_load event so the file is cleaned as soon as it opens:</p>
+<p>def on_load(self, view):
+        if view.settings().get(&#x27;convert_spaces_on_load&#x27;):
+            view.run_command(&#x27;reindent&#x27;, {&quot;single_line&quot;: False})</p>
+<pre><code>class ConvertSpacesOnLoad(sublime_plugin.EventListener):
+    def on_load(self, view):
+        if view.settings().get(&#x27;convert_spaces_on_load&#x27;):
+            view.run_command(&#x27;reindent&#x27;, {&quot;single_line&quot;: False})</code></pre>
+<h2>Quick Checklist</h2>
+<p>1. Set &quot;translate_tabs_to_spaces&quot;: false.
+2. Enable &quot;detect_indentation&quot;.
+3. Add the ConvertSpacesOnSave listener.
+4. Toggle the flags &quot;convert_spaces_on_save&quot; or &quot;convert_spaces_on_load&quot; in the view’s settings to activate the plugin for a file or globally.</p>
+<p><strong>Takeaway:</strong> Run the built‑in reindent command on pre_save (or on_load) to turn spaces into tabs automatically.</p>
+<h2>People also ask</h2>
+<h3>Does reindent affect code formatting?</h3>
+<p>Reindent only changes indentation; it preserves line breaks and other syntax.</p>
+<h3>Can I limit the conversion to specific file types?</h3>
+<p>Yes—add the listener to a plugin and check view.match_selector(&quot;*&quot;, &quot;source.python&quot;) before running reindent.</p>
+<h3>What if I want to keep mixed tabs and spaces?</h3>
+<p>Disable the plugin or set &quot;convert_spaces_on_save&quot; to false in the view’s settings.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/22529265/sublime-text-3-convert-spaces-to-tabs" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

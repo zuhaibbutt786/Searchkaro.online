@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "title": "Control Whitespace in HTML: Spaces, Tabs, and CSS Tricks",
+      "slug": "control-whitespace-in-html-spaces-tabs-and-css-tricks",
+      "date": "2026-12-04",
+      "excerpt": "Learn how to preserve spaces, tabs, and line breaks in HTML using CSS and other techniques.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Read Full Lines with std::cin in C++: Handling Spaces & Structs",
+      "slug": "read-full-lines-with-stdcin-in-c-handling-spaces-structs",
+      "date": "2026-12-04",
+      "excerpt": "Learn how to use std::getline to capture entire user input, including spaces, and store it in struct members.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Remove All Whitespace from a Python String Quickly",
+      "slug": "remove-all-whitespace-from-a-python-string-quickly",
+      "date": "2026-12-04",
+      "excerpt": "Learn how to strip every space, tab, and newline from a string in Python using built-in methods and regex.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Create a Windows .exe from a Node.js app \u2013 simple packaging guide",
+      "slug": "create-a-windows-exe-from-a-nodejs-app-simple-packaging-guide",
+      "date": "2026-12-04",
+      "excerpt": "Learn how to turn a Node.js script into a standalone .exe for Windows using tools like pkg or nexe, without shipping the full Node runtime.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Python: Join List Items into a Space\u2011Separated String",
+      "slug": "python-join-list-items-into-a-spaceseparated-string",
+      "date": "2026-12-04",
+      "excerpt": "Convert a Python list into a string with spaces using str.join, f\u2011strings, or list comprehensions for clean, efficient code.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Convert Spaces to Tabs Automatically in Sublime Text 3",
+      "slug": "convert-spaces-to-tabs-automatically-in-sublime-text-3",
+      "date": "2026-12-04",
+      "excerpt": "Learn how to force Sublime Text 3 to replace spaces with tabs on open or save, using built\u2011in settings and a tiny plugin.",
+      "source": "stackoverflow"
+    },
+    {
       "title": "Stage only modified files in Git, ignoring untracked files",
       "slug": "stage-only-modified-files-in-git-ignoring-untracked-files",
       "date": "2026-11-27",

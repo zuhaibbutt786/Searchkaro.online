@@ -181,6 +181,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://searchkaro.online/blog/control-whitespace-in-html-spaces-tabs-and-css-tricks.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searchkaro.online/blog/convert-spaces-to-tabs-automatically-in-sublime-text-3.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searchkaro.online/blog/create-a-windows-exe-from-a-nodejs-app-simple-packaging-guide.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://searchkaro.online/blog/create-clickable-hyperlinks-in-powershell-console-output.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.6</priority>
@@ -481,7 +496,22 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://searchkaro.online/blog/python-join-list-items-into-a-spaceseparated-string.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://searchkaro.online/blog/python-str-vs-repr-when-to-use-each.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searchkaro.online/blog/read-full-lines-with-stdcin-in-c-handling-spaces-structs.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searchkaro.online/blog/remove-all-whitespace-from-a-python-string-quickly.html</loc>
     <lastmod>2026-12-04</lastmod>
     <priority>0.6</priority>
   </url>
