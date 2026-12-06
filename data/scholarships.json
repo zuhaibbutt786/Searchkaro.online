@@ -1,38 +1,325 @@
 {
-  "updated_at": "2026-11-29T14:00:52.258124+00:00",
+  "updated_at": "2026-12-06T14:16:06.838804+00:00",
   "items": [
     {
-      "title": "New MS & PhD Scholarships at Oxford, NTU, Stockholm & Geneva",
-      "slug": "new-ms-phd-scholarships-at-oxford-ntu-stockholm-geneva",
-      "url": "https://www.scholars4dev.com/new-scholarships-23-november-2026/",
-      "summary": "Scholars4Dev has just added a fresh batch of fully funded scholarships for master's and doctoral candidates at top universities in the UK, Singapore, Sweden and Switzerland. These awards cover tuition, living expenses and travel for eligible students from Pakistan, India and around the world. Deadlines are approaching fast, so check the portal for the most up‑to‑date details and start your application today.",
-      "meta_description": "Discover the latest MS and PhD scholarships at Oxford, NTU, Stockholm and Geneva. Open to Pakistani and Indian students seeking global study opportunities. Apply now via Scholars4Dev.",
+      "title": "Bocconi University PhD Fellowships – Study in Italy for Pakistani & Indian Students",
+      "slug": "bocconi-university-phd-fellowships-study-in-italy-for-pakistani-indian-students",
+      "url": "https://www.scholars4dev.com/bocconi-university-phd-fellowships/",
+      "summary": "Bocconi University in Milan offers 59 fully funded PhD fellowships for the 2027‑28 academic year. Each fellowship provides a €27,000 annual stipend and waives tuition fees. The program welcomes applicants of any citizenship, making it ideal for students from Pakistan, India and around the world. Applications close on 18 January 2027 (with a later deadline of 8 February 2027 for two specific programmes).",
+      "meta_description": "Apply for Bocconi University PhD Fellowships in Milan. Open to Pakistani, Indian and global candidates. €27,000 stipend, tuition waived, deadline 18 Jan 2027. Learn eligibility, benefits and how to apply.",
       "eligibility": [
-        "Citizens of Pakistan or India (or other nationalities) with a minimum 3.0 GPA/CGPA.",
-        "Accepted offer for an MS or PhD program at Oxford, NTU, Stockholm University or University of Geneva.",
-        "English proficiency proven by IELTS ≥6.5 or TOEFL ≥80, and a strong research proposal."
+        "Citizenship of any country – open to Pakistani, Indian and all international applicants.",
+        "A strong academic record with a relevant master’s degree (or equivalent) in the chosen field.",
+        "Proficiency in English (TOEFL/IELTS) or Italian, depending on the programme’s language of instruction."
       ],
       "benefits": [
-        "Full tuition waiver plus a living stipend that covers accommodation, food and health insurance.",
-        "Travel grant, mentorship from faculty, and access to international research networks."
+        "Annual stipend of €27,000 to cover living expenses in Milan.",
+        "Full tuition fee waiver for the entire PhD duration."
       ],
       "how_to_apply": [
-        "Create or log in to your Scholars4Dev account and locate the scholarship listing.",
-        "Upload required documents (transcripts, English test scores, research proposal, recommendation letters).",
-        "Submit the online application before the deadline shown on the scholarship page."
+        "Create an account on the Bocconi online application portal.",
+        "Upload required documents: academic transcripts, CV, research proposal, recommendation letters, and language test scores.",
+        "Submit the completed application before the 18 January 2027 deadline (or 8 February 2027 for the two special programmes)."
+      ],
+      "faqs": [
+        {
+          "q": "Can I apply if I am currently enrolled in a master’s program in Pakistan or India?",
+          "a": "Yes. You may apply as long as you will have completed your master’s degree before the start of the PhD programme."
+        },
+        {
+          "q": "Is the fellowship available to students who prefer to study in English?",
+          "a": "Most PhD programmes at Bocconi are taught in English, and the fellowship covers tuition regardless of the language of instruction."
+        },
+        {
+          "q": "Will the stipend cover health insurance and travel costs?",
+          "a": "The €27,000 stipend is intended for living expenses. Health insurance is mandatory and must be arranged separately; travel costs are not included."
+        },
+        {
+          "q": "What are the two programmes with the later deadline of 8 February 2027?",
+          "a": "Bocconi lists two specific research tracks with a February deadline; check the official fellowship page for the exact programme names."
+        }
+      ],
+      "keywords": [
+        "Bocconi University PhD Fellowship",
+        "Pakistan",
+        "India"
+      ],
+      "level": "PhD",
+      "region": "Europe",
+      "source": "www.scholars4dev.com",
+      "published": "Wed, 02 Dec 2026 08:30:00 +0000",
+      "page": "p/bocconi-university-phd-fellowships-study-in-italy-for-pakistani-indian-students.html"
+    },
+    {
+      "title": "New MS & PhD Scholarships in UK, Flanders, France & Netherlands",
+      "slug": "new-ms-phd-scholarships-in-uk-flanders-france-netherlands",
+      "url": "https://www.scholars4dev.com/new-scholarships-30-november-2026/",
+      "summary": "Scholars4Dev has just added a fresh batch of fully funded MS and PhD scholarships across Europe, targeting high‑achieving students from Pakistan and India. The opportunities span the United Kingdom, the Flemish region of Belgium, France, and the Netherlands, offering tuition waivers, living stipends and research support. These awards are open to a wide range of disciplines and prioritize merit and potential. Apply now to secure a place in world‑class universities and advance your academic career.",
+      "meta_description": "Explore the newest MS and PhD scholarships for Pakistani and Indian students to study in the UK, Flanders, France, and the Netherlands – generous funding, open eligibility, and step‑by‑step application guide.",
+      "eligibility": [
+        "Citizens of Pakistan or India (or permanent residents) with a recognized bachelor's degree.",
+        "Minimum GPA/percentage as specified by each scholarship (typically 3.0/70% or higher).",
+        "Proof of English proficiency (IELTS, TOEFL, or equivalent) meeting the host university’s requirement."
+      ],
+      "benefits": [
+        "Full tuition waiver plus a monthly living stipend covering accommodation and daily expenses.",
+        "Travel grant for round‑trip airfare and a research allowance for project‑related costs."
+      ],
+      "how_to_apply": [
+        "Visit the Scholars4Dev portal and click the scholarship you wish to apply for.",
+        "Download the official application pack, prepare required documents (transcripts, CV, research proposal, language scores).",
+        "Submit the completed application through the university’s online portal before the deadline and upload a copy to Scholars4Dev for tracking."
       ],
       "faqs": [
         {
           "q": "Can I apply for more than one scholarship at the same time?",
-          "a": "Yes, you may submit separate applications for each university as long as you meet the individual eligibility criteria."
+          "a": "Yes, you may submit separate applications for each scholarship as long as you meet the individual eligibility criteria and deadlines."
         },
         {
-          "q": "Do I need to have a confirmed admission offer before applying?",
-          "a": "A conditional offer is acceptable; you must provide proof of admission once the scholarship committee requests it."
+          "q": "Will the scholarships cover family members or dependents?",
+          "a": "Most European scholarships provide a stipend for the student only; however, some programs offer a modest allowance for dependents – check each award’s details."
         }
       ],
       "keywords": [
-        "MS PhD scholarships abroad",
+        "MS PhD scholarships Europe",
+        "pakistan",
+        "india"
+      ],
+      "level": "MS/PhD",
+      "region": "Europe",
+      "source": "www.scholars4dev.com",
+      "published": "Mon, 30 Nov 2026 11:52:37 +0000",
+      "page": "p/new-ms-phd-scholarships-in-uk-flanders-france-netherlands.html"
+    },
+    {
+      "title": "Top 15+ UK Scholarships for MS/PhD: Full Guide for 2024-25",
+      "slug": "top-15-uk-scholarships-for-msphd-full-guide-for-2024-25",
+      "url": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students/",
+      "summary": "The United Kingdom offers numerous prestigious scholarship opportunities for international students pursuing Master's and Doctoral degrees. These awards, funded by the British Government and leading universities, cover tuition fees and living expenses. This guide details the top 15+ scholarships available to students from Pakistan, India, and other global regions. It provides essential information on eligibility criteria, benefits, and application strategies to help you secure funding.",
+      "meta_description": "Discover 15+ top UK scholarships for MS and PhD students from Pakistan and India. Learn eligibility, benefits, and how to apply for free study in the UK.",
+      "eligibility": [
+        "Hold a strong academic record with a relevant undergraduate or master's degree.",
+        "Demonstrate leadership potential, research excellence, or community impact.",
+        "Meet specific language proficiency requirements, such as IELTS or TOEFL scores.",
+        "Be a citizen of an eligible country, including Pakistan, India, and other nations."
+      ],
+      "benefits": [
+        "Full or partial coverage of tuition fees for MS and PhD programs.",
+        "Monthly living stipend to cover accommodation, food, and travel costs.",
+        "Access to world-class research facilities and networking opportunities in the UK."
+      ],
+      "how_to_apply": [
+        "Research specific scholarship deadlines and prepare required documents like transcripts and CVs.",
+        "Draft a compelling personal statement or research proposal tailored to the scholarship's goals.",
+        "Submit applications directly through university portals or government scholarship platforms before the deadline."
+      ],
+      "faqs": [
+        {
+          "q": "Can students from Pakistan and India apply for these UK scholarships?",
+          "a": "Yes, most major UK scholarships are open to international students, including those from Pakistan and India, provided they meet the academic and language requirements."
+        },
+        {
+          "q": "Do these scholarships cover travel costs?",
+          "a": "Many full scholarships include an airfare allowance, but coverage varies by award. Always check the specific terms for each scholarship."
+        },
+        {
+          "q": "Is it possible to study in the UK for free?",
+          "a": "While no scholarship covers every single expense, full scholarships cover tuition and living costs, significantly reducing or eliminating the need for personal funds."
+        }
+      ],
+      "keywords": [
+        "UK scholarships for international students",
+        "pakistan",
+        "india",
+        "ms scholarships uk",
+        "phd funding uk",
+        "chevening scholarship",
+        "commonwealth scholarship"
+      ],
+      "level": "MS/PhD",
+      "region": "Europe",
+      "source": "www.scholars4dev.com",
+      "published": "Mon, 30 Nov 2026 11:11:00 +0000",
+      "page": "p/top-15-uk-scholarships-for-msphd-full-guide-for-2024-25.html"
+    },
+    {
+      "title": "ASBS Global Impact Scholarship for MS/PhD Students in Pakistan and India",
+      "slug": "asbs-global-impact-scholarship-for-msphd-students-in-pakistan-and-india",
+      "url": "https://www.scholars4dev.com/asbs-global-impact-scholarship/",
+      "summary": "The Adam Smith Business School (ASBS) offers the ASBS Global Impact Scholarship for exceptional Pakistani and Indian students seeking MS or PhD degrees abroad. This award supports resilient, curious individuals committed to driving positive change through their academic and personal endeavors.",
+      "meta_description": "",
+      "eligibility": [
+        "Nationals of Pakistan or India",
+        "Applying for MS or PhD degrees at ASBS",
+        "Demonstrated resilience, curiosity, and commitment to positive change"
+      ],
+      "benefits": [
+        "Stipend for tuition fees and living expenses",
+        "Opportunity to study at a reputable institution",
+        "Access to ASBS resources and networks"
+      ],
+      "how_to_apply": [
+        "Step 1: Research and apply for admission to ASBS",
+        "Step 2: Submit a scholarship application along with required documents",
+        "Step 3: Ensure eligibility criteria are met and provide a statement on resilience, curiosity, and commitment to positive change"
+      ],
+      "faqs": [
+        {
+          "q": "When is the scholarship deadline?",
+          "a": "Please refer to the ASBS website for the latest scholarship deadline information."
+        },
+        {
+          "q": "What are the required documents for the scholarship application?",
+          "a": "Applicants must provide their admission application, academic transcripts, reference letters, and a statement on resilience, curiosity, and commitment to positive change."
+        }
+      ],
+      "keywords": [
+        "ASBS Global Impact Scholarship",
+        "MS/PhD",
+        "scholarship",
+        "Pakistan",
+        "India"
+      ],
+      "level": "MS/PhD",
+      "region": "Worldwide",
+      "source": "www.scholars4dev.com",
+      "published": "Mon, 30 Nov 2026 11:07:00 +0000",
+      "page": "p/asbs-global-impact-scholarship-for-msphd-students-in-pakistan-and-india.html"
+    },
+    {
+      "title": "Ruth First Scholarship for Southern Africans at Durham University (MS)",
+      "slug": "ruth-first-scholarship-for-southern-africans-at-durham-university-ms",
+      "url": "https://www.scholars4dev.com/ruth-first-scholarships-for-southern-africans-at-durham-university/",
+      "summary": "The Ruth First Scholarship offers a fully-funded Master's degree for southern African students passionate about community and voluntary work. At Durham University in the UK, this scholarship covers tuition, living allowance, accommodation, meals, and flights. Apply by 1 March 2027. Apply now.",
+      "meta_description": "",
+      "eligibility": [
+        "Southern African nationality",
+        "Commitment to community and voluntary work",
+        "Proficiency in English",
+        "Meet Durham University admission requirements"
+      ],
+      "benefits": [
+        "Fully-funded Master's degree at Durham University",
+        "Tuition fees covered",
+        "Living allowance",
+        "Accommodation, meals, and flights provided",
+        "Opportunity to study in the UK"
+      ],
+      "how_to_apply": [
+        "Step 1: Research and confirm eligibility criteria",
+        "Step 2: Apply for admission to Durham University",
+        "Step 3: Submit the Ruth First Scholarship application along with your admission application",
+        "Step 4: Ensure all required documents are included",
+        "Step 5: Submit by the scholarship deadline (1 March 2027)"
+      ],
+      "faqs": [
+        {
+          "q": "What is the scholarship deadline?",
+          "a": "The scholarship deadline for the Ruth First Scholarship is 1 March 2027."
+        },
+        {
+          "q": "What is the application process?",
+          "a": "To apply for the Ruth First Scholarship, follow these steps: research and confirm eligibility, apply for admission to Durham University, submit the scholarship application along with your admission application, ensure required documents are included, and submit by the scholarship deadline (1 March 2027)."
+        },
+        {
+          "q": "What is the scholarship for?",
+          "a": "The Ruth First Scholarship is a fully-funded Master's degree at Durham University for southern African students passionate about community and voluntary work. The scholarship covers tuition fees, living allowance, accommodation, meals, and flights."
+        }
+      ],
+      "keywords": [
+        "Ruth First Scholarship",
+        "MS",
+        "Durham University",
+        "Southern Africans",
+        "community work"
+      ],
+      "level": "MS",
+      "region": "Europe",
+      "source": "www.scholars4dev.com",
+      "published": "Mon, 30 Nov 2026 11:06:00 +0000",
+      "page": "p/ruth-first-scholarship-for-southern-africans-at-durham-university-ms.html"
+    },
+    {
+      "title": "LSE PhD Studentships for International Students 2027-28",
+      "slug": "lse-phd-studentships-for-international-students-2027-28",
+      "url": "https://www.scholars4dev.com/lse-phd-studentships/",
+      "summary": "The London School of Economics and Political Science (LSE) offers fully funded PhD studentships for the 2027-28 academic year. These awards are open to international students from all nationalities, including those from Pakistan and India. The funding covers full tuition fees and provides an annual stipend for four years of study. Applicants can pursue research in any discipline at LSE.",
+      "meta_description": "Apply for LSE PhD Studentships 2027-28. Full fees and stipend for Pakistani and Indian students. Global PhD funding in UK. Check eligibility now.",
+      "eligibility": [
+        "Open to UK and international students of all nationalities",
+        "Must be applying for a PhD programme at LSE",
+        "Applicants must meet the specific entry requirements of their chosen department"
+      ],
+      "benefits": [
+        "Covers full tuition fees for four years",
+        "Provides an annual stipend for the duration of the PhD"
+      ],
+      "how_to_apply": [
+        "Prepare your application for the specific LSE PhD programme",
+        "Submit your application before the 13 January 2027 deadline",
+        "Ensure you meet the academic and language requirements for your field"
+      ],
+      "faqs": [
+        {
+          "q": "Are Pakistani and Indian students eligible for LSE PhD Studentships?",
+          "a": "Yes, the studentships are open to international students of all nationalities, including those from Pakistan and India."
+        },
+        {
+          "q": "What does the LSE PhD Studentship cover?",
+          "a": "The studentship covers full tuition fees and provides an annual stipend for four years of PhD study."
+        },
+        {
+          "q": "When is the deadline for LSE PhD Studentships 2027-28?",
+          "a": "The deadline for most programmes is 13 January 2027."
+        }
+      ],
+      "keywords": [
+        "LSE PhD Studentships",
+        "PhD funding UK",
+        "pakistan",
+        "india",
+        "international PhD scholarships"
+      ],
+      "level": "PhD",
+      "region": "Europe",
+      "source": "www.scholars4dev.com",
+      "published": "Mon, 30 Nov 2026 11:02:00 +0000",
+      "page": "p/lse-phd-studentships-for-international-students-2027-28.html"
+    },
+    {
+      "title": "New Scholarships at Oxford, NTU, Stockholm and Geneva",
+      "slug": "new-scholarships-at-oxford-ntu-stockholm-and-geneva",
+      "url": "https://www.scholars4dev.com/new-scholarships-23-november-2026/",
+      "summary": "The latest scholarships added or updated on Scholars4Dev, soonest deadline first. The post New Scholarships at Oxford, NTU, Stockholm and Geneva first appeared on Scholars4DeV .",
+      "meta_description": "The latest scholarships added or updated on Scholars4Dev, soonest deadline first. The post New Scholarships at Oxford, NTU, Stockholm and Geneva first appe",
+      "eligibility": [
+        "Open to applicants seeking MS/PhD opportunities",
+        "Valid passport and academic documents as required",
+        "Meet host country language/entry rules"
+      ],
+      "benefits": [
+        "See official listing for funding or salary details",
+        "International exposure and career growth"
+      ],
+      "how_to_apply": [
+        "Read the official announcement carefully",
+        "Prepare CV, transcripts, and recommendation letters",
+        "Submit before the deadline on the official portal"
+      ],
+      "faqs": [
+        {
+          "q": "Is this fully funded?",
+          "a": "Funding varies — confirm on the official page before applying."
+        },
+        {
+          "q": "Can students from Pakistan or India apply?",
+          "a": "Many listings are open internationally; check nationality rules on the source page."
+        }
+      ],
+      "keywords": [
+        "scholarship",
+        "ms/phd",
+        "worldwide",
         "pakistan",
         "india"
       ],
@@ -40,87 +327,103 @@
       "region": "Worldwide",
       "source": "www.scholars4dev.com",
       "published": "Mon, 23 Nov 2026 09:47:00 +0000",
-      "page": "p/new-ms-phd-scholarships-at-oxford-ntu-stockholm-geneva.html"
+      "page": "p/new-scholarships-at-oxford-ntu-stockholm-and-geneva.html"
     },
     {
-      "title": "Top 20+ Sweden Scholarships for MS & PhD International Students",
-      "slug": "top-20-sweden-scholarships-for-ms-phd-international-students",
+      "title": "Top 20+ Scholarships in Sweden for MS, PhD Students (Global)",
+      "slug": "top-20-scholarships-in-sweden-for-ms-phd-students-global",
       "url": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
-      "summary": "Sweden offers a robust ecosystem of funding opportunities for international postgraduate students. These scholarships are provided by the Swedish government, universities, and external organizations to attract top talent. This guide details over 20 options specifically relevant for Master's and PhD candidates. It covers key eligibility criteria and application steps for students from Pakistan, India, and other global regions.",
-      "meta_description": "Discover 20+ scholarships in Sweden for MS and PhD. Learn eligibility, benefits, and how to apply for Pakistani and Indian students studying in Europe.",
+      "summary": "Explore a comprehensive list of 20+ scholarships in Sweden for MS, PhD students from Pakistan and India, catering to global applicants seeking MS, PhD opportunities in Europe.",
+      "meta_description": "",
       "eligibility": [
-        "Admission to a full-time Master's or PhD program at a Swedish university",
-        "Strong academic record with relevant prior degree",
-        "Proficiency in English (IELTS/TOEFL) or Swedish, depending on the program"
+        "Nationals of Pakistan or India",
+        "MS, PhD students",
+        "Applicants seeking to study in Sweden",
+        "Applicants interested in European scholarships",
+        "Applicants from Pakistan and India"
       ],
       "benefits": [
-        "Covers tuition fees and provides a monthly living stipend",
-        "Enhances global career prospects with a European degree"
+        "Financial assistance for MS and PhD studies",
+        "Covering tuition fees and living expenses",
+        "Opportunities to network with peers and scholars",
+        "Access to Swedish higher education institutions",
+        "Potential for future career prospects in Sweden or globally"
       ],
       "how_to_apply": [
-        "Secure admission or conditional acceptance to a Swedish university program",
-        "Identify specific scholarships listed on the university or government portals",
-        "Submit the scholarship application with required documents before the deadline"
+        "Research and select suitable scholarship opportunities",
+        "Check eligibility criteria and application requirements",
+        "Gather necessary documents and transcripts",
+        "Contact Swedish embassies or educational institutions for guidance",
+        "Submit applications before the specified deadline"
       ],
       "faqs": [
         {
-          "q": "Do Pakistani and Indian students need a separate visa for scholarships?",
-          "a": "Yes, you need a residence permit for studies. The scholarship helps cover costs but does not replace the visa application process."
+          "q": "What are the scholarship deadlines?",
+          "a": "Please note that scholarship deadlines can vary. We recommend researching specific scholarship opportunities and contacting Swedish embassies or educational institutions for accurate information on application deadlines."
         },
         {
-          "q": "Are these scholarships available for both MS and PhD?",
-          "a": "Yes, the list includes options for both Master's and PhD levels, though specific funds may target one level exclusively."
+          "q": "Are there any specific requirements for Pakistani or Indian students?",
+          "a": "Yes, Pakistani and Indian students are specifically mentioned as eligible in many of the scholarship opportunities listed. However, please ensure you thoroughly review the eligibility criteria for each scholarship to confirm your suitability."
+        },
+        {
+          "q": "Can I apply for more than one scholarship?",
+          "a": "It is recommended to apply for scholarships that suit your academic background, interests, and needs. However, make sure to carefully read the guidelines of each scholarship and avoid exceeding the application limits mentioned."
+        },
+        {
+          "q": "What are the scholarship application processes?",
+          "a": "Scholarship application processes may vary. We suggest researching individual scholarship opportunities and reaching out to Swedish embassies or educational institutions for detailed guidance on the application process."
         }
       ],
       "keywords": [
         "scholarships in Sweden",
-        "pakistan",
-        "india",
-        "MS scholarships",
-        "PhD funding"
+        "MS",
+        "PhD",
+        "international students",
+        "Pakistan",
+        "India"
       ],
       "level": "MS/PhD",
       "region": "Europe",
       "source": "www.scholars4dev.com",
       "published": "Mon, 23 Nov 2026 09:08:00 +0000",
-      "page": "p/top-20-sweden-scholarships-for-ms-phd-international-students.html"
+      "page": "p/top-20-scholarships-in-sweden-for-ms-phd-students-global.html"
     },
     {
-      "title": "Geneva Academy Scholarships for MS/PhD Students in International Humanitarian Law & Human Rights (Pakistan, India Applicants)",
-      "slug": "geneva-academy-scholarships-for-msphd-students-in-international-humanitarian-law-human-rig",
+      "title": "Geneva Academy LLM Scholarships for Pakistani and Indian Students: Study International Humanitarian Law & Human Rights (MS/PhD)",
+      "slug": "geneva-academy-llm-scholarships-for-pakistani-and-indian-students-study-international-huma",
       "url": "https://www.scholars4dev.com/geneva-academy-of-international-humanitarian-law-and-human-rights-scholarships/",
-      "summary": "Exciting opportunity for Pakistani and Indian students to pursue MS/PhD in International Humanitarian Law & Human Rights at Geneva Academy with full scholarships. Apply before 17 Jan 2027.",
+      "summary": "Explore the Geneva Academy LLM Scholarships for Pakistani and Indian students to pursue an LLM in International Humanitarian Law and Human Rights (MS/PhD) in Geneva. These scholarships cover tuition fees and living expenses, offering a unique opportunity for eligible non-Western citizens. Apply by January 17, 2027.",
       "meta_description": "",
       "eligibility": [
-        "Eligible for MS/PhD students from non-Western countries.",
-        "Citizenship: Pakistan & India",
-        "Subject: International Humanitarian Law & Human Rights, International Crimes, Justice, and Human Rights"
+        "Eligible for MS/PhD students from eligible non-Western countries.",
+        "Nationals of Pakistan and India are encouraged to apply.",
+        "Applicants must have a first degree and be proficient in English."
       ],
       "benefits": [
-        "Full scholarships cover tuition fees & living expenses in Geneva.",
-        "Study one-year LLM-MAS programmes.",
-        "Opportunity for global career advancement"
+        "Full scholarships cover tuition fees and living expenses in Geneva.",
+        "Develop expertise in International Humanitarian Law and Human Rights.",
+        "Opportunity for MS/PhD students from Pakistan and India"
       ],
       "how_to_apply": [
-        "Step 1: Research and apply to the Geneva Academy.",
-        "Step 2: Prepare application materials including transcripts and research proposal.",
-        "Step 3: Submit application before deadline (17 Jan 2027)"
+        "Step 1: Research and ensure eligibility criteria are met.",
+        "Step 2: Submit your application through the Geneva Academy website by the deadline of January 17, 2027.",
+        "Step 3: Prepare a compelling application highlighting your academic achievements, research interests, and career goals."
       ],
       "faqs": [
         {
-          "q": "Can I apply if I'm not from a non-Western country?",
-          "a": "No, you must be a citizen of Pakistan or India and have MS/PhD status in International Humanitarian Law & Human Rights, International Crimes, Justice, and Human Rights."
+          "q": "What are the eligibility criteria for the Geneva Academy LLM Scholarships?",
+          "a": "Eligible applicants must be Pakistani or Indian national(s), have a first degree, and be proficient in English. They must also demonstrate exceptional academic potential and a strong research interest in International Humanitarian Law and Human Rights."
         },
         {
-          "q": "What is the scholarship coverage?",
-          "a": "The scholarships cover full tuition fees and living expenses in Geneva for one year LLM-MAS programmes."
+          "q": "Can I apply for both MS and PhD programmes?",
+          "a": "No, the Geneva Academy LLM Scholarships are specifically designed for MS/PhD students from eligible non-Western countries. If you are a Pakistani or Indian national, this opportunity can help you develop expertise in International Humanitarian Law and Human Rights."
         }
       ],
       "keywords": [
-        "Geneva Academy Scholarships",
-        "MS/PhD",
+        "Geneva Academy LLM Scholarships",
         "International Humanitarian Law",
         "Human Rights",
+        "MS/PhD",
         "Pakistan",
         "India"
       ],
@@ -128,334 +431,59 @@
       "region": "Worldwide",
       "source": "www.scholars4dev.com",
       "published": "Mon, 23 Nov 2026 09:07:00 +0000",
-      "page": "p/geneva-academy-scholarships-for-msphd-students-in-international-humanitarian-law-human-rig.html"
+      "page": "p/geneva-academy-llm-scholarships-for-pakistani-and-indian-students-study-international-huma.html"
     },
     {
-      "title": "Stockholm University MS Scholarships for International Students",
-      "slug": "stockholm-university-ms-scholarships-for-international-students",
+      "title": "Stockholm University MS Scholarships for International Students 2027-28",
+      "slug": "stockholm-university-ms-scholarships-for-international-students-2027-28",
       "url": "https://www.scholars4dev.com/stockholm-university-scholarships/",
-      "summary": "Stockholm University offers full tuition fee scholarships for Master's programmes to students from outside the EU/EEA and Switzerland. This is a prime opportunity for candidates from Pakistan and India to study in Sweden without tuition burden. Applicants must first secure admission to their chosen programme before applying for the scholarship. The process involves a separate application after admission results are announced.",
-      "meta_description": "Apply for Stockholm University MS scholarships covering full tuition. Learn eligibility, deadlines, and steps for students from Pakistan and India.",
+      "summary": "Stockholm University in Sweden offers fully funded scholarships covering the entire tuition fee for Master's programmes in the 2027-28 academic year. The scholarships are open to students from Pakistan, India and other non‑EU/EEA countries who will pay tuition fees. Applications must be submitted by 15 January 2027, and scholarship candidates can apply after receiving admission results on 1 April 2027. This is a prime opportunity to study in Europe without tuition costs.",
+      "meta_description": "Apply for fully funded Stockholm University MS scholarships for 2027-28. Open to Pakistan, India & global students outside EU/EEA. Deadline 15 Jan 2027.",
       "eligibility": [
-        "Applicants must be from outside the EU/EEA and Switzerland.",
-        "Students must be paying tuition fees for their Master's programme.",
-        "Applicants must have been admitted to a Master's programme at Stockholm University."
+        "Citizens of Pakistan, India or any non‑EU/EEA country (including Switzerland).",
+        "Accepted into a Master's programme at Stockholm University for the 2027‑28 academic year.",
+        "Will be required to pay tuition fees (the scholarship covers these fees).",
+        "Meet the university's academic and language requirements."
       ],
       "benefits": [
-        "Covers the entire tuition fee for the Master's programme.",
-        "Enables high-quality education in Sweden for international students."
+        "Full coverage of the Master's programme tuition fee at Stockholm University.",
+        "Opportunity to study in a top European university with access to world‑class research facilities."
       ],
       "how_to_apply": [
-        "Apply for your desired Master's programme by the specified deadline (e.g., 15 January 2027).",
-        "Wait for admission results to be announced (typically around 1 April).",
-        "Submit a separate scholarship application after receiving your admission offer."
+        "Submit your Master's programme application to Stockholm University by the university's deadline (usually early January).",
+        "Wait for admission results, announced on 1 April 2027.",
+        "After receiving an admission offer, complete the scholarship application form before the scholarship deadline (30 March 2027 for the previous round, check the 2027‑28 deadline on the university website)."
       ],
       "faqs": [
         {
-          "q": "Do students from Pakistan and India qualify for these scholarships?",
-          "a": "Yes, as Pakistan and India are outside the EU/EEA and Switzerland, their citizens are eligible if they pay tuition fees."
+          "q": "Can I apply for the scholarship if I am from Pakistan or India?",
+          "a": "Yes. The scholarship is open to all students from outside the EU/EEA and Switzerland, including Pakistan and India."
         },
         {
-          "q": "When should I apply for the scholarship?",
-          "a": "You must apply for the scholarship only after you have been admitted to the programme, following the release of admission results."
+          "q": "Do I need to have a scholarship before I apply for admission?",
+          "a": "No. You first apply for admission to the Master's programme. If you are admitted (results on 1 April 2027), you can then apply for the scholarship."
+        },
+        {
+          "q": "What does the scholarship cover?",
+          "a": "It covers the entire tuition fee for the selected Master's programme at Stockholm University. It does not include living expenses or travel costs."
+        },
+        {
+          "q": "Is there a separate deadline for the scholarship application?",
+          "a": "Yes. After you receive your admission offer, you must submit the scholarship application by the deadline announced for the 2027‑28 cycle (check the official page for the exact date)."
         }
       ],
       "keywords": [
-        "Stockholm University scholarships",
-        "Sweden MS scholarships",
-        "pakistan",
-        "india"
+        "Stockholm University MS scholarships",
+        "Pakistan",
+        "India",
+        "study in Sweden",
+        "full tuition scholarship Europe"
       ],
       "level": "MS",
       "region": "Europe",
       "source": "www.scholars4dev.com",
       "published": "Mon, 23 Nov 2026 08:42:00 +0000",
-      "page": "p/stockholm-university-ms-scholarships-for-international-students.html"
-    },
-    {
-      "title": "Ertegun Graduate Scholarships in Humanities at Oxford University (MS/PhD/Job Role Keywords)",
-      "slug": "ertegun-graduate-scholarships-in-humanities-at-oxford-university-msphdjob-role-keywords",
-      "url": "https://www.scholars4dev.com/ertegun-graduate-scholarships-oxford/",
-      "summary": "Eligible Pakistani and Indian students can apply for Ertegun Graduate Scholarships in Humanities at Oxford University. These scholarships cover full fees and living costs for Master's or Doctoral studies. Deadline: 5 January 2027. Apply now.",
-      "meta_description": "",
-      "eligibility": [
-        "Nationals of Pakistan or India",
-        "Applying for Master's (MS) or Doctoral (PhD) degrees",
-        "Interests in job roles related to humanities"
-      ],
-      "benefits": [
-        "Full tuition fees",
-        "Living cost grant",
-        "Opportunity to study at Oxford University"
-      ],
-      "how_to_apply": [
-        "Step 1: Research and apply to a humanities-related program at Oxford University",
-        "Step 2: Submit Ertegun Scholarship application through Oxford's online portal",
-        "Step 3: Meet the application deadline (5 January 2027)"
-      ],
-      "faqs": [
-        {
-          "q": "What are the scholarship's eligibility criteria?",
-          "a": "Scholarship eligibility includes Pakistani and Indian nationals, applicants pursuing humanities-related Master's (MS) or Doctoral (PhD) degrees, and those interested in job roles related to humanities."
-        },
-        {
-          "q": "When is the scholarship application deadline?",
-          "a": "The Ertegun Graduate Scholarships application deadline is 5 January 2027."
-        }
-      ],
-      "keywords": [
-        "Ertegun Graduate Scholarships",
-        "Humanities",
-        "Oxford University",
-        "MS",
-        "PhD",
-        "job role",
-        "Pakistan",
-        "India"
-      ],
-      "level": "MS",
-      "region": "Europe",
-      "source": "www.scholars4dev.com",
-      "published": "Mon, 23 Nov 2026 08:41:00 +0000",
-      "page": "p/ertegun-graduate-scholarships-in-humanities-at-oxford-university-msphdjob-role-keywords.html"
-    },
-    {
-      "title": "Nanyang President’s Graduate Scholarship (NPGS) at NTU Singapore",
-      "slug": "nanyang-presidents-graduate-scholarship-npgs-at-ntu-singapore",
-      "url": "https://www.scholars4dev.com/nanyang-presidents-graduate-scholarship-ntu-singapore/",
-      "summary": "2027-28 Nanyang President's Graduate Scholarships are open to outstanding graduates and final-year students of all nationalities. The scholarship covers tuition, a monthly stipend of S$4,300 for international students and other allowances for a full-time PhD at Nanyang Technological University in Singapore. Deadline: 31 December 2026. Read more » The post Nanyang President’s Graduate Scholarship (NPGS) at NTU Singapore first appeared on Scholars4DeV .",
-      "meta_description": "2027-28 Nanyang President's Graduate Scholarships are open to outstanding graduates and final-year students of all nationalities. The scholarship covers tu",
-      "eligibility": [
-        "Open to applicants seeking PhD opportunities",
-        "Valid passport and academic documents as required",
-        "Meet host country language/entry rules"
-      ],
-      "benefits": [
-        "See official listing for funding or salary details",
-        "International exposure and career growth"
-      ],
-      "how_to_apply": [
-        "Read the official announcement carefully",
-        "Prepare CV, transcripts, and recommendation letters",
-        "Submit before the deadline on the official portal"
-      ],
-      "faqs": [
-        {
-          "q": "Is this fully funded?",
-          "a": "Funding varies — confirm on the official page before applying."
-        },
-        {
-          "q": "Can students from Pakistan or India apply?",
-          "a": "Many listings are open internationally; check nationality rules on the source page."
-        }
-      ],
-      "keywords": [
-        "scholarship",
-        "phd",
-        "worldwide",
-        "pakistan",
-        "india"
-      ],
-      "level": "PhD",
-      "region": "Worldwide",
-      "source": "www.scholars4dev.com",
-      "published": "Mon, 23 Nov 2026 08:40:00 +0000",
-      "page": "p/nanyang-presidents-graduate-scholarship-npgs-at-ntu-singapore.html"
-    },
-    {
-      "title": "10+ New MS & PhD Scholarships for International Students",
-      "slug": "10-new-ms-phd-scholarships-for-international-students",
-      "url": "https://www.scholars4dev.com/new-scholarships-16-november-2026/",
-      "summary": "This list highlights the latest fully funded MS and PhD opportunities for international students, with a focus on applicants from Pakistan and India. These scholarships cover tuition, living expenses, and travel costs to help you study abroad without financial burden. Updated regularly to include the newest openings with the soonest deadlines first.",
-      "meta_description": "Discover 10+ new MS and PhD scholarships for Pakistani and Indian students. Full funding, global opportunities, and latest deadlines listed here.",
-      "eligibility": [
-        "Holders of a relevant Bachelor's or Master's degree depending on the program level",
-        "Strong academic record and research potential for PhD candidates",
-        "Proficiency in English, usually demonstrated by TOEFL or IELTS scores"
-      ],
-      "benefits": [
-        "Full coverage of tuition fees and university costs",
-        "Monthly living stipend and health insurance for the duration of the study"
-      ],
-      "how_to_apply": [
-        "Review the specific eligibility criteria and required documents for each listed scholarship",
-        "Prepare your application package including transcripts, CV, and statement of purpose",
-        "Submit your application directly through the official university or scholarship provider portal before the deadline"
-      ],
-      "faqs": [
-        {
-          "q": "Are these scholarships open to students from Pakistan and India?",
-          "a": "Yes, the majority of these opportunities are open to international students, including those from Pakistan and India, provided they meet the academic and language requirements."
-        },
-        {
-          "q": "Do these scholarships cover travel and accommodation?",
-          "a": "Most fully funded programs include an airfare allowance and a monthly stipend that helps cover accommodation and living expenses, though specifics vary by provider."
-        }
-      ],
-      "keywords": [
-        "MS PhD scholarships",
-        "scholarships for Pakistan",
-        "scholarships for India",
-        "fully funded PhD",
-        "international students"
-      ],
-      "level": "MS/PhD",
-      "region": "Worldwide",
-      "source": "www.scholars4dev.com",
-      "published": "Mon, 16 Nov 2026 10:22:00 +0000",
-      "page": "p/10-new-ms-phd-scholarships-for-international-students.html"
-    },
-    {
-      "title": "EPFL Excellence Fellowships for MS Students: Study in Switzerland",
-      "slug": "epfl-excellence-fellowships-for-ms-students-study-in-switzerland",
-      "url": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
-      "summary": "EPFL Excellence Fellowships offer CHF 10,000/semester for outstanding MS students from Pakistan and India to study at École Polytechnique Fédérale de Lausanne in Switzerland. Apply by Dec 15, 2026 for courses starting Sep 2027. Learn more.",
-      "meta_description": "",
-      "eligibility": [
-        "Nationality: Any",
-        "Degree: MS",
-        "Location: Pakistan, India",
-        "English Proficiency: Required",
-        "Academic Background: Strong",
-        "Application Deadline: Dec 15, 2026"
-      ],
-      "benefits": [
-        "Stipend: CHF 10,000/semester",
-        "Research Opportunities",
-        "Access to EPFL Resources",
-        "Prepare for International Career",
-        "Networking with Global Scholars"
-      ],
-      "how_to_apply": [
-        "Step 1: Research and apply for EPFL programs",
-        "Step 2: Prepare MS application",
-        "Step 3: Submit MS application by Dec 15, 2026",
-        "Step 4: Attend visa interview and secure visa",
-        "Step 5: Move to Switzerland for an unforgettable MS experience",
-        "Step 6: Enjoy cultural activities and research opportunities at EPFL"
-      ],
-      "faqs": [
-        {
-          "q": "Are Pakistani and Indian students eligible for EPFL Excellence Fellowships?",
-          "a": "Yes, Pakistani and Indian students are eligible for EPFL Excellence Fellowships."
-        },
-        {
-          "q": "What is the stipend amount for EPFL Excellence Fellowships?",
-          "a": "The EPFL Excellence Fellowships provide a stipend of CHF 10,000 per semester for MS students."
-        },
-        {
-          "q": "What are the application deadlines for EPFL Excellence Fellowships?",
-          "a": "For Pakistani and Indian students, the application deadline for EPFL Excellence Fellowships is December 15, 2026."
-        },
-        {
-          "q": "What are the benefits of studying at EPFL?",
-          "a": "Studying at EPFL offers numerous benefits, including research opportunities, access to EPFL resources, and cultural immersion in Switzerland."
-        }
-      ],
-      "keywords": [
-        "EPFL Excellence Fellowships",
-        "MS students",
-        "Switzerland",
-        "scholarships",
-        "study abroad"
-      ],
-      "level": "MS",
-      "region": "Worldwide",
-      "source": "www.scholars4dev.com",
-      "published": "Mon, 16 Nov 2026 09:40:00 +0000",
-      "page": "p/epfl-excellence-fellowships-for-ms-students-study-in-switzerland.html"
-    },
-    {
-      "title": "Politecnico di Milano Merit-Based International Scholarships",
-      "slug": "politecnico-di-milano-merit-based-international-scholarships",
-      "url": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
-      "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 2026. Course starts September 2027. The post Politecnico di Milano Merit-Based International Scholarships first appeared on Scholars4DeV .",
-      "meta_description": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master",
-      "eligibility": [
-        "Open to applicants seeking MS opportunities",
-        "Valid passport and academic documents as required",
-        "Meet host country language/entry rules"
-      ],
-      "benefits": [
-        "See official listing for funding or salary details",
-        "International exposure and career growth"
-      ],
-      "how_to_apply": [
-        "Read the official announcement carefully",
-        "Prepare CV, transcripts, and recommendation letters",
-        "Submit before the deadline on the official portal"
-      ],
-      "faqs": [
-        {
-          "q": "Is this fully funded?",
-          "a": "Funding varies — confirm on the official page before applying."
-        },
-        {
-          "q": "Can students from Pakistan or India apply?",
-          "a": "Many listings are open internationally; check nationality rules on the source page."
-        }
-      ],
-      "keywords": [
-        "scholarship",
-        "ms",
-        "europe",
-        "pakistan",
-        "india"
-      ],
-      "level": "MS",
-      "region": "Europe",
-      "source": "www.scholars4dev.com",
-      "published": "Mon, 16 Nov 2026 09:39:00 +0000",
-      "page": "p/politecnico-di-milano-merit-based-international-scholarships.html"
-    },
-    {
-      "title": "Mastercard Foundation AfOx Graduate Scholarships for Oxford MBA (MS)",
-      "slug": "mastercard-foundation-afox-graduate-scholarships-for-oxford-mba-ms",
-      "url": "https://www.scholars4dev.com/mastercard-foundation-afox-graduate-scholarships-oxford-mba/",
-      "summary": "Apply for the prestigious Mastercard Foundation AfOx Graduate Scholarships for an Oxford MBA (MS) in Africa. These scholarships cover full fees and living costs for African citizens residing in Africa. Deadline: 6 January 2027. Apply now.",
-      "meta_description": "",
-      "eligibility": [
-        "African citizens residing in Africa",
-        "MS or PhD holders",
-        "Job role: Professionals with 5-10 years of work experience"
-      ],
-      "benefits": [
-        "Full fees and living costs covered",
-        "Opportunity to study at Saïd Business School, University of Oxford",
-        "Access to world-class education and networking"
-      ],
-      "how_to_apply": [
-        "Step 1: Research and apply through Scholars4Dev website",
-        "Step 2: Prepare required documents and references",
-        "Step 3: Submit complete application before 6 January 2027"
-      ],
-      "faqs": [
-        {
-          "q": "What are the eligibility criteria?",
-          "a": "African citizens residing in Africa, MS or PhD holders, and job role: Professionals with 5-10 years of work experience are eligible to apply."
-        },
-        {
-          "q": "What are the benefits of winning this scholarship?",
-          "a": "Winning this scholarship offers full fees and living costs coverage, access to the renowned Saïd Business School, University of Oxford, and a chance to network with a global community."
-        },
-        {
-          "q": "When is the deadline for submission?",
-          "a": "The deadline for submitting the complete application is 6 January 2027."
-        }
-      ],
-      "keywords": [
-        "Mastercard Foundation AfOx Graduate Scholarships",
-        "Oxford MBA",
-        "MS",
-        "Africa",
-        "Pakistan",
-        "India"
-      ],
-      "level": "MS",
-      "region": "Worldwide",
-      "source": "www.scholars4dev.com",
-      "published": "Mon, 16 Nov 2026 09:35:00 +0000",
-      "page": "p/mastercard-foundation-afox-graduate-scholarships-for-oxford-mba-ms.html"
+      "page": "p/stockholm-university-ms-scholarships-for-international-students-2027-28.html"
     },
     {
       "title": "UNICAF Scholarships for Online Degrees at UK Universities",
@@ -501,11 +529,54 @@
       "page": "p/unicaf-scholarships-for-online-degrees-at-uk-universities.html"
     },
     {
-      "title": "University of Sydney International Stipend Scholarship (USYDIS)",
-      "slug": "university-of-sydney-international-stipend-scholarship-usydis",
-      "url": "https://www.scholars4dev.com/international-scholarships-at-university-of-sydney/",
-      "summary": "University of Sydney International Stipend Scholarship (USYDIS)",
-      "meta_description": "University of Sydney International Stipend Scholarship (USYDIS)",
+      "title": "Government of Flanders Master Mind Scholarships for International Stud",
+      "slug": "government-of-flanders-master-mind-scholarships-for-international-stud",
+      "url": "https://www.scholars4dev.com/government-of-flanders-master-mind-scholarships-for-international-students/",
+      "summary": "Government of Flanders Master Mind Scholarships for International Students",
+      "meta_description": "Government of Flanders Master Mind Scholarships for International Students",
+      "eligibility": [
+        "Open to applicants seeking MS opportunities",
+        "Valid passport and academic documents as required",
+        "Meet host country language/entry rules"
+      ],
+      "benefits": [
+        "See official listing for funding or salary details",
+        "International exposure and career growth"
+      ],
+      "how_to_apply": [
+        "Read the official announcement carefully",
+        "Prepare CV, transcripts, and recommendation letters",
+        "Submit before the deadline on the official portal"
+      ],
+      "faqs": [
+        {
+          "q": "Is this fully funded?",
+          "a": "Funding varies — confirm on the official page before applying."
+        },
+        {
+          "q": "Can students from Pakistan or India apply?",
+          "a": "Many listings are open internationally; check nationality rules on the source page."
+        }
+      ],
+      "keywords": [
+        "scholarship",
+        "ms",
+        "worldwide",
+        "pakistan",
+        "india"
+      ],
+      "level": "MS",
+      "region": "Worldwide",
+      "source": "www.scholars4dev.com",
+      "published": "",
+      "page": "p/government-of-flanders-master-mind-scholarships-for-international-stud.html"
+    },
+    {
+      "title": "Ampère Excellence Scholarships for International Students",
+      "slug": "ampre-excellence-scholarships-for-international-students",
+      "url": "https://www.scholars4dev.com/ampere-excellence-scholarships-for-international-students/",
+      "summary": "Ampère Excellence Scholarships for International Students",
+      "meta_description": "Ampère Excellence Scholarships for International Students",
       "eligibility": [
         "Open to applicants seeking MS/PhD opportunities",
         "Valid passport and academic documents as required",
@@ -541,93 +612,148 @@
       "region": "Worldwide",
       "source": "www.scholars4dev.com",
       "published": "",
-      "page": "p/university-of-sydney-international-stipend-scholarship-usydis.html"
+      "page": "p/ampre-excellence-scholarships-for-international-students.html"
     },
     {
-      "title": "Karsh International Scholarships at Duke University",
-      "slug": "karsh-international-scholarships-at-duke-university",
-      "url": "https://www.scholars4dev.com/karsh-international-scholarships-at-duke-university/",
-      "summary": "Karsh International Scholarships at Duke University",
-      "meta_description": "Karsh International Scholarships at Duke University",
+      "title": "JFUNU MSc Sustainability Scholarships for Developing Countries",
+      "slug": "jfunu-msc-sustainability-scholarships-for-developing-countries",
+      "url": "https://www.scholars4dev.com/japan-foundation-united-nations-university-scholarships-for-developing-countries/",
+      "summary": "The JFUNU MSc in Sustainability programme offers targeted scholarships for students from developing nations. This initiative aims to build capacity in sustainable development practices. It provides a pathway for international students to pursue postgraduate studies in a global context.",
+      "meta_description": "Apply for JFUNU MSc in Sustainability scholarships. Full funding for students from developing countries. Check eligibility and application steps now.",
       "eligibility": [
-        "Open to applicants seeking MS/PhD opportunities",
-        "Valid passport and academic documents as required",
-        "Meet host country language/entry rules"
+        "Citizens of recognized developing countries",
+        "Holders of a relevant undergraduate degree",
+        "Demonstrated academic merit and commitment to sustainability"
       ],
       "benefits": [
-        "See official listing for funding or salary details",
-        "International exposure and career growth"
+        "Tuition fee waiver or reduction",
+        "Access to specialized sustainability curriculum"
       ],
       "how_to_apply": [
-        "Read the official announcement carefully",
-        "Prepare CV, transcripts, and recommendation letters",
-        "Submit before the deadline on the official portal"
+        "Prepare academic transcripts and a statement of purpose",
+        "Submit the online application via the JFUNU portal",
+        "Upload required documents and proof of citizenship"
       ],
       "faqs": [
         {
-          "q": "Is this fully funded?",
-          "a": "Funding varies — confirm on the official page before applying."
+          "q": "Is this scholarship available for students from Pakistan and India?",
+          "a": "Yes, as both are classified as developing countries, eligible students from these regions can apply."
         },
         {
-          "q": "Can students from Pakistan or India apply?",
-          "a": "Many listings are open internationally; check nationality rules on the source page."
+          "q": "Does the scholarship cover living expenses?",
+          "a": "The specific coverage varies; please check the official JFUNU guidelines for detailed financial support terms."
         }
       ],
       "keywords": [
-        "scholarship",
-        "ms/phd",
-        "europe",
+        "JFUNU MSc Sustainability",
+        "scholarships for developing countries",
         "pakistan",
-        "india"
-      ],
-      "level": "MS/PhD",
-      "region": "Europe",
-      "source": "www.scholars4dev.com",
-      "published": "",
-      "page": "p/karsh-international-scholarships-at-duke-university.html"
-    },
-    {
-      "title": "Oxford Pershing Square Graduate Scholarships",
-      "slug": "oxford-pershing-square-graduate-scholarships",
-      "url": "https://www.scholars4dev.com/oxford-perishing-square-graduate-scholarships/",
-      "summary": "Oxford Pershing Square Graduate Scholarships",
-      "meta_description": "Oxford Pershing Square Graduate Scholarships",
-      "eligibility": [
-        "Open to applicants seeking MS/PhD opportunities",
-        "Valid passport and academic documents as required",
-        "Meet host country language/entry rules"
-      ],
-      "benefits": [
-        "See official listing for funding or salary details",
-        "International exposure and career growth"
-      ],
-      "how_to_apply": [
-        "Read the official announcement carefully",
-        "Prepare CV, transcripts, and recommendation letters",
-        "Submit before the deadline on the official portal"
-      ],
-      "faqs": [
-        {
-          "q": "Is this fully funded?",
-          "a": "Funding varies — confirm on the official page before applying."
-        },
-        {
-          "q": "Can students from Pakistan or India apply?",
-          "a": "Many listings are open internationally; check nationality rules on the source page."
-        }
-      ],
-      "keywords": [
-        "scholarship",
-        "ms/phd",
-        "worldwide",
-        "pakistan",
-        "india"
+        "india",
+        "master in sustainability"
       ],
       "level": "MS/PhD",
       "region": "Worldwide",
       "source": "www.scholars4dev.com",
       "published": "",
-      "page": "p/oxford-pershing-square-graduate-scholarships.html"
+      "page": "p/jfunu-msc-sustainability-scholarships-for-developing-countries.html"
+    },
+    {
+      "title": "Tampere University Tuition Fee Scholarships for MS or PhD International Students",
+      "slug": "tampere-university-tuition-fee-scholarships-for-ms-or-phd-international-students",
+      "url": "https://www.scholars4dev.com/tampere-university-tuition-fee-scholarships/",
+      "summary": "Experience world-class education at Tampere University with tuition fee scholarships available for Pakistani and Indian students pursuing MS or PhD degrees. These opportunities offer exceptional benefits and support for international students.",
+      "meta_description": "Eligible Pakistani and Indian students can pursue MS or PhD studies abroad with Tampere University tuition fee scholarships. Apply now.",
+      "eligibility": [
+        "Nationals of Pakistan or India",
+        "MS or PhD degree-seeking applicants",
+        "Meet Tampere University admission requirements"
+      ],
+      "benefits": [
+        "Fully funded tuition waivers",
+        "Financial support for living expenses",
+        "Access to world-class research facilities and faculty",
+        "Opportunities for international networking and collaboration",
+        "Impressive addition to your academic CV"
+      ],
+      "how_to_apply": [
+        "Visit the Tampere University website",
+        "Check and meet admission requirements",
+        "Submit your application materials",
+        "Attend required interviews or exams (if applicable)",
+        "Wait for admission decision and scholarship notification",
+        "Accept the offer and start your studies in Tampere, Finland"
+      ],
+      "faqs": [
+        {
+          "q": "What are the scholarship deadlines?",
+          "a": "Please check the Tampere University website for the latest scholarship deadlines as they may vary each year. Apply well in advance to ensure sufficient time for the application process."
+        },
+        {
+          "q": "What are the required documents for the application?",
+          "a": "For detailed information on required application documents, please refer to the Tampere University website or contact the admissions office directly."
+        }
+      ],
+      "keywords": [
+        "Tampere University",
+        "MS or PhD scholarships",
+        "tuition fee waivers",
+        "Pakistan or India students",
+        "world-class research",
+        "career opportunities"
+      ],
+      "level": "MS/PhD",
+      "region": "Worldwide",
+      "source": "www.scholars4dev.com",
+      "published": "",
+      "page": "p/tampere-university-tuition-fee-scholarships-for-ms-or-phd-international-students.html"
+    },
+    {
+      "title": "Fully Funded PhD Program at Institute of Science and Technology Austria (ISTA)",
+      "slug": "fully-funded-phd-program-at-institute-of-science-and-technology-austria-ista",
+      "url": "https://www.scholars4dev.com/ista-fully-funded-phd-program-austria/",
+      "summary": "Experience top-notch research at ISTA with a fully funded PhD program. Apply now for this opportunity, targeting students from Pakistan and India exploring international opportunities.",
+      "meta_description": "",
+      "eligibility": [
+        "Nationals of Pakistan and India are eligible.",
+        "Hold a Master's degree or its equivalent.",
+        "Excellent academic record and strong research skills are preferred."
+      ],
+      "benefits": [
+        "Fully funded PhD program",
+        "Access to state-of-the-art facilities and resources",
+        "Opportunity to collaborate with international researchers"
+      ],
+      "how_to_apply": [
+        "Step 1: Research ISTA and PhD program requirements.",
+        "Step 2: Prepare your academic and research background.",
+        "Step 3: Submit your application via ISTA's official website before the deadline."
+      ],
+      "faqs": [
+        {
+          "q": "When is the application deadline?",
+          "a": "Please refer to ISTA's official website for the most up-to-date application deadline."
+        },
+        {
+          "q": "What are the required qualifications?",
+          "a": "Nationals of Pakistan and India with a Master's degree or its equivalent, excellent academic record, and strong research skills are eligible to apply."
+        },
+        {
+          "q": "What are the benefits of this program?",
+          "a": "This fully funded PhD program offers benefits such as access to state-of-the-art facilities and resources, and the opportunity to collaborate with international researchers."
+        }
+      ],
+      "keywords": [
+        "Fully Funded PhD Program",
+        "Institute of Science and Technology Austria",
+        "ISTA",
+        "Pakistan",
+        "India"
+      ],
+      "level": "PhD",
+      "region": "Worldwide",
+      "source": "www.scholars4dev.com",
+      "published": "",
+      "page": "p/fully-funded-phd-program-at-institute-of-science-and-technology-austria-ista.html"
     },
     {
       "title": "University of the People Online Tuition Free Degrees",
