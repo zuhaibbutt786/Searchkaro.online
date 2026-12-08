@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07T18:33:16.865163+00:00",
-  "updated_at_pkt": "2026-12-07 11:31 PM PKT",
+  "updated_at": "2026-12-08T17:43:20.314823+00:00",
+  "updated_at_pkt": "2026-12-08 10:41 PM PKT",
   "count": 500,
-  "new_in_this_run": 30,
+  "new_in_this_run": 29,
   "sources": [
     "https://trends.google.com/trending/rss?geo=PK",
     "https://trends.google.com/trending/rss?geo=IN",
@@ -11,6 +11,1161 @@
     "https://trends.google.com/trending/rss?geo=SA"
   ],
   "items": [
+    {
+      "title": "رياضي / مدرب شباب الأهلي: نتطلع إلى تحقيق نتيجة إيجابية أمام الأهلي…",
+      "slug": "news-1796751794",
+      "topic": "الأهلي ضد شباب الأهلي",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"الأهلي ضد شباب الأهلي\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "الأهلي ضد شباب الأهلي: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "الأهلي ضد شباب الأهلي",
+        "الأهلي ضد شباب الأهلي news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "5000+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX67SEf5ry6E0adH6OXeTDHuQIlSAkpCewq--yK0jQiaFmQ285wtEaoJ-dOGY",
+      "related": [
+        {
+          "title": "رياضي / مدرب شباب الأهلي: نتطلع إلى تحقيق نتيجة إيجابية أمام الأهلي ومواصلة المنافسة على التأهل",
+          "url": "https://www.spa.gov.sa/N2745664",
+          "source": "وكالة الأنباء السعودية"
+        },
+        {
+          "title": "الأهلي وشباب الأهلي في مباراة تعويض الإخفاق الأخير",
+          "url": "https://www.alarabiya.net/sport/2026/12/07/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D9%88%D8%B4%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%AA%D8%B9%D9%88%D9%8A%D8%B6-%D8%A7%D9%84%D8%A7%D8%AE%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D8%A7%D8%AE%D9%8A%D8%B1",
+          "source": "العربية"
+        },
+        {
+          "title": "اﻷهلي يواجه شباب اﻷهلي الإماراتي.. نقاط الغرافة هدف النصر",
+          "url": "https://www.okaz.com.sa/sport/na/2279591",
+          "source": "عكاظ"
+        }
+      ],
+      "word_count": 339,
+      "page": "p/news-1796751794.html"
+    },
+    {
+      "title": "اليمن مباشر.. إصابات في هجوم حوثي على محطة غاز سعودية وتحذيرات أممية من…",
+      "slug": "news-1796751799",
+      "topic": "خميس مشيط",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"خميس مشيط\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "خميس مشيط: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "خميس مشيط",
+        "خميس مشيط news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSPevINnHCVG5pHNZiaGKtA2KwegZWLfaBJZiqS-qSHpBj-g6guOjeoMD5YX8",
+      "related": [
+        {
+          "title": "اليمن مباشر.. إصابات في هجوم حوثي على محطة غاز سعودية وتحذيرات أممية من اتساع أزمة اللجوء",
+          "url": "https://www.aljazeera.net/news/liveblog/2026/12/8/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1",
+          "source": "الجزيرة نت"
+        },
+        {
+          "title": "التحالف: مسيرة حوثية تستهدف محطة الغاز الأهلية في خميس مشيط",
+          "url": "https://www.alarabiya.net/saudi-today/2026/12/08/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D8%AD%D8%B7%D8%A9-%D8%A7%D9%84%D8%BA%D8%A7%D8%B2-%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AE%D9%85%D9%8A%D8%B3-%D9%85%D8%B4%D9%8A%D8%B7-",
+          "source": "العربية"
+        },
+        {
+          "title": "القوة الخاصة لأمن الطرق بمنطقة حائل تضبط مخالفاً لنظام البيئة",
+          "url": "https://www.okaz.com.sa/local/saudi-arabia/2279598",
+          "source": "عكاظ"
+        }
+      ],
+      "word_count": 332,
+      "page": "p/news-1796751799.html"
+    },
+    {
+      "title": "المحامي الذي أعاد كأس أفريقيا للسنغال يكشف: المغرب ارتكب خطأً فادحاً",
+      "slug": "news-1796751793",
+      "topic": "منتخب السنغال لكرة القدم",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"منتخب السنغال لكرة القدم\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "منتخب السنغال لكرة القدم: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "منتخب السنغال لكرة القدم",
+        "منتخب السنغال لكرة القدم news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZqY1ElsepwE9eLDQEAlL6AaDH9fXX4yBgauqiLfxnLiE6GEMCuFxtuXR9_Nc",
+      "related": [
+        {
+          "title": "المحامي الذي أعاد كأس أفريقيا للسنغال يكشف: المغرب ارتكب خطأً فادحاً",
+          "url": "https://www.alarabiya.net/sport/2026/12/08/%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D9%8A-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D8%B9%D8%A7%D8%AF-%D9%83%D8%A7%D8%B3-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%84%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D8%B1%D8%AA%D9%83%D8%A8-%D8%AE%D8%B7%D8%A7-%D9%81%D8%A7%D8%AF%D8%AD%D8%A7-",
+          "source": "العربية"
+        },
+        {
+          "title": "«الطاس» أخذت منا الكأس… وإفريقيا أعادت إلينا التاج!",
+          "url": "https://inews.ma/news/8843485",
+          "source": "https://inews.ma/"
+        },
+        {
+          "title": "اعتراف مثير من محامي السنغال: المغرب كان يستطيع الفوز باللقب لكنه ارتكب خطأ قاتلًا",
+          "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D9%81-%D9%85%D8%AB%D9%8A%D8%B1-%D9%85%D9%86-%D9%85%D8%AD%D8%A7%D9%85%D9%8A-%D8%A7%D9%84%D8%B3%D9%86%D8%BA%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D9%83%D8%A7%D9%86-%D9%8A%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9-%D8%A7%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%A7%D9%84%D9%84%D9%82%D8%A8-%D9%84%D9%83%D9%86%D9%87-%D8%A7%D8%B1%D8%AA%D9%83%D8%A8-%D8%AE%D8%B7%D8%A7%D9%94-%D9%82%D8%A7%D8%AA%D9%84%D9%8B%D8%A7/blt245330d7f82fa49a",
+          "source": "Kooora"
+        }
+      ],
+      "word_count": 341,
+      "page": "p/news-1796751793.html"
+    },
+    {
+      "title": "الاتحاد يسقط برباعية أمام الوصل قبل ديربي جدة",
+      "slug": "news-1796751796",
+      "topic": "نخبة اسيا",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"نخبة اسيا\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "نخبة اسيا: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "نخبة اسيا",
+        "نخبة اسيا news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgHrLqXZkf9Tp3_eKnFKYnCgkIYl_NWcugE1kGE11uJMkk_U7ZdLNC8inavp8",
+      "related": [
+        {
+          "title": "الاتحاد يسقط برباعية أمام الوصل قبل ديربي جدة",
+          "url": "https://www.alarabiya.net/sport/2026/12/07/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D8%B3%D9%82%D8%B7-%D8%A8%D8%B1%D8%A8%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%88%D8%B5%D9%84-%D9%82%D8%A8%D9%84-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%AC%D8%AF%D8%A9",
+          "source": "العربية"
+        },
+        {
+          "title": "فيسينغ: لا مبرر للخسارة",
+          "url": "https://www.alriyadh.com/2218421",
+          "source": "جريدة الرياض"
+        },
+        {
+          "title": "44 هدفاً في عام واحد.. كينيونيس يتجاوز الأسطورة المكسيكية",
+          "url": "https://www.okaz.com.sa/sport/na/2279554",
+          "source": "عكاظ"
+        }
+      ],
+      "word_count": 317,
+      "page": "p/news-1796751796.html"
+    },
+    {
+      "title": "iPhone owners can claim a piece of Apple’s $250 million Siri…",
+      "slug": "iphone-owners-can-claim-a-piece-of-apples-250-million-siri",
+      "topic": "apple 250 million siri settlement",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"apple 250 million siri settlement\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "apple 250 million siri settlement: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "apple 250 million siri settlement",
+        "apple 250 million siri settlement news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRySqv_YPGWKydjUI_2GrDaOC3RullQgkHcCYyxfXuuvqoetPOzFOyhJIQRsdE",
+      "related": [
+        {
+          "title": "iPhone owners can claim a piece of Apple’s $250 million Siri settlement—and the fewer people who file by Dec. 21, the more everyone gets",
+          "url": "https://finance.yahoo.com/technology/ai/articles/iphone-owners-claim-piece-apple-203818523.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Apple Siri settlement claims: who qualifies and how to file",
+          "url": "https://www.neoteo.com/en/apple-siri-settlement-claims-who-qualifies-and-how-to-file",
+          "source": "NeoTeo"
+        },
+        {
+          "title": "Apple Siri Settlement Claim Deadline Is December 21: How to Claim Up to $95",
+          "url": "https://www.macobserver.com/tips/how-to/claim-apple-siri-ai-settlement-95-per-iphone/",
+          "source": "The Mac Observer"
+        }
+      ],
+      "word_count": 363,
+      "page": "p/iphone-owners-can-claim-a-piece-of-apples-250-million-siri.html"
+    },
+    {
+      "title": "Yogiraj Powertech IPO Allotment Delayed as Subscription Falls Short",
+      "slug": "yogiraj-powertech-ipo-allotment-delayed-as-subscription-falls-short",
+      "topic": "ipo allotment",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Yogiraj Powertech’s IPO has seen a sluggish subscription rate, with investors only covering 0.40 times the issue. The allotment process is now delayed, leaving many awaiting final allocation.",
+      "meta_description": "Yogiraj Powertech's IPO allotment delayed after subscriptions hit only 0.40 times the issue, leaving investors awaiting final allocation.",
+      "keywords": [
+        "Yogiraj Powertech",
+        "IPO allotment",
+        "subscription rate",
+        "Indian stock market",
+        "investment news"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4alNfhngV3LiZ_ZOKn3jVcp9B8sgCjgyOFyJT6wtXNVdZKDFHvi_I3-22axY",
+      "related": [
+        {
+          "title": "Yogiraj Powertech IPO Subscription Status Day 2: Issue Subscribed 0.40 Times",
+          "url": "https://hdfcsky.com/news/yogiraj-powertech-ipo-subscription-status-day-2",
+          "source": "HDFC Sky"
+        },
+        {
+          "title": "Yogiraj Powertech IPO: Business Model, Financials & IPO Details",
+          "url": "https://ipowatch.in/ipo-news/yogiraj-powertech-ipo-details-business-model-with-financials/",
+          "source": "IPO Watch"
+        },
+        {
+          "title": "Yogiraj Powertech IPO Allotment Status: Check Online on Integrated & NSE SME for Live Updates",
+          "url": "https://www.kotakneo.com/news/ipos/yogiraj-powertech-ipo-allotment-status-check-online/",
+          "source": "Kotak Neo"
+        }
+      ],
+      "word_count": 690,
+      "page": "p/yogiraj-powertech-ipo-allotment-delayed-as-subscription-falls-short.html"
+    },
+    {
+      "title": "Viking set to host Feyenoord in European clash amid squad absences",
+      "slug": "viking-set-to-host-feyenoord-in-european-clash-amid-squad-absences",
+      "topic": "viking vs feyenoord",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Viking FK will take on Feyenoord in a Europa Conference League group match. The Dutch side is missing six players, including midfielder Anis Hadj Moussa.",
+      "meta_description": "Viking FK will host Dutch side Feyenoord in a UEFA Europa Conference League clash, with Feyenoord missing six players including midfielder Anis Hadj Moussa.",
+      "keywords": [
+        "Viking FK",
+        "Feyenoord",
+        "European football",
+        "squad absences",
+        "match preview"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_TA7xU8ce8cPtzOYggFtmyMQIUGyWXYj21kK5xYK0UdxLps55gZ9xgK_gprg",
+      "related": [
+        {
+          "title": "The odyssey of Viking FK and their two captains",
+          "url": "https://www.goal.com/en-in/news/the-odyssey-of-viking-fk-and-their-two-captains/blt4789f6f33769d408",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Feyenoord Leaves Anis Hadj Moussa Out of Squad",
+          "url": "https://wisevoter.com/world/2026/12/08/feyenoord-anis-hadj-moussa-champions-league-squad",
+          "source": "Wisevoter"
+        },
+        {
+          "title": "Viking-Feyenoord on Tuesday: Feyenoord arrive with six absences",
+          "url": "https://www.tufutbolero.com/en/news/viking-feyenoord-on-tuesday-feyenoord-arrive-with-six-86519c",
+          "source": "Tu Futbolero"
+        }
+      ],
+      "word_count": 631,
+      "page": "p/viking-set-to-host-feyenoord-in-european-clash-amid-squad-absences.html"
+    },
+    {
+      "title": "US Accuses Megaspeed of Illicitly Exporting Nvidia Chips to China",
+      "slug": "us-accuses-megaspeed-of-illicitly-exporting-nvidia-chips-to-china",
+      "topic": "megaspeed",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "US authorities have indicted a senior Megaspeed executive for allegedly funneling Nvidia AI chips to China. The case highlights growing tensions over high‑performance computing technology.",
+      "meta_description": "US prosecutors have charged Megaspeed executives with conspiring to ship Nvidia AI chips to China, prompting a major investigation into illegal technology expor",
+      "keywords": [
+        "Megaspeed",
+        "Nvidia",
+        "technology export",
+        "US-China trade",
+        "legal indictment"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyIx5q9GlFGMEYkRTG7HMX-37crap2avIm2M2HfJ0ccMwC0aXKLOdELZZozdE",
+      "related": [
+        {
+          "title": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+          "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "url": "https://www.bbc.com/news/articles/cm3wg2131z7yo",
+          "source": "BBC"
+        },
+        {
+          "title": "Chinese executive ‘worked on behalf of Megaspeed’ to funnel servers with Nvidia chips, indictment says",
+          "url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment",
+          "source": "CNN"
+        }
+      ],
+      "word_count": 799,
+      "page": "p/us-accuses-megaspeed-of-illicitly-exporting-nvidia-chips-to-china.html"
+    },
+    {
+      "title": "Tesla under pressure to find new growth driver as SpaceX merger talks…",
+      "slug": "tesla-under-pressure-to-find-new-growth-driver-as-spacex-merger-talks",
+      "topic": "elon musk spacex stock sale",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"elon musk spacex stock sale\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "elon musk spacex stock sale: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "elon musk spacex stock sale",
+        "elon musk spacex stock sale news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1AD1AFXJDhzgK68WGuzJDVQD6IzEKbrmeEQPVWhBkqgNNPI8T7bRWtYsRnw8",
+      "related": [
+        {
+          "title": "Tesla under pressure to find new growth driver as SpaceX merger talks hit wall",
+          "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Tesla Merger Breakdown Positive for SpaceX Shares: Deutsche Bank",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-merger-breakdown-positive-spacex-161508636.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Nvidia directors mull further delay in filing earnings report, Semafor says",
+          "url": "https://www.reuters.com/business/nvidia-races-meet-earnings-report-deadline-directors-mull-further-delay-semafor-2026-12-08/",
+          "source": "Reuters"
+        }
+      ],
+      "word_count": 345,
+      "page": "p/tesla-under-pressure-to-find-new-growth-driver-as-spacex-merger-talks.html"
+    },
+    {
+      "title": "Staffordshire council tax to rise by 4.99% for next two years",
+      "slug": "staffordshire-council-tax-to-rise-by-499-for-next-two-years",
+      "topic": "reform uk",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"reform uk\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "reform uk: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "reform uk",
+        "reform uk news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRr9gLB3uv731MaP2MIiK-j6w4W4Wo-Q0buCObB6zLrBEFRz5eL4py6BKDiZbo",
+      "related": [
+        {
+          "title": "Staffordshire council tax to rise by 4.99% for next two years",
+          "url": "https://www.bbc.com/news/articles/c6n90pvxyw4no",
+          "source": "BBC"
+        },
+        {
+          "title": "‘Net-zero consensus almost a substitute for religion,’ says Nigel Farage",
+          "url": "https://nation.cymru/news/net-zero-consensus-almost-a-substitute-for-religion-says-nigel-farage/",
+          "source": "Nation.Cymru"
+        },
+        {
+          "title": "Reform UK council CUTS council tax",
+          "url": "https://reformparty.uk/news/reform-council-tax-cut-net-zero",
+          "source": "Reform UK"
+        }
+      ],
+      "word_count": 326,
+      "page": "p/staffordshire-council-tax-to-rise-by-499-for-next-two-years.html"
+    },
+    {
+      "title": "Scotland captain Andy Robertson leads tributes to late physio David Henderson",
+      "slug": "scotland-captain-andy-robertson-leads-tributes-to-late-physio-david-henderson",
+      "topic": "andy robertson david henderson tribute",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Andy Robertson posted a moving tribute after the death of former Scotland physio David Henderson. Clubs including Newcastle United and Motherwell also honoured his legacy.",
+      "meta_description": "Scotland captain Andy Robertson has led heartfelt tributes to former national team physio David Henderson, who died at 64, prompting reflections from clubs and ",
+      "keywords": [
+        "Andy Robertson",
+        "David Henderson",
+        "Scotland football",
+        "physio tribute",
+        "football community"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLP13lSWX3wK382xbGMaJvQbWRP4KmZ1uVBvSqIc87dWeSxhDZ8fp80VR0L4M",
+      "related": [
+        {
+          "title": "Latest. David Henderson 1962-2026",
+          "url": "https://www.newcastleunited.com/en/news/david-henderson-1962-2026",
+          "source": "Newcastle United"
+        },
+        {
+          "title": "David Henderson (1962 – 2026)",
+          "url": "https://www.motherwellfc.co.uk/2026/12/08/david-henderson-1962-2026/",
+          "source": "Motherwell Football Club"
+        },
+        {
+          "title": "Andy Robertson leads tributes to former Scotland physio David Henderson",
+          "url": "https://www.bbc.co.uk/sport/articles/cj20q25xr0d3o",
+          "source": "BBC"
+        }
+      ],
+      "word_count": 851,
+      "page": "p/scotland-captain-andy-robertson-leads-tributes-to-late-physio-david-henderson.html"
+    },
+    {
+      "title": "Sabah FK eyes upset as Villarreal prepares for Champions League clash",
+      "slug": "sabah-fk-eyes-upset-as-villarreal-prepares-for-champions-league-clash",
+      "topic": "villarreal vs sabah",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Sabah FK is set to challenge Villarreal CF in their UEFA Champions League group encounter, buoyed by recent statistical advantages. Coach Valdas Dambrauskas promises a distinct tactical approach.",
+      "meta_description": "Sabah FK, the Azerbaijani side, aims to outplay Spain's Villarreal CF in their upcoming UEFA Champions League group match, with statistics favoring the underdog",
+      "keywords": [
+        "Villarreal",
+        "Sabah FK",
+        "Champions League",
+        "UEFA",
+        "football statistics"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR37_wyITQTGsG5YiLEAORzSs2YfQodC154VR9_sbnDjevKeHvDwlGhlknl5dI",
+      "related": [
+        {
+          "title": "Licensable picture: Soccer 2026: UEFA Champions League: Villarreal CF - Sabah FK",
+          "url": "https://www.reutersconnect.com/item/soccer-2026-uefa-champions-league-villarreal-cf-sabah-fk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBPS1kxQlo",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Sabah outperform Villarreal in several Champions League statistics",
+          "url": "https://www.idman.biz/en/news/az-football/170734",
+          "source": "İdman.Biz"
+        },
+        {
+          "title": "Valdas Dambrauskas: \"We Will Have a Different Game Plan Against Villarreal\"",
+          "url": "https://offsideplus.az/en/category/champions-league/33945/valdas-dambrauskas-we-will-have-a-different-game-plan-against-villarreal",
+          "source": "Offsideplus."
+        }
+      ],
+      "word_count": 698,
+      "page": "p/sabah-fk-eyes-upset-as-villarreal-prepares-for-champions-league-clash.html"
+    },
+    {
+      "title": "RDJ Teases Doctor Doom History in Avengers Doomsday",
+      "slug": "rdj-teases-doctor-doom-history-in-avengers-doomsday",
+      "topic": "avengers doomsday movie",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Robert Downey Jr. has shared insights into his character's past, while Kevin Feige details the personal approach used to secure the star's return to the franchise.",
+      "meta_description": "Robert Downey Jr. discusses his Doctor Doom role, while Kevin Feige reveals how the actor was convinced to join the Marvel Cinematic Universe.",
+      "keywords": [
+        "Avengers Doomsday",
+        "Robert Downey Jr",
+        "Doctor Doom",
+        "Kevin Feige",
+        "MCU"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvQvK1lbnr8FoNF_UqI8AbjwR8LnkDksuqv8FIIYLclvMIYxZJMklNQmwgBjY",
+      "related": [
+        {
+          "title": "Robert Downey Jr. Teases Doom, Sue, Reed History in Avengers Doomsday",
+          "url": "https://variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-1236968561/",
+          "source": "Variety"
+        },
+        {
+          "title": "Feige reveals how RDJ was convinced to play Doctor Doom",
+          "url": "https://inshorts.com/en/news/feige-reveals-how-rdj-was-convinced-to-play-doctor-doom-1796634696164",
+          "source": "Inshorts"
+        },
+        {
+          "title": "Kevin Feige’s $200 million net worth: How he offered Robert Downey Jr the Doctor Doom role at home",
+          "url": "https://www.livemint.com/entertainment/kevin-feige-s-200-million-net-worth-how-he-offered-robert-downey-jr-the-doctor-doom-role-at-home-11796662525393.html",
+          "source": "Livemint"
+        }
+      ],
+      "word_count": 848,
+      "page": "p/rdj-teases-doctor-doom-history-in-avengers-doomsday.html"
+    },
+    {
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "slug": "nano-banana-3-brings-precise-creative-control-to-your-images",
+      "topic": "nano banana 3",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"nano banana 3\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "nano banana 3: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "nano banana 3",
+        "nano banana 3 news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4ngHMFUhlE1lTD9Cbpn6PYye5F0ifexIPXCofjT4LRyDdL-JYJ888nQJYUg",
+      "related": [
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "source": "blog.google"
+        },
+        {
+          "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+          "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+          "source": "9to5Google"
+        },
+        {
+          "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+          "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+          "source": "The Verge"
+        }
+      ],
+      "word_count": 339,
+      "page": "p/nano-banana-3-brings-precise-creative-control-to-your-images.html"
+    },
+    {
+      "title": "João Félix’s Light‑Hearted Press Conference Draws Global Attention",
+      "slug": "joao-felixs-lighthearted-press-conference-draws-global-attention",
+      "topic": "joão félix",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Al‑Nassr's pre‑match briefing turned into a comedy sketch when João Félix and teammate Danilo Bento cracked jokes. The incident has sparked worldwide chatter and linked to the Globe Soccer Awards shortlist.",
+      "meta_description": "Portuguese forward João Félix sparked a viral moment at Al‑Nassr's pre‑match press conference, turning it into a comedy act that captured fans in India.",
+      "keywords": [
+        "João Félix",
+        "Al-Nassr",
+        "press conference",
+        "Globe Soccer Awards",
+        "Saudi football"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8lEejGLLg3KAzlQxyZqAVDihlREXqemg0hzg-rcPx6GM0mJYIQr47wzkvmHc",
+      "related": [
+        {
+          "title": "Video: Al-Nassr press conference before Al-Gharafa clash turns into a comedy show!",
+          "url": "https://www.goal.com/en-in/news/video-al-nassr-press-conference-before-al-gharafa-clash-turns-into-a-comedy-show/blt4f09e9f705dd6c05",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Félix and Bento Turn Al-Nassr Press Conference Into a Joke",
+          "url": "https://demokratis.co.id/en/felix-bento-al-nassr-press-conference",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Hakimi goes up against Kane and Real Madrid and Barcelona stars: Globe Soccer Awards shortlist announced",
+          "url": "https://www.goal.com/en-in/news/hakimi-goes-up-against-kane-and-real-madrid-and-barcelona-stars-globe-soccer-awards-shortlist-announced/bltca331ebe5c099352",
+          "source": "Goal.com"
+        }
+      ],
+      "word_count": 788,
+      "page": "p/joao-felixs-lighthearted-press-conference-draws-global-attention.html"
+    },
+    {
+      "title": "Josh Widdicombe ‘yet to decide Strictly future as big star lined up as…",
+      "slug": "josh-widdicombe-yet-to-decide-strictly-future-as-big-star-lined-up-as",
+      "topic": "what did emma willis say about the three-presenter setup on strictly come dancing",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"what did emma willis say about the three-presenter setup on strictly come dancing\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "what did emma willis say about the three-presenter setup on strictly come dancing: coverage and context for readers in GB. Summary of related reports and what t",
+      "keywords": [
+        "what did emma willis say about the three-presenter setup on strictly come dancing",
+        "what did emma willis say about the three-presenter setup on strictly come dancing news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJZZIWtUU4IRd7MuRmjZtmDwLbBd3fXS4jjLSIQVmOGeXl7IgsHcSvUUEV8oM",
+      "related": [
+        {
+          "title": "Josh Widdicombe ‘yet to decide Strictly future as big star lined up as replacement’",
+          "url": "https://www.standard.co.uk/showbiz/strictly-host-josh-widdicombe-b1307861.html",
+          "source": "London Evening Standard"
+        },
+        {
+          "title": "Strictly 'lines up Josh Widdicombe replacement' as host makes decision on BBC future",
+          "url": "https://www.aol.co.uk/articles/strictly-lines-josh-widdicombe-replacement-151900000.html",
+          "source": "AOL.co.uk"
+        },
+        {
+          "title": "Emma Willis says Strictly Come Dancing audition was like episode of Blue Peter",
+          "url": "https://uk.news.yahoo.com/emma-willis-says-strictly-come-123000147.html",
+          "source": "Yahoo News UK"
+        }
+      ],
+      "word_count": 401,
+      "page": "p/josh-widdicombe-yet-to-decide-strictly-future-as-big-star-lined-up-as.html"
+    },
+    {
+      "title": "Is Neuralese Real? What 5 AI Research Papers Actually Show",
+      "slug": "is-neuralese-real-what-5-ai-research-papers-actually-show",
+      "topic": "neuralese",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"neuralese\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "neuralese: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "neuralese",
+        "neuralese news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT89gvlSnAwAscE5uk7RdDHwt6JftbuTf9xcntBK52-R5y2gcVUd8ROnBCMHi8",
+      "related": [
+        {
+          "title": "Is Neuralese Real? What 5 AI Research Papers Actually Show",
+          "url": "https://fourweekmba.com/ai-is-neuralese-real-what-5-ai-research-papers-actually-show/",
+          "source": "FourWeekMBA"
+        },
+        {
+          "title": "AI safety can't wait—We need bold action now to protect the public",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "source": "The Official Microsoft Blog"
+        },
+        {
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "url": "https://www.bbc.com/news/articles/c5vg2zxnz743o",
+          "source": "BBC"
+        }
+      ],
+      "word_count": 326,
+      "page": "p/is-neuralese-real-what-5-ai-research-papers-actually-show.html"
+    },
+    {
+      "title": "Hassan Khan in Focus as Cricket Fans Track Live Match Stats",
+      "slug": "hassan-khan-in-focus-as-cricket-fans-track-live-match-stats",
+      "topic": "hassan khan",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Cricket enthusiasts in Pakistan are closely following the performance of Hassan Khan during a recent high-profile match. Live data platforms are seeing a surge in traffic as fans monitor real-time batting and bowling figures.",
+      "meta_description": "Search interest in Hassan Khan spikes across Pakistan as cricket fans track live scores, batting, and bowling statistics during a key match.",
+      "keywords": [
+        "Hassan Khan",
+        "Cricket",
+        "Pakistan",
+        "Live Score",
+        "Match Stats"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "2000+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSO4pTcdx7Wj_0Ge_qI9byCmWF4I1Mj0izzBAZV34NMiOvcO8J-P5iUg-uQt0I",
+      "related": [
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/175390/player/11189/batting?inningsId=1",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/175390/player/11189/bowling",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/175390/player/11445/batting?inningsId=1",
+          "source": "Cricbuzz"
+        }
+      ],
+      "word_count": 907,
+      "page": "p/hassan-khan-in-focus-as-cricket-fans-track-live-match-stats.html"
+    },
+    {
+      "title": "Halifax 57 Rescue Advances Halifax Bomber Rebuild With New Wing and…",
+      "slug": "halifax-57-rescue-advances-halifax-bomber-rebuild-with-new-wing-and",
+      "topic": "bomber",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"bomber\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "bomber: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "bomber",
+        "bomber news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYw8R2lY4MXnija1jCDIz1Ldl2yPHINmaqFcoq1pvP69kNmx5TvkDge72b400",
+      "related": [
+        {
+          "title": "Halifax 57 Rescue Advances Halifax Bomber Rebuild With New Wing and Flap Work",
+          "url": "https://vintageaviationnews.com/restorations/halifax-57-rescue-advances-halifax-bomber-rebuild-with-new-wing-and-flap-work.html",
+          "source": "Vintage Aviation News"
+        },
+        {
+          "title": "Soviet Bombing of Berlin 1941: Preobrazhensky’s DB-3s from Saaremaa",
+          "url": "https://migflug.com/afterburner/it/soviet-bombing-of-berlin-1941-preobrazhensky-db-3-saaremaa/",
+          "source": "MiGFlug"
+        },
+        {
+          "title": "Total Force Lethality: Dyess Reservists and Active-Duty Airmen Execute First B-1B Combat Four-Ship in over a Decade",
+          "url": "https://www.dvidshub.net/news/580904/total-force-lethality-dyess-reservists-and-active-duty-airmen-execute-first-b-1b-combat-four-ship-over-decade",
+          "source": "DVIDS"
+        }
+      ],
+      "word_count": 336,
+      "page": "p/halifax-57-rescue-advances-halifax-bomber-rebuild-with-new-wing-and.html"
+    },
+    {
+      "title": "Godzilla x Kong: Supernova Teaser Confirms SpaceGodzilla Return",
+      "slug": "godzilla-x-kong-supernova-teaser-confirms-spacegodzilla-return",
+      "topic": "godzilla x kong supernova",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Legendary Pictures has released the first teaser for the upcoming film, revealing a cosmic threat that brings back a classic kaiju. The announcement has generated significant buzz among fans worldwide, including in India.",
+      "meta_description": "The MonsterVerse expands into space as the new trailer for Godzilla x Kong: Supernova officially confirms the return of SpaceGodzilla after a 32-year absence.",
+      "keywords": [
+        "Godzilla x Kong",
+        "Supernova",
+        "SpaceGodzilla",
+        "MonsterVerse",
+        "Movie Trailer"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTG_NAVTFvlgesHm-ADrxo_7xHRmhdbA1xBFnFsu2Hh1uV4EMi85NIQH1nuSjI",
+      "related": [
+        {
+          "title": "Godzilla x Kong 3 Officially Brings Back SpaceGodzilla After 32 Years",
+          "url": "https://www.imdb.com/news/ni66144912/",
+          "source": "IMDb"
+        },
+        {
+          "title": "‘Godzilla x Kong: Supernova’ Trailer: The MonsterVerse Goes Cosmic In March",
+          "url": "https://theplaylist.net/godzilla-x-kong-supernova-trailer-20261206-20261208/",
+          "source": "The Playlist"
+        },
+        {
+          "title": "First Godzilla X Kong: Supernova Teaser Officially Confirms SpaceGodzilla",
+          "url": "https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation/",
+          "source": "SlashFilm"
+        }
+      ],
+      "word_count": 863,
+      "page": "p/godzilla-x-kong-supernova-teaser-confirms-spacegodzilla-return.html"
+    },
+    {
+      "title": "Espanyol aims to upset Barcelona in high‑stakes derby",
+      "slug": "espanyol-aims-to-upset-barcelona-in-highstakes-derby",
+      "topic": "barcelona vs espanyol",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Espanyol enters the derby against Barcelona with confidence after a strong start to the season. Coach stresses bravery and mental sharpness as key factors.",
+      "meta_description": "Espanyol looks to spark a surprise in the upcoming Barcelona derby, with coach and star Paula Gutiérrez emphasizing mental focus as both clubs chase season obje",
+      "keywords": [
+        "Barcelona",
+        "Espanyol",
+        "derby",
+        "women's football",
+        "La Liga"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQqPznJ-8MXysNlwPAj7TdQLD1RE8Yv8Ve7V-wh1Lu9W4FMGNfScP_gcSSZ88",
+      "related": [
+        {
+          "title": "El Espanyol busca dar la campanada en el derbi ante el Barça con la ilusión de su gran temporada",
+          "url": "https://pericos.es/2026/12/08/el-espanyol-busca-dar-la-campanada-en-el-derbi-ante-el-barca-con-la-ilusion-de-su-gran-temporada/",
+          "source": "Pericos.es"
+        },
+        {
+          "title": "Paula Gutiérrez: “La cabeza para mí es muy importante en este partido”",
+          "url": "https://as.com/futbol/femenino/paula-gutierrez-la-cabeza-para-mi-es-muy-importante-en-este-partido-f202612-n/",
+          "source": "Diario AS"
+        },
+        {
+          "title": "\"Tenemos que ser valientes y luchar por nuestras opciones\"",
+          "url": "https://www.rcdespanyol.com/es/noticia/tenemos-que-ser-valientes-y-luchar-por-nuestras-opciones/21149",
+          "source": "RCD Espanyol"
+        }
+      ],
+      "word_count": 611,
+      "page": "p/espanyol-aims-to-upset-barcelona-in-highstakes-derby.html"
+    },
+    {
+      "title": "Dubai Capitals defeat Gulf Giants to hand them first loss of ILT20 Season 5",
+      "slug": "dubai-capitals-defeat-gulf-giants-to-hand-them-first-loss-of-ilt20-season-5",
+      "topic": "gulf giants",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Dubai Capitals secured a six‑wicket win over Gulf Giants, ending the Giants’ unbeaten start to ILT20 Season 5. The result pushes the Capitals up the table and draws keen interest from fans in Pakistan.",
+      "meta_description": "Dubai Capitals beat Gulf Giants by six wickets in ILT20 Season 5, handing the Giants their first loss and reshaping the league table, a result keenly followed b",
+      "keywords": [
+        "Gulf Giants",
+        "Dubai Capitals",
+        "ILT20",
+        "Season 5",
+        "cricket"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy_Mjdo7dJ08JTcZc-cWeVo29U8ws5R3P7mIhyXXkKvv-OHZ0zyMIv2uC57v0",
+      "related": [
+        {
+          "title": "Du Plessis, Stoinis fetch second win for Dubai Capitals",
+          "url": "https://www.cricbuzz.com/cricket-news/141099/ilt20-2026-faf-du-plessis-marcus-stoinis-fetch-second-win-for-dubai-capitals-cricbuzzcom",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "ILT20: Dubai Capitals power past Gulf Giants to hand them their first defeat of Season 5",
+          "url": "https://www.aninews.in/news/sports/cricket/ilt20-dubai-capitals-power-past-gulf-giants-to-hand-them-their-first-defeat-of-season-520261129010346",
+          "source": "ANI News"
+        },
+        {
+          "title": "Dubai Capitals won by 6 wickets, Result, full scorecard with commentary, International League T20",
+          "url": "https://bdcrictime.com/match/100296/dubai-capitals-vs-gulf-giants",
+          "source": "BDCricTime"
+        }
+      ],
+      "word_count": 646,
+      "page": "p/dubai-capitals-defeat-gulf-giants-to-hand-them-first-loss-of-ilt20-season-5.html"
+    },
+    {
+      "title": "Discord Announces Release Date for Checkpoint 2026 Recap Feature",
+      "slug": "discord-announces-release-date-for-checkpoint-2026-recap-feature",
+      "topic": "discord checkpoint 2026",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Discord has announced the release date for its 2026 Checkpoint feature, a yearly recap tool for users. The update will let members access their activity summaries and resolve missing recap issues.",
+      "meta_description": "Discord has set a release date for its 2026 Checkpoint feature, detailing when users can access their year‑in‑review and how to retrieve missing recaps.",
+      "keywords": [
+        "Discord",
+        "Checkpoint 2026",
+        "year-in-review",
+        "user data",
+        "online communities"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzpF8DT-b7gL-bJAuxDOuM_8SRyr2ljqWl7gUMYWBpFoW3o_TcztS-5HugbqU",
+      "related": [
+        {
+          "title": "When is Discord Checkpoint 2026 Coming Out? Discord Wrapped 2026 Expected Release Date",
+          "url": "https://insider-gaming.com/discord-checkpoint-2026-date/",
+          "source": "Insider Gaming"
+        },
+        {
+          "title": "When will Discord Checkpoint 2026 drop? Here's what we know",
+          "url": "https://www.russh.com/when-will-discord-checkpoint-2026-drop/",
+          "source": "RUSSH"
+        },
+        {
+          "title": "Discord Checkpoint 2026: How to Find Your Year-in-Review and Why Your Recap May Be Missing",
+          "url": "https://speaks.co.in/technology/internet/discord-checkpoint-2026-release-date-how-to-find/",
+          "source": "Speaks Media"
+        }
+      ],
+      "word_count": 741,
+      "page": "p/discord-announces-release-date-for-checkpoint-2026-recap-feature.html"
+    },
+    {
+      "title": "Coady returning to Molineux and Carr tributes | Club | Latest News",
+      "slug": "coady-returning-to-molineux-and-carr-tributes-club-latest-news",
+      "topic": "conor coady football retirement tribute",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"conor coady football retirement tribute\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "conor coady football retirement tribute: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "conor coady football retirement tribute",
+        "conor coady football retirement tribute news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRirnTu7yJY3LAaVZLbqiSrFdc3E3VM5yHSbSYzlt9TrY26mPcCP1f_eioVBrE",
+      "related": [
+        {
+          "title": "Coady returning to Molineux and Carr tributes | Club | Latest News",
+          "url": "https://www.wolves.co.uk/news/club/20261203-coady-returning-to-molineux-and-carr-tributes/",
+          "source": "Wolverhampton Wanderers FC"
+        },
+        {
+          "title": "Conor Coady breaks down in tears as former England star bombarded with messages over retirement from football",
+          "url": "https://www.thesun.co.uk/sport/41290060/conor-coady-retirement-fans-england-wolves-everton-wrexham/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Conor Coady breaks down in tears after Wolves fans pay heartfelt tributes",
+          "url": "https://talksport.com/football/4751122/conor-coady-tears-wolves-heartfelt-tribute/",
+          "source": "talkSPORT"
+        }
+      ],
+      "word_count": 352,
+      "page": "p/coady-returning-to-molineux-and-carr-tributes-club-latest-news.html"
+    },
+    {
+      "title": "Bahrain Calls on UN Security Council to Enforce Sanctions on Iran, Halt…",
+      "slug": "bahrain-calls-on-un-security-council-to-enforce-sanctions-on-iran-halt",
+      "topic": "bahrain",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"bahrain\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "bahrain: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "bahrain",
+        "bahrain news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoJbvby4UQnC19Dpr4NAtSn_oCLAYX7RuwZhqKjihIqdL88aRDRUCbKgUIfug",
+      "related": [
+        {
+          "title": "Bahrain Calls on UN Security Council to Enforce Sanctions on Iran, Halt Its Attacks on Regional Countries",
+          "url": "https://www.spa.gov.sa/en/N2746506",
+          "source": "وكالة الأنباء السعودية"
+        },
+        {
+          "title": "Bahrain Urges UN Security Council to Require Iran to Halt Attacks and Strengthen Oversight of Its Nuclear Program",
+          "url": "https://sabq.org/en/article/bahrain-urges-un-security-council-to-require-iran-to-halt-attacks-and-strengthen",
+          "source": "صحيفة سبق الإلكترونية"
+        },
+        {
+          "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
+          "url": "https://news.un.org/en/story/2026/12/1168949",
+          "source": "UN News"
+        }
+      ],
+      "word_count": 339,
+      "page": "p/bahrain-calls-on-un-security-council-to-enforce-sanctions-on-iran-halt.html"
+    },
+    {
+      "title": "Al Gharafa vs Al Nassr: Statistical showdown in AFC Champions League",
+      "slug": "al-gharafa-vs-al-nassr-statistical-showdown-in-afc-champions-league",
+      "topic": "al-gharafa vs al-nassr stats",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "The latest AFC Champions League encounter between Al Gharafa and Al Nassr has generated intense discussion among football analysts. ESPN India’s team‑stats page provides a clear picture of how each side performed on the pitch.",
+      "meta_description": "A detailed look at the team statistics from the Al Gharafa vs Al Nassr AFC Champions League clash, highlighting possession, attacks and implications for Indian ",
+      "keywords": [
+        "Al Gharafa",
+        "Al Nassr",
+        "AFC Champions League",
+        "team stats",
+        "football analysis"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSe78h_uLm27V474MQ4I9rtBQz5Q4gQjLmJT_YBr_2zuAWJnRfuhkUr3LwMwCs",
+      "related": [
+        {
+          "title": "Barcelona vs. Espanyol (8 Dec, 2026) Team Stats",
+          "url": "https://www.espn.in/football/team-stats/_/gameId/401882440/league/esp.w.1",
+          "source": "ESPN India"
+        },
+        {
+          "title": "Al-Gharafa vs. Al Nassr (8 Dec, 2026) Team Stats",
+          "url": "https://www.espn.in/football/team-stats/_/gameId/401912567/league/afc.champions",
+          "source": "ESPN India"
+        },
+        {
+          "title": "Atlético Madrid vs. Tenerife (8 Dec, 2026) Team Stats",
+          "url": "https://www.espn.in/football/team-stats/_/gameId/401882443/league/esp.w.1",
+          "source": "ESPN India"
+        }
+      ],
+      "word_count": 620,
+      "page": "p/al-gharafa-vs-al-nassr-statistical-showdown-in-afc-champions-league.html"
+    },
+    {
+      "title": "Al Ahli vs Shabab Al Ahli Preview & Prediction | 2026-27 AFC Champions…",
+      "slug": "al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions",
+      "topic": "al-ahli vs shabab alahli",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"al-ahli vs shabab alahli\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "al-ahli vs shabab alahli: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "al-ahli vs shabab alahli",
+        "al-ahli vs shabab alahli news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzW7Z1RRYwd1b1qEdw56t4fBVfQp_zdZ0_nsDYMoxm8jc9kqn4N2iJYnyQUA8",
+      "related": [
+        {
+          "title": "Al Ahli vs Shabab Al Ahli Preview & Prediction | 2026-27 AFC Champions League Elite | League Stage",
+          "url": "https://www.thestatszone.com/al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions-league-elite-league-stage-247263",
+          "source": "The Stats Zone"
+        },
+        {
+          "title": "ACLE - Preview: Al Ahli Saudi FC (KSA) v Shabab Al Ahli (UAE)",
+          "url": "https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/preview-al-ahli-saudi-fc-ksa-v-shabab-al-ahli-uae-1",
+          "source": "The AFC"
+        },
+        {
+          "title": "Al-Ahli Jeddah vs Shabab Al Ahli Dubai Prediction: A Hot Spot in the Top Race",
+          "url": "https://www.vietnam.vn/en/nhan-dinh-al-ahli-jeddah-vs-shabab-al-ahli-dubai-diem-nong-cuoc-dua-top-dau",
+          "source": "Vietnam.vn"
+        }
+      ],
+      "word_count": 358,
+      "page": "p/al-ahli-vs-shabab-al-ahli-preview-prediction-2026-27-afc-champions.html"
+    },
+    {
+      "title": "Actor Paul Walter Hauser Joins 'Renovating Hope' Documentary as Executive Producer",
+      "slug": "actor-paul-walter-hauser-joins-renovating-hope-documentary-as-executive-producer",
+      "topic": "paul walter",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Paul Walter Hauser and his wife Amy Boland Hauser have stepped into executive roles for the upcoming documentary Renovating Hope. Their involvement highlights a personal link to the film’s subject matter.",
+      "meta_description": "Paul Walter Hauser and Amy Boland Hauser become executive producers of the disability‑advocacy documentary Renovating Hope, bringing personal insight to the fil",
+      "keywords": [
+        "Paul Walter Hauser",
+        "Renovating Hope",
+        "disability documentary",
+        "Christian advocacy",
+        "film production"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "500+",
+      "picture": "",
+      "related": [
+        {
+          "title": "Paul Walter Hauser and Amy Boland Hauser Join ‘Renovating Hope’ Documentary as Executive Producers",
+          "url": "https://variety.com/2026/film/news/paul-walter-hauser-renovating-hope-1236963862/",
+          "source": "Variety"
+        },
+        {
+          "title": "Emmy Winner Brings Christian Disability Advocate's Story to Screen",
+          "url": "https://www.movieguide.org/news-articles/paul-walter-hausers-personal-connection-to-renovating-hope.html",
+          "source": "Movieguide"
+        }
+      ],
+      "word_count": 659,
+      "page": "p/actor-paul-walter-hauser-joins-renovating-hope-documentary-as-executive-producer.html"
+    },
+    {
+      "title": "'Good news for employers' as Supreme Court rules on whistleblowing…",
+      "slug": "good-news-for-employers-as-supreme-court-rules-on-whistleblowing",
+      "topic": "whistleblowing",
+      "date": "2026-12-08",
+      "date_pkt": "2026-12-08 10:41 PM PKT",
+      "excerpt": "Coverage linked to \"whistleblowing\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "whistleblowing: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "whistleblowing",
+        "whistleblowing news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhRjO4rcZ1JiTeNP2wwgHF7L8OyUcC4UtxGWpLgbbu4TuIoxQ9WBJCb-r2LHs",
+      "related": [
+        {
+          "title": "'Good news for employers' as Supreme Court rules on whistleblowing protections",
+          "url": "https://www.lawgazette.co.uk/news/good-news-for-employers-as-supreme-court-rules-on-whistleblowing-protections/5128729.article",
+          "source": "The Law Society Gazette"
+        },
+        {
+          "title": "UK Supreme Court Restricts Whistleblowing Detriment Claims in Dismissal Cases",
+          "url": "https://lawyer-monthly.com/2026/12/uk-supreme-court-whistleblowing-dismissal-claims/",
+          "source": "Lawyer Monthly"
+        },
+        {
+          "title": "Richard Leiper KC acts for successful appellant in Wicked Vision v Rice & Barton Turns v Treadwell",
+          "url": "https://www.11kbw.com/knowledge-events/news/richard-leiper-kc-acts-for-successful-appellant-in-wicked-vision-v-rice-barton-turns-v-treadwell/",
+          "source": "11KBW"
+        }
+      ],
+      "word_count": 331,
+      "page": "p/good-news-for-employers-as-supreme-court-rules-on-whistleblowing.html"
+    },
     {
       "title": "سبق ترشيحه مديرا رياضيا للزمالك.. توني بوليس يكشف كيف أصبحت إدارة…",
       "slug": "news-1796668390",
@@ -18700,1124 +19855,6 @@
       ],
       "word_count": 808,
       "page": "p/sandeep-lamichhane-leads-nepals-squad-to-qatar-rising-stars-asia-cup.html"
-    },
-    {
-      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise,…",
-      "slug": "russian-missile-hits-poland-as-ukraines-allies-hold-military-exercise",
-      "topic": "russia poland",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Coverage linked to \"russia poland\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "russia poland: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "russia poland",
-        "russia poland news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ah5_MIuEPsJwjdEw5LHgsqvKmcAlhEoip2_qerPI_U3VWQytWPu2YwK1Kkg",
-      "related": [
-        {
-          "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro",
-          "source": "BBC"
-        },
-        {
-          "title": "Russian missiles and drone reportedly hit Poland during attacks on Ukraine",
-          "url": "https://www.theguardian.com/world/2026/nov/20/russian-missiles-drone-poland-attacks-ukraine",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Russia fires cruise missile into Poland during British troop drills",
-          "url": "https://www.telegraph.co.uk/world-news/2026/11/20/suspected-russian-projectile-lands-in-poland-british-troops/",
-          "source": "The Telegraph"
-        }
-      ],
-      "word_count": 331,
-      "page": "p/russian-missile-hits-poland-as-ukraines-allies-hold-military-exercise.html"
-    },
-    {
-      "title": "Robert Pattinson is the new James Bond",
-      "slug": "robert-pattinson-is-the-new-james-bond",
-      "topic": "elizabeth debicki",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Coverage linked to \"elizabeth debicki\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "elizabeth debicki: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "elizabeth debicki",
-        "elizabeth debicki news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjDlUDOkp_5DywnL9gPTE99-T4L_XfStzwzUyyqKLzOGNdlpFF8kLApYDBxzs",
-      "related": [
-        {
-          "title": "Robert Pattinson is the new James Bond",
-          "url": "https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film",
-          "source": "About Amazon"
-        },
-        {
-          "title": "From Gen Z With Love: Is Robert Pattinson Really Bond Material?",
-          "url": "https://www.cbsnews.com/video/from-gen-z-with-love-is-robert-pattinson-really-bond-material-straight-up-with-kelly-and-vlad/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Pierce Brosnan reacts to Robert Pattinson's casting as James Bond",
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/11/19/robert-pattinson-james-bond-pierce-brosnan-reaction/92857817007/",
-          "source": "USA Today"
-        }
-      ],
-      "word_count": 327,
-      "page": "p/robert-pattinson-is-the-new-james-bond.html"
-    },
-    {
-      "title": "Punjab Kings drop Nehal Wadhera from 2027 IPL retention list",
-      "slug": "punjab-kings-drop-nehal-wadhera-from-2027-ipl-retention-list",
-      "topic": "nehal wadhera",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Punjab Kings have decided not to retain Nehal Wadhera for the 2027 IPL season. The all‑rounder will now look for a new team as the franchise finalises its squad.",
-      "meta_description": "Punjab Kings have omitted Nehal Wadhera from their 2027 IPL retention list, leaving the all‑rounder to seek opportunities elsewhere.",
-      "keywords": [
-        "Nehal Wadhera",
-        "Punjab Kings",
-        "IPL 2027",
-        "retention list",
-        "cricket"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh6aiBUhM8_RkLCbRINbM6KwH2p33CMispk5WHGCQpLJ6LoaME3wVvXFPaNas",
-      "related": [
-        {
-          "title": "PBKS’ IPL 2027 Retentions: Wadhera & Ferguson left out",
-          "url": "https://www.cricbuzz.com/cricket-videos/219857/pbks-ipl-2027-retentions-wadhera-ferguson-left-out",
-          "source": "Cricbuzz"
-        },
-        {
-          "title": "'We've got all bases covered': Ricky Ponting explains PBKS' strategy behind retaining 19 players and trad",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/weve-got-all-bases-covered-ricky-ponting-explains-pbks-strategy-behind-retaining-19-players-and-trading-for-hardik-pandya/articleshow/136023973.cms?utm_source=newsletter&utm_medium=email&utm_campaign=amp_rss",
-          "source": "The Times of India"
-        },
-        {
-          "title": "PBKS retains 20 players, releases six players; ₹18.6 crore available for IPL 2027 auction",
-          "url": "https://www.thehindu.com/sport/cricket/ipl-2027-auction-pbks-punjab-kings-retention-list-players-released-retained/article71715293.ece",
-          "source": "The Hindu"
-        }
-      ],
-      "word_count": 705,
-      "page": "p/punjab-kings-drop-nehal-wadhera-from-2027-ipl-retention-list.html"
-    },
-    {
-      "title": "Prince Harry returns to UK, signalling cultural shift for royal family",
-      "slug": "prince-harry-returns-to-uk-signalling-cultural-shift-for-royal-family",
-      "topic": "prince harry uk return culture shift",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Prince Harry has announced his return to the UK after years in California, sparking discussions about the evolving role of the royal family. The move comes as the prince works to reintegrate his children into British life.",
-      "meta_description": "Prince Harry's return to the UK marks a shift in royal family dynamics and cultural expectations, as he and his children adjust to life back home.",
-      "keywords": [
-        "Prince Harry",
-        "royal family",
-        "UK return",
-        "cultural shift",
-        "Archie and Lilibet"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "1000+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFlITksbEV3SN65FRAhTbEx-C5yAeQStT_-_p7g1IK8ONz8pwfCTvWvk1GjD8",
-      "related": [
-        {
-          "title": "Prince Harry ‘squeezing American accents’ out of Archie and Lilibet",
-          "url": "https://www.telegraph.co.uk/royal-family/2026/11/20/prince-harry-squeezing-american-accents-archie-lilibet/",
-          "source": "The Telegraph"
-        },
-        {
-          "title": "Harry says he is ‘squeezing the US accents out of his children’",
-          "url": "https://www.itv.com/news/2026-11-20/harry-says-he-is-squeezing-the-us-accents-out-of-his-children",
-          "source": "ITVX"
-        },
-        {
-          "title": "Prince Harry opens up on Archie and Lilibet’s new life in Britain after California move",
-          "url": "https://www.independent.co.uk/news/uk/home-news/prince-harry-this-morning-archie-lilibet-uk-school-b3088529.html",
-          "source": "The Independent"
-        }
-      ],
-      "word_count": 545,
-      "page": "p/prince-harry-returns-to-uk-signalling-cultural-shift-for-royal-family.html"
-    },
-    {
-      "title": "Police investigate shooting near Humble High School in Texas",
-      "slug": "police-investigate-shooting-near-humble-high-school-in-texas",
-      "topic": "humble high school",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "A shooting incident near Humble High School has prompted a police investigation in the Humble area of Houston, Texas. One individual was injured, and one juvenile suspect has been taken into custody.",
-      "meta_description": "Authorities in Humble, Texas, are investigating a shooting near a McDonald's adjacent to Humble High School. One person was injured and one juvenile is in custo",
-      "keywords": [
-        "Humble High School",
-        "Texas shooting",
-        "Humble police",
-        "McDonald's incident",
-        "juvenile crime"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS570trvWGlo-Qr_jXxLY2f17ZPqRHLBz5VRMwY3TeaLpleoG5Jwt3CIDPivok",
-      "related": [
-        {
-          "title": "Police investigate reported threat at Humble High School, constable says",
-          "url": "https://www.khou.com/article/news/crime/humble-high-school-lockdown-threat/285-c5001838-c314-4e62-b7ee-d79291f6b6fb",
-          "source": "KHOU"
-        },
-        {
-          "title": "Person shot inside McDonald's restaurant near school in Humble, police say",
-          "url": "https://abc13.com/post/police-investigating-shooting-outside-mcdonalds-school-humble/20053125/",
-          "source": "ABC13 Houston"
-        },
-        {
-          "title": "1 injured, 1 in custody after confrontation between two juveniles at Humble McDonald’s leads to shooting",
-          "url": "https://www.click2houston.com/news/local/2026/11/18/1-injured-1-in-custody-after-confrontation-between-two-juveniles-at-humble-mcdonalds-leads-to-shooting/",
-          "source": "Click2Houston"
-        }
-      ],
-      "word_count": 660,
-      "page": "p/police-investigate-shooting-near-humble-high-school-in-texas.html"
-    },
-    {
-      "title": "Pat Cummins retains Test captaincy amid Australian sandpaper scandal",
-      "slug": "pat-cummins-retains-test-captaincy-amid-australian-sandpaper-scandal",
-      "topic": "pat cummins",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Australia’s cricket board has reaffirmed Pat Cummins as Test captain despite the ongoing sandpaper allegations. The decision comes as teammates express frustration and the sport endures a deepening divide.",
-      "meta_description": "Pat Cummins keeps his role as Australia’s Test captain despite the sandpaper controversy, as Cricket Australia backs him while the team faces internal turmoil.",
-      "keywords": [
-        "Pat Cummins",
-        "Cricket Australia",
-        "sandpaper scandal",
-        "Test captaincy",
-        "Australian cricket"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmG9DpTCFE630je13Km5XsH3gNfzR4GmR0oB5gkb38DzDjEP6hCl6X7HquuQI",
-      "related": [
-        {
-          "title": "Pat Cummins retains support of Cricket Australia as Test captain despite sandpaper allegations",
-          "url": "https://www.bbc.com/sport/cricket/articles/c6808y17r0l0o",
-          "source": "BBC"
-        },
-        {
-          "title": "'Betrayed' Bancroft angered by Cummins' denial, says whole team knew of sandpaper plan",
-          "url": "https://www.cricbuzz.com/cricket-news/140956/betrayed-cameron-bancroft-angered-by-pat-cummins-denial-says-whole-team-knew-of-sandpaper-plan-cricbuzzcom",
-          "source": "Cricbuzz"
-        },
-        {
-          "title": "An outsider’s view of Australian cricket’s civil war: conflicting ‘truths’ and Cummins in a corner",
-          "url": "https://www.theguardian.com/sport/2026/nov/19/outsiders-view-australian-cricket-sandpaper-civil-war-conflicting-truths-pat-cummins-in-a-corner",
-          "source": "The Guardian"
-        }
-      ],
-      "word_count": 595,
-      "page": "p/pat-cummins-retains-test-captaincy-amid-australian-sandpaper-scandal.html"
-    },
-    {
-      "title": "Pakistan minister arrives in Delhi for SCO forum",
-      "slug": "pakistan-minister-arrives-in-delhi-for-sco-forum",
-      "topic": "musadik malik new delhi sco forum",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Pakistani minister Musadik Malik has arrived in New Delhi to participate in the SCO dialogue forum. This visit represents a notable diplomatic development between the two nations.",
-      "meta_description": "Musadik Malik arrives in New Delhi to attend the SCO dialogue forum, marking a significant diplomatic engagement between Pakistan and India in recent years.",
-      "keywords": [
-        "Musadik Malik",
-        "SCO Forum",
-        "New Delhi",
-        "Pakistan India relations",
-        "Diplomacy"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1AMgdLpuOJtkLTQft8XmngsSQYw1vNNPHCIjJgs6ra9kepVwNPh1ZW0sykZg",
-      "related": [
-        {
-          "title": "Pakistan minister visits India for first time since 2025 war",
-          "url": "https://www.aljazeera.com/news-analysis/2026/11/20/pakistan-minister-visits-india-for-first-time-since-2025-war",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "India: Pakistani minister in Delhi for SCO forum in first ministerial visit since 2023",
-          "url": "https://www.dw.com/en/india-pakistani-minister-visits-delhi-for-sco-forum-amid-frozen-ties/live-79999264",
-          "source": "DW.com"
-        },
-        {
-          "title": "Musadik Malik arrives in New Delhi to attend SCO dialogue forum",
-          "url": "https://www.dawn.com/news/2045878",
-          "source": "Dawn"
-        }
-      ],
-      "word_count": 700,
-      "page": "p/pakistan-minister-arrives-in-delhi-for-sco-forum.html"
-    },
-    {
-      "title": "Pakistan clinches Test series against Sri Lanka with eight‑wicket victory",
-      "slug": "pakistan-clinches-test-series-against-sri-lanka-with-eightwicket-victory",
-      "topic": "world test championship",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Pakistan wrapped up a 1‑0 series win over Sri Lanka with an eight‑wicket triumph in the second Test. The victory adds crucial points to Pakistan's World Test Championship campaign.",
-      "meta_description": "Pakistan defeated Sri Lanka by eight wickets in the second Test, sealing a 1‑0 series win and earning valuable World Test Championship points, analysts say.",
-      "keywords": [
-        "Pakistan cricket",
-        "Sri Lanka Test",
-        "World Test Championship",
-        "PCB",
-        "cricket series win"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "2000+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQbWkU2271aWxpF0TMxf6_REyaW-OKxWLct3pBd57vQ2vOVBNczw-_g6HLcZg",
-      "related": [
-        {
-          "title": "Pakistan beat Sri Lanka by eight wickets to clinch series",
-          "url": "https://www.pcb.com.pk/news-detail/pakistan-beat-sri-lanka-by-eight-wickets-to-clinch-series.html",
-          "source": "Pakistan Cricket Board (PCB)"
-        },
-        {
-          "title": "Pakistan canter to eight-wicket win over Sri Lanka to take the series",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-pakistan-2026-27-1550703/pakistan-vs-sri-lanka-2nd-test-1550712/match-report",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Pakistan cruise to eight-wicket win over Sri Lanka to seal Test series 1-0",
-          "url": "https://www.dawn.com/news/2045883/pakistan-cruise-to-eight-wicket-win-over-sri-lanka-to-seal-test-series-1-0",
-          "source": "Dawn"
-        }
-      ],
-      "word_count": 547,
-      "page": "p/pakistan-clinches-test-series-against-sri-lanka-with-eightwicket-victory.html"
-    },
-    {
-      "title": "Omar Berrada interview: Manchester United chief executive on Michael…",
-      "slug": "omar-berrada-interview-manchester-united-chief-executive-on-michael",
-      "topic": "omar berrada",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Coverage linked to \"omar berrada\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "omar berrada: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "omar berrada",
-        "omar berrada news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRorbXu1BK2FbuqvsIzrAeG4QxJwuofNbWbcG6P0Hr3Bq2xme-gp0WpkufumhI",
-      "related": [
-        {
-          "title": "Omar Berrada interview: Manchester United chief executive on Michael Carrick, Mauricio Pochettino, recent transfer activity and the club hierarchy",
-          "url": "https://www.skysports.com/football/news/13614312/omar-berrada-interview-manchester-united-chief-executive-on-michael-carrick-mauricio-pochettino-recent-transfer-activity-and-the-club-hierarchy",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Manchester United CEO breaks silence in his first interview for five months",
-          "url": "https://www.dailystar.co.uk/sport/football/man-utd-ceo-omar-berrada-37899249",
-          "source": "Daily Star"
-        },
-        {
-          "title": "Premier League LIVE: Watch Pochettino news conference; Maresca, De Zerbi, Iraola and more speaking",
-          "url": "https://www.bbc.co.uk/sport/football/live/cmkg5zwnwg7rt",
-          "source": "BBC"
-        }
-      ],
-      "word_count": 342,
-      "page": "p/omar-berrada-interview-manchester-united-chief-executive-on-michael.html"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang's aggressive management style sparks controversy",
-      "slug": "nvidia-ceo-jensen-huangs-aggressive-management-style-sparks-controversy",
-      "topic": "jensen huang workplace culture nvidia",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Recent investigative reports describe a pattern of public humiliation and hostile comments by Nvidia's founder Jensen Huang. The revelations have prompted scrutiny of the company's internal culture and its impact on staff morale.",
-      "meta_description": "Reports detail Nvidia CEO Jensen Huang's harsh workplace tactics, including public humiliations and hostile remarks, raising concerns across the U.S. tech secto",
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "workplace culture",
-        "tech industry",
-        "management style"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSkDMj8UWkWdQzCOb1mAaMsRAnmossr8zIEzG13gWpEWfrLdzPOGJvKO4FaTc",
-      "related": [
-        {
-          "title": "How Jensen Huang Made Humiliation Routine at Nvidia",
-          "url": "https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Opinion | Jensen Huang Hopes You Get Flu and Die",
-          "url": "https://www.wsj.com/opinion/free-expression/jensen-huang-hopes-you-get-flu-and-die-0f1e8a37",
-          "source": "WSJ"
-        },
-        {
-          "title": "Exclusive | How ex-Nvidia CEO Jensen Huang threw tantrums in the office, dressed down tech execs: 'I hope you die'",
-          "url": "https://nypost.com/2026/11/14/business/how-ex-nvidia-ceo-jensen-huang-threw-tantrums-in-the-office-dressed-down-tech-execs-i-hope-you-die/",
-          "source": "New York Post"
-        }
-      ],
-      "word_count": 836,
-      "page": "p/nvidia-ceo-jensen-huangs-aggressive-management-style-sparks-controversy.html"
-    },
-    {
-      "title": "New Hunger Games prequel sparks debate in Pakistan",
-      "slug": "new-hunger-games-prequel-sparks-debate-in-pakistan",
-      "topic": "hunger games sunrise on the reaping",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "A fresh prequel to the popular franchise has ignited conversation across Pakistan. Critics praise its tone while fans examine costume clues and pivotal character moments.",
-      "meta_description": "The release of 'The Hunger Games: Sunrise on the Reaping' draws strong reactions in Pakistan as critics review the prequel, costume details confirm fan theories",
-      "keywords": [
-        "The Hunger Games",
-        "Sunrise on the Reaping",
-        "Maysilee",
-        "Katniss",
-        "Pakistani audience"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRM6ED6ldcYmhyarYKfV1tQMjMeuMsF7fA5qAYuNjcj0SoFviQQLFx9dcpSsJo",
-      "related": [
-        {
-          "title": "'The Hunger Games: Sunrise on the Reaping' Review: A Rousing Prequel",
-          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/the-hunger-games-sunrise-on-the-reaping-review-joseph-zada-1236755773/",
-          "source": "The Hollywood Reporter"
-        },
-        {
-          "title": "'Hunger Games' Costume Designer Confirms Tragic Maysilee Fan Theory",
-          "url": "https://www.bustle.com/entertainment/hunger-games-maysilee-costume-fan-theory",
-          "source": "Bustle"
-        },
-        {
-          "title": "The Hunger Games: Sunrise On The Reaping's Katniss And Peeta Scene Explained",
-          "url": "https://www.slashfilm.com/2312000/the-hunger-games-sunrise-on-the-reaping-katniss-peeta-scene-explained/",
-          "source": "SlashFilm"
-        }
-      ],
-      "word_count": 756,
-      "page": "p/new-hunger-games-prequel-sparks-debate-in-pakistan.html"
-    },
-    {
-      "title": "Netflix's 'The Altruists' Sparks Debate Over FTX Romance",
-      "slug": "netflixs-the-altruists-sparks-debate-over-ftx-romance",
-      "topic": "anthony boyle",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "A new Netflix series focusing on the FTX scandal has entered the cultural conversation, highlighting the personal dynamics behind the financial fraud. The production features Anthony Boyle and revisits the downfall of a major crypto empire.",
-      "meta_description": "Netflix's new series 'The Altruists' examines the toxic relationship behind the FTX collapse, drawing attention to Anthony Boyle and the scandal's aftermath.",
-      "keywords": [
-        "Anthony Boyle",
-        "The Altruists",
-        "FTX",
-        "Sam Bankman-Fried",
-        "Caroline Ellison"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "2000+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6Xgie-J7rNHbo7D3cUIfa26bcb-zNjA8DsjdchICqWG2jpIsIl0VjZQvBw7o",
-      "related": [
-        {
-          "title": "Netflix’s The Altruists Fixates On The Toxic Romance Behind FTX’s $8 Billion Fraud",
-          "url": "https://www.forbes.com/sites/ninabambysheva/2026/11/19/netflixs-nerdy-romance-between-cryptos-bonnie-and-clyde-is-a-cringeworthy-watch/",
-          "source": "Forbes"
-        },
-        {
-          "title": "Where is Caroline Ellison now? She's out of prison and landed a nonprofit job",
-          "url": "https://www.businessinsider.com/where-is-caroline-ellison-now-ftx-alameda-new-job-2026-11",
-          "source": "Business Insider"
-        },
-        {
-          "title": "The True Story Behind 'The Altruists' and the FTX Scandal",
-          "url": "https://time.com/article/2026/11/19/the-true-story-behind-the-altruists-sam-bankman-fried/",
-          "source": "Time Magazine"
-        }
-      ],
-      "word_count": 689,
-      "page": "p/netflixs-the-altruists-sparks-debate-over-ftx-romance.html"
-    },
-    {
-      "title": "Mathematician Claims Proof of Riemann Hypothesis, Stirring Debate",
-      "slug": "mathematician-claims-proof-of-riemann-hypothesis-stirring-debate",
-      "topic": "riemann hypothesis",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "A mathematician at Anthropic has announced a proof of the Riemann Hypothesis, the most celebrated unsolved problem in mathematics. The claim has drawn swift scrutiny from the global mathematical community.",
-      "meta_description": "A mathematician from Anthropic claims to have proved the Riemann Hypothesis, the most famous unsolved problem in mathematics, sparking debate among scholars.",
-      "keywords": [
-        "Riemann Hypothesis",
-        "Anthropic",
-        "mathematics",
-        "proof claim",
-        "unsolved problem"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4NANYhgyenYpCk17FAZkqiJzmlRHRBu2VUmQtW8Gx7Rbw4Ni3IEXwPQeJQAw",
-      "related": [
-        {
-          "title": "Anthropic mathematician claims to prove Riemann hypothesis, most famous problem in all of math",
-          "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
-          "source": "Scientific American"
-        }
-      ],
-      "word_count": 545,
-      "page": "p/mathematician-claims-proof-of-riemann-hypothesis-stirring-debate.html"
-    },
-    {
-      "title": "Legal System Faces Scrutiny Amid Rising Public Interest in Court Cases",
-      "slug": "legal-system-faces-scrutiny-amid-rising-public-interest-in-court-cases",
-      "topic": "मुकदमा",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "A significant spike in online searches for 'Mukadma' indicates growing public engagement with legal proceedings in India. The term, meaning lawsuit or case, highlights the increasing transparency and media coverage of judicial matters.",
-      "meta_description": "Search interest in the term 'Mukadma' has surged in India, reflecting heightened public attention on ongoing litigation and judicial processes across the countr",
-      "keywords": [
-        "Mukadma",
-        "legal cases",
-        "Indian courts",
-        "judicial process",
-        "public interest"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "",
-      "related": [],
-      "word_count": 855,
-      "page": "p/legal-system-faces-scrutiny-amid-rising-public-interest-in-court-cases.html"
-    },
-    {
-      "title": "KL Rahul Makes History as First Indian Opener to Score Fifties in All Four Sena Nations",
-      "slug": "kl-rahul-makes-history-as-first-indian-opener-to-score-fifties-in-all-four-sena-nations",
-      "topic": "ಯಶಸ್ವಿ ಜೈಸ್ವಾಲ್",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "KL Rahul has etched his name into cricket history by becoming the first Indian Test opener to score fifties in all four Sena nations. This milestone was reached during the first Test against New Zealand in Wellington.",
-      "meta_description": "Karnataka-born batter KL Rahul becomes the first Indian Test opener to score fifties in all four Sena nations, a feat achieved during the Wellington Test.",
-      "keywords": [
-        "KL Rahul",
-        "Test Cricket",
-        "New Zealand",
-        "India",
-        "Sena Nations"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2p1idN-5blmoQgVu_rV59p4HbpX7BmVnvddSsjONBsCX90S4qv3LeJcVNlbk",
-      "related": [
-        {
-          "title": "ಗವಾಸ್ಕರ್, ಸೆಹ್ವಾಗ್, ಗಂಭೀರ್‌ಗೂ ಸಾಧ್ಯವಾಗದ ಮಹಾಸಾಧನೆ ಮಾಡಿದ ಕನ್ನಡಿಗ ಕೆಎಲ್ ರಾಹುಲ್",
-          "url": "https://kannada.asianetnews.com/cricket-sports/kl-rahul-becomes-first-indian-test-opener-to-score-fifty-in-all-four-sena-countries-wellington-test-san/articleshow-nzqcl76",
-          "source": "Asianet News Kannada"
-        },
-        {
-          "title": "Wellington Test: ಸಂಕಷ್ಟದಲ್ಲಿದ್ದ ನ್ಯೂಜಿಲೆಂಡ್ ಫಿಲಿಪ್ಸ್-ನಿಕೋಲ್ಸ್ ಆಸರೆ; ಮೊದಲ ದಿನದಾಟ ಅಂತ್ಯಕ್ಕೆ NZ 243/5",
-          "url": "https://www.kannadaprabha.com/cricket/2026/Nov/19/new-zealand-vs-india-1st-test-day-1-stumps-nz-2435",
-          "source": "Kannada Prabha Online"
-        },
-        {
-          "title": "ಟೀಮ್ ಇಂಡಿಯಾ ವಿರುದ್ದ ಈ ಸಾಧನೆ ಮಾಡಿದ ವಿಶ್ವದ ಮೊದಲ ಬ್ಯಾಟರ್ ಗ್ಲೆನ್ ಫಿಲಿಪ್ಸ್!",
-          "url": "https://nammakudlanews.com/glenn-phillips-is-the-first-batter-in-the-world-to-achieve-this-feat-against-team-india/",
-          "source": "Nammakudlanews"
-        }
-      ],
-      "word_count": 704,
-      "page": "p/kl-rahul-makes-history-as-first-indian-opener-to-score-fifties-in-all-four-sena-nations.html"
-    },
-    {
-      "title": "Ivan Toney linked with Premier League return as clubs eye January move",
-      "slug": "ivan-toney-linked-with-premier-league-return-as-clubs-eye-january-move",
-      "topic": "ivan toney",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Ivan Toney, the former Brentford striker, is being linked with a return to the Premier League in January. Both Crystal Palace and Newcastle United have been mentioned as potential suitors.",
-      "meta_description": "Ivan Toney is being linked with a January Premier League return, with Crystal Palace and Newcastle among clubs considering a deal after his £40m exit.",
-      "keywords": [
-        "Ivan Toney",
-        "Premier League",
-        "Crystal Palace",
-        "Newcastle United",
-        "transfer market"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFEDEzW3rpJZcN_iExu8thCiHvKrBOyPn4S-QPtMnrtIyJGokmFn0SbsMKS2M",
-      "related": [
-        {
-          "title": "Ivan Toney eyed up for Premier League return in January – two years after £40million exit",
-          "url": "https://talksport.com/football/4721707/ivan-toney-premier-league-return-crystal-palace-transfer-news/",
-          "source": "talkSPORT"
-        },
-        {
-          "title": "Thomas Frank wants Crystal Palace to sign Tottenham midfielder AND Ivan Toney",
-          "url": "https://www.teamtalk.com/crystal-palace/conor-gallagher-ivan-toney-thomas-frank-crystal-palace-january-2027-transfer-targets",
-          "source": "TEAMtalk"
-        },
-        {
-          "title": "Ivan Toney move a 'big gamble' for Newcastle as 2028 issue looming - Keith Wyness",
-          "url": "https://uk.sports.yahoo.com/news/ivan-toney-move-big-gamble-173000710.html",
-          "source": "Yahoo"
-        }
-      ],
-      "word_count": 606,
-      "page": "p/ivan-toney-linked-with-premier-league-return-as-clubs-eye-january-move.html"
-    },
-    {
-      "title": "Irish League football mourns death of legendary manager Roy Coyle",
-      "slug": "irish-league-football-mourns-death-of-legendary-manager-roy-coyle",
-      "topic": "roy coyle",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "The Irish League football community is in mourning after the passing of Roy Coyle, a figure widely regarded as a giant of the game. Tributes have poured in from clubs, players, and fans across Northern Ireland and the UK.",
-      "meta_description": "Tributes pour in from across the football world following the death of Roy Coyle, the celebrated Irish League manager, at the age of 80. His legacy endures in N",
-      "keywords": [
-        "Roy Coyle",
-        "Irish League",
-        "Northern Ireland football",
-        "football manager",
-        "obituary"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJk8CLsUDunqn_lowCN0msJE--M2X3nuKuoVNOZ3vOuM3w3wBgz_nE-9eixzQ",
-      "related": [
-        {
-          "title": "Irish League football mourns death of legendary manager Roy Coyle",
-          "url": "https://www.belfasttelegraph.co.uk/sport/football/irish-league/irish-league-football-mourns-death-of-legendary-manager-roy-coyle/a/164862453.html",
-          "source": "Belfast Telegraph"
-        },
-        {
-          "title": "Roy Coyle: Legendary Irish League manager dies aged 80",
-          "url": "https://www.bbc.com/sport/articles/c63eg4x112wqo",
-          "source": "BBC"
-        },
-        {
-          "title": "Roy Coyle: Tributes pour in from football world after death of 'a giant of game",
-          "url": "https://www.belfastlive.co.uk/sport/football/roy-coyle-tributes-pour-football-34943043",
-          "source": "Belfast Live"
-        }
-      ],
-      "word_count": 763,
-      "page": "p/irish-league-football-mourns-death-of-legendary-manager-roy-coyle.html"
-    },
-    {
-      "title": "India's Blind Cricket Team Boycotts Asia Cup Finale Over Rule Dispute",
-      "slug": "indias-blind-cricket-team-boycotts-asia-cup-finale-over-rule-dispute",
-      "topic": "భారత అంధుల క్రికెట్ జట్టు",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "The Indian blind cricket team walked out of the Asia Cup final ceremony, alleging an unannounced rule change. Pakistan was declared the winner, prompting a dispute over fairness.",
-      "meta_description": "India's blind cricket team boycotted the Asia Cup final ceremony, claiming a sudden rule change, as Pakistan was declared winner, sparking calls for clearer reg",
-      "keywords": [
-        "India blind cricket",
-        "Asia Cup boycott",
-        "Pakistan winner",
-        "rule controversy",
-        "World Blind Cricket Council"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_ZrC567Mn54aXwIJJbPN1SmpZdvqBUWtRVM-e-EaS22q-6K4AxDqSpkP_TxU",
-      "related": [
-        {
-          "title": "పాక్‌కు ట్రోఫీ.. రూల్‌ సరికాదంటూ భారత్‌ వాకౌట్‌ |",
-          "url": "https://www.eenadu.net/breaking-news/426013444",
-          "source": "Eenadu"
-        },
-        {
-          "title": "విజేతగా పాకిస్తాన్‌.. బహిష్కరించిన భారత క్రికెట్‌ జట్టు",
-          "url": "https://www.sakshi.com/telugu-news/sports/indian-blind-cricket-team-boycotts-asia-cup-ceremony-pakistan-declared-winner",
-          "source": "Sakshi"
-        },
-        {
-          "title": "అంధుల ఆసియా కప్ ఫైనల్‌లో ఛీటింగ్…టైటిల్ విజేతగా పాకిస్తాన్, బాయ్‌కాట్ చేసిన టీమిండియా",
-          "url": "https://www.bigtvlive.com/sports/president-of-world-blind-cricket-council-declared-pakistan-the-winner-blind-asia-cup-final-over-ind-vs-pak.html",
-          "source": "BigTvLive"
-        }
-      ],
-      "word_count": 739,
-      "page": "p/indias-blind-cricket-team-boycotts-asia-cup-finale-over-rule-dispute.html"
-    },
-    {
-      "title": "India leads in Wellington as Zimbabwe questions Test viability",
-      "slug": "india-leads-in-wellington-as-zimbabwe-questions-test-viability",
-      "topic": "ટેસ્ટ ક્રિકેટ",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "India secured a strong start in the Wellington Test with a score of 159/1, aided by half-centuries from Shubman Gill and Yashasvi Jaiswal. Meanwhile, Zimbabwe faces mounting pressure to justify its high costs of playing Test matches.",
-      "meta_description": "India posted 159/1 on day two of the Wellington Test, while Zimbabwe faces financial scrutiny over its commitment to the longest format of cricket.",
-      "keywords": [
-        "Test cricket",
-        "India vs New Zealand",
-        "Zimbabwe cricket",
-        "Wellington Test",
-        "Cricket finance"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSp_wKkwZ-jRXNQLHRCK3rLahhNIiEz23O6M44l8NZcVxxJn4-l7OgPu0xaQGE",
-      "related": [
-        {
-          "title": "Zimbabwe is not ready to give up Test cricket despite spending 57 crore to play a Test match",
-          "url": "https://sandesh.com/cricket/news/zimbabwe-is-not-ready-to-give-up-test-cricket-despite-spending-57-crore-to-play-a-test-match",
-          "source": "Sandesh"
-        },
-        {
-          "title": "વેલિંગ્ટન ટેસ્ટના બીજા દિવસે ભારતનો સ્કોર 159/1: રાહુલ અને યશસ્વીએ ફિફ્ટી ફટકારી, ન્યૂઝીલેન્ડ 368 રનમાં ઓલઆઉટ",
-          "url": "https://www.divyabhaskar.co.in/sports/cricket/news/wellington-test-nicholls-phillips-india-bowlers-day-2-139733143.html",
-          "source": "Divya Bhaskar"
-        },
-        {
-          "title": "VIDEO: આઉટ કે નોટ આઉટ! ભારત-ન્યૂઝીલેન્ડ વચ્ચેની ટેસ્ટ મેચમા…",
-          "url": "https://www.gujaratsamachar.com/news/sports/ind-vs-nz-out-or-not-out-umpiring-controversy-in-the-india-new-zealand-test-match-shubman-gill-gets-angry-74521428218",
-          "source": "Gujarat Samachar"
-        }
-      ],
-      "word_count": 886,
-      "page": "p/india-leads-in-wellington-as-zimbabwe-questions-test-viability.html"
-    },
-    {
-      "title": "Hezbollah Brigades linked to smuggling network amid Iraq security crisis",
-      "slug": "hezbollah-brigades-linked-to-smuggling-network-amid-iraq-security-crisis",
-      "topic": "كتائب حزب الله",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Hezbollah Brigades are alleged to be part of a smuggling operation that intensified tensions in Iraq's Jurf Al‑Nasr region. Recent arrests and security measures highlight the growing concern across the Gulf.",
-      "meta_description": "Hezbollah Brigades (كتائب حزب الله) are suspected of involvement in a smuggling ring that fueled the Jurf Al‑Nasr crisis, prompting arrests and heightened secur",
-      "keywords": [
-        "Hezbollah Brigades",
-        "Iraq security",
-        "Jurf Al-Nasr",
-        "smuggling network",
-        "regional stability"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqlFjgijA80q6xvK-7hzb_IkDhqjVjvwpW3hvgEiIrwyNUiZcBY1nJpgYZkys",
-      "related": [
-        {
-          "title": "جرف النصر أزمة كادت تضع العراق على حافة المواجهة",
-          "url": "https://www.bbc.com/arabic/articles/cjn502xwx3ldo",
-          "source": "BBC"
-        },
-        {
-          "title": "القبض على مدير شركة خطوط الأنابيب على خلفية الاعترافات بوجود عمليات تهريب في جرف النصر",
-          "url": "https://ajel.sa/international/5b11sjz1j",
-          "source": "عاجل"
-        },
-        {
-          "title": "الأمن يستقر في جرف الصخر.. والزيدي يمنع دخول السياسيين",
-          "url": "https://www.alarabiya.net/arab-and-world/iraq/2026/11/20/%D8%A7%D9%84%D8%A7%D9%85%D9%86-%D9%8A%D8%B3%D8%AA%D9%82%D8%B1-%D9%81%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1-%D9%88%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D9%8A%D9%85%D9%86%D8%B9-%D8%AF%D8%AE%D9%88%D9%84-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D9%8A%D9%86",
-          "source": "العربية"
-        }
-      ],
-      "word_count": 644,
-      "page": "p/hezbollah-brigades-linked-to-smuggling-network-amid-iraq-security-crisis.html"
-    },
-    {
-      "title": "Friday Prayer Supplications Gain Attention in Saudi Arabia",
-      "slug": "friday-prayer-supplications-gain-attention-in-saudi-arabia",
-      "topic": "دعاء الجمعة",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "The weekly Friday prayer, known as ‘دعاء الجمعة’, has seen a surge in public interest across Saudi Arabia. Communities are gathering to recite the supplication and seek spiritual reflection.",
-      "meta_description": "Friday prayer supplications are drawing increased attention across Saudi Arabia as communities gather for the weekly congregational worship.",
-      "keywords": [
-        "Friday prayer",
-        "دعاء الجمعة",
-        "Saudi Arabia",
-        "Islamic worship",
-        "religious practice"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "100+",
-      "picture": "",
-      "related": [],
-      "word_count": 881,
-      "page": "p/friday-prayer-supplications-gain-attention-in-saudi-arabia.html"
-    },
-    {
-      "title": "Egyptian Waqf Director Calls for Parental Role in Friday Sermon",
-      "slug": "egyptian-waqf-director-calls-for-parental-role-in-friday-sermon",
-      "topic": "خطبة الجمعة",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Religious officials in Egypt used the Friday sermon to stress the importance of parents as role models and to discuss child rights under Islam. The message resonated with audiences in Saudi Arabia, where the sermon is closely followed.",
-      "meta_description": "Egyptian religious leaders highlighted child rights and parental example in this week's Friday sermon (خطبة الجمعة), sparking discussion across Saudi Arabia and",
-      "keywords": [
-        "Friday sermon",
-        "Egypt",
-        "child rights",
-        "parenting",
-        "Waqf"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1X37q0v_NPRI_2NNW8RerxBo0QWXa09ipoxDXMJx4gGGkfPdZAUhCp9oIjkw",
-      "related": [
-        {
-          "title": "مدير أوقاف الشرقية في خطبة الجمعة: تربية الأبناء تبدأ بقدوة الآباء",
-          "url": "https://www.youm7.com/story/2026/11/20/%D9%85%D8%AF%D9%8A%D8%B1-%D8%A3%D9%88%D9%82%D8%A7%D9%81-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AE%D8%B7%D8%A8%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D8%A9-%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A8%D9%82%D8%AF%D9%88%D8%A9/7625743",
-          "source": "اليوم السابع"
-        },
-        {
-          "title": "\"حقوق الطفل في الإسلام\".. موضوع خطبة الجمعة",
-          "url": "https://darelhilal.com/News/3347579.aspx",
-          "source": "بوابة دار الهلال"
-        },
-        {
-          "title": "بث مباشر صلاة الجمعة اليوم.. مشاهدة شعائر الآن عبر القناة الأولى",
-          "url": "https://www.almasryalyoum.com/news/details/4415392",
-          "source": "المصري اليوم"
-        }
-      ],
-      "word_count": 512,
-      "page": "p/egyptian-waqf-director-calls-for-parental-role-in-friday-sermon.html"
-    },
-    {
-      "title": "Australia leave T20I vice‑captain slot vacant ahead of England series",
-      "slug": "australia-leave-t20i-vicecaptain-slot-vacant-ahead-of-england-series",
-      "topic": "aus vs eng t20 match preview",
-      "date": "2026-11-20",
-      "date_pkt": "2026-11-20 07:55 PM PKT",
-      "excerpt": "Australia will enter the series against England without a named T20I vice‑captain. England, fresh from a T20 triumph, head to the MCG amid lingering controversy over Mitch Marsh.",
-      "meta_description": "Australia have chosen not to appoint a T20I vice‑captain as they prepare to host England, while England arrive as recent T20 winners at the MCG.",
-      "keywords": [
-        "Australia cricket",
-        "England cricket",
-        "T20 preview",
-        "vice-captain",
-        "Melbourne Cricket Ground"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKNeEdnmc3lm0NV5QwE9gF-5UxBhcMqAElKYm3ZxY1CvFKlfgfBc0mzehzJcY",
-      "related": [
-        {
-          "title": "Australia opt not to name T20I vice-captain for England series",
-          "url": "https://www.cricinfo.com/story/australia-opt-not-to-name-t20i-vice-captain-for-england-series-1563317",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Australia opt not to name T20I vice-captain for England series",
-          "url": "https://africa.espn.com/cricket/story/_/id/50539521/australia-opt-not-name-t20i-vice-captain-england-series",
-          "source": "ESPN"
-        },
-        {
-          "title": "Sandpaper and silence: Marsh hides away as England’s T20 winners roll into MCG",
-          "url": "https://www.theguardian.com/sport/2026/nov/20/mitch-marsh-sandpaper-cricket-scandal-england-australia-t20",
-          "source": "The Guardian"
-        }
-      ],
-      "word_count": 555,
-      "page": "p/australia-leave-t20i-vicecaptain-slot-vacant-ahead-of-england-series.html"
-    },
-    {
-      "title": "منذر طمين يقود هجوم المصرى أمام فريق بترول أسيوط فى ثمن نهائي الكأس",
-      "slug": "news-1795101623",
-      "topic": "المصري ضد بترول أسيوط",
-      "date": "2026-11-19",
-      "date_pkt": "2026-11-19 08:17 PM PKT",
-      "excerpt": "Coverage linked to \"المصري ضد بترول أسيوط\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "المصري ضد بترول أسيوط: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "المصري ضد بترول أسيوط",
-        "المصري ضد بترول أسيوط news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq5NdSkAv3jmOlVfDFJAVLRfC0D5twZJ2WX1J-BgSlP1PmnrN--tVJqEPS1hg",
-      "related": [
-        {
-          "title": "منذر طمين يقود هجوم المصرى أمام فريق بترول أسيوط فى ثمن نهائي الكأس",
-          "url": "https://www.shorouknews.com/mobile/news/view.aspx?cdate=19112026&id=7171af48-3f6e-4afc-bd65-566a8de51f87",
-          "source": "بوابة الشروق"
-        },
-        {
-          "title": "مشاهدة مباراة المصري وبترول أسيوط في كأس مصر.. بث مباشر",
-          "url": "https://www.sadaelomma.com/2026/11/blog-post_561.html",
-          "source": "صدى الأمة"
-        },
-        {
-          "title": "«الكوكي» يجهزالمصري ببرنامج مكثف استعدادًا لمواجهة بترول أسيوط في الكأس",
-          "url": "https://www.almasryalyoum.com/news/details/4412647",
-          "source": "المصري اليوم"
-        }
-      ],
-      "word_count": 342,
-      "page": "p/news-1795101623.html"
-    },
-    {
-      "title": "انطلاق النسخة السادسة من ماراثون الرياض في 6 فبراير القادم",
-      "slug": "6",
-      "topic": "ماراثون الرياض",
-      "date": "2026-11-19",
-      "date_pkt": "2026-11-19 08:17 PM PKT",
-      "excerpt": "Coverage linked to \"ماراثون الرياض\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "ماراثون الرياض: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "ماراثون الرياض",
-        "ماراثون الرياض news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSgK37ngHSUFX4B8HAjuAXOv-PJ8ZBIwaTjCeDxM9XTAg_ukhJGzKNnGDoMl0",
-      "related": [
-        {
-          "title": "انطلاق النسخة السادسة من ماراثون الرياض في 6 فبراير القادم",
-          "url": "https://ajel.sa/sports/7whl3d91h",
-          "source": "عاجل"
-        },
-        {
-          "title": "التسجيل في ماراثون الرياض 2027 .. بخصم 30% ورسوم من 46 ريالا",
-          "url": "https://www.aleqt.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D9%81%D9%8A-%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-2027-%D8%A8%D8%AE%D8%B5%D9%85-30-%D9%88%D8%B1%D8%B3%D9%88%D9%85-%D9%85%D9%86-46-%D8%B1%D9%8A%D8%A7%D9%84%D8%A7-16613",
-          "source": "الاقتصادية"
-        },
-        {
-          "title": "ماراثون الرياض يستهدف 60 ألف مشارك في نسخته السادسة",
-          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/5342895-%D9%85%D8%A7%D8%B1%D8%A7%D8%AB%D9%88%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-60-%D8%A3%D9%84%D9%81-%D9%85%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D9%86%D8%B3%D8%AE%D8%AA%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9",
-          "source": "الشرق الأوسط"
-        }
-      ],
-      "word_count": 326,
-      "page": "p/6.html"
-    },
-    {
-      "title": "UK Power Outage Rumours Debunked by National Grid",
-      "slug": "uk-power-outage-rumours-debunked-by-national-grid",
-      "topic": "uk blackout hoax november 2026",
-      "date": "2026-11-19",
-      "date_pkt": "2026-11-19 08:17 PM PKT",
-      "excerpt": "A viral post claiming a major blackout would hit the UK was debunked by the National Grid. The company confirmed no outage is planned, easing concerns across the country.",
-      "meta_description": "Rumours of a nationwide blackout in the UK were dismissed by the National Grid after a viral post was identified as a hoax, clearing public fears.",
-      "keywords": [
-        "UK blackout",
-        "National Grid",
-        "power outage",
-        "hoax",
-        "public safety"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2JZEHnzCWsVUOXE8WQsXDFsoDHpKC9Ou6Rw9J-Z9Nu7zxRDDSVbPaCPI6zNU",
-      "related": [
-        {
-          "title": "Will There Be A Blackout In The UK Today? National Grid Responds To Power Outage Rumours",
-          "url": "https://www.countryliving.com/uk/news/a74465479/will-there-be-blackout-uk-tomorrow-national-grid-responds-to-rumours/",
-          "source": "Country Living Magazine"
-        },
-        {
-          "title": "Fake National Grid warning about ‘major blackout’ shared online",
-          "url": "https://fullfact.org/hoaxes/national-grid-warning-major-UK-blackout-outage-fake/",
-          "source": "Full Fact"
-        },
-        {
-          "title": "UK power outage fears quashed as National Grid addresses viral post",
-          "url": "https://www.independent.co.uk/bulletin/news/national-grid-power-outage-rumour-b3087020.html",
-          "source": "The Independent"
-        }
-      ],
-      "word_count": 601,
-      "page": "p/uk-power-outage-rumours-debunked-by-national-grid.html"
-    },
-    {
-      "title": "Tamil Nadu High Court Orders Probe into Temple Property Encroachment and Unauthorised Fee Collection",
-      "slug": "tamil-nadu-high-court-orders-probe-into-temple-property-encroachment-and-unauthorised-fee-",
-      "topic": "கோயில்",
-      "date": "2026-11-19",
-      "date_pkt": "2026-11-19 08:17 PM PKT",
-      "excerpt": "A Madurai high court panel has asked for a detailed report on illegal occupation of temple property. Authorities also face scrutiny over fee collection without receipts at festival shops.",
-      "meta_description": "The Madurai High Court has demanded a report on illegal occupation of temple land and unreceipted fee collection at festival stalls, sparking concerns across Ta",
-      "keywords": [
-        "temple encroachment",
-        "Tamil Nadu",
-        "religious fraud",
-        "high court",
-        "property dispute"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSS_LMqd1Mk2Zsp_dAa9DzoD95y1vZrRRrEPmrhuNK4o-57HlFIe0ocoD86LcM",
-      "related": [
-        {
-          "title": "பக்தியின் பெயரில் பண வேட்டை!",
-          "url": "https://viduthalai.in/215556/%E0%AE%AA%E0%AE%95%E0%AF%8D%E0%AE%A4%E0%AE%BF%E0%AE%AF%E0%AE%BF%E0%AE%A9%E0%AF%8D-%E0%AE%AA%E0%AF%86%E0%AE%AF%E0%AE%B0%E0%AE%BF%E0%AE%B2%E0%AF%8D-%E0%AE%AA%E0%AE%A3-%E0%AE%B5%E0%AF%87%E0%AE%9F/",
-          "source": "Viduthalai.in"
-        },
-        {
-          "title": "திருவிழா கடைகளில் ரசீது இன்றி கோவில் இ.ஓ., கட்டணம் வசூல்",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-news/collection-of-temple-eo-fee-without-receipt-in-festival-shops/4375632",
-          "source": "Dinamalar"
-        },
-        {
-          "title": "கோயில் சொத்து ஆக்கிரமிப்பாளர்கள் அறிக்கை கோரும் உயர்நீதிமன்றம்",
-          "url": "https://www.dinamalar.com/news/tamil-nadu-district-news-madurai/high-court-seeks-report-of-temple-property-encroachers/4380714",
-          "source": "Dinamalar"
-        }
-      ],
-      "word_count": 844,
-      "page": "p/tamil-nadu-high-court-orders-probe-into-temple-property-encroachment-and-unauthorised-fee-.html"
-    },
-    {
-      "title": "Surfer Kurt Van Dyke Murder: Arrests Made in Costa Rica",
-      "slug": "surfer-kurt-van-dyke-murder-arrests-made-in-costa-rica",
-      "topic": "kurt van dyke",
-      "date": "2026-11-19",
-      "date_pkt": "2026-11-19 08:17 PM PKT",
-      "excerpt": "American surfer Kurt Van Dyke was murdered in Costa Rica, prompting the arrest of his girlfriend and a third suspect. His brother has pledged to seek justice amid growing scrutiny.",
-      "meta_description": "American surfer Kurt Van Dyke was found dead in Costa Rica. His girlfriend and an accomplice have been arrested, and his brother vows to pursue justice.",
-      "keywords": [
-        "Kurt Van Dyke",
-        "Costa Rica murder",
-        "American surfer",
-        "legal proceedings",
-        "justice"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "1000+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnqZJhBA1KDInuOYyJ5wymhVAKgAnLxWhuFixmfUiPIKAs2oKVym5DYS-vNgU",
-      "related": [
-        {
-          "title": "Brother of American killed in Costa Rica says he's focused on justice after arrest of former girlfriend",
-          "url": "https://www.cbsnews.com/news/kurt-van-dyke-killed-costa-rica-girlfriend-arrest/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Cops Make 'Shocking' Arrest in Surf Legend's Murder",
-          "url": "https://www.newser.com/story/400280/cops-make-shocking-arrest-in-surf-legends-murder.html",
-          "source": "Newser"
-        },
-        {
-          "title": "American surfer Kurt Van Dyke's girlfriend and another man arrested for his murder",
-          "url": "https://www.yahoo.com/news/videos/surf-legend-kurt-van-dykes-012320082.html",
-          "source": "Yahoo"
-        }
-      ],
-      "word_count": 467,
-      "page": "p/surfer-kurt-van-dyke-murder-arrests-made-in-costa-rica.html"
-    },
-    {
-      "title": "Study Finds No Benefit from Labor Drugs as NGO Plans Humanitarian Satellite",
-      "slug": "study-finds-no-benefit-from-labor-drugs-as-ngo-plans-humanitarian-satellite",
-      "topic": "common",
-      "date": "2026-11-19",
-      "date_pkt": "2026-11-19 08:17 PM PKT",
-      "excerpt": "A recent Norwegian trial found no clear benefit from two drugs used during labour. Meanwhile, the nonprofit Common Space is set to launch a humanitarian satellite next year.",
-      "meta_description": "A Norwegian study shows two labor drugs offer no clear advantage for first‑time mothers, while nonprofit Common Space prepares to launch a humanitarian satellit",
-      "keywords": [
-        "labor drugs",
-        "humanitarian satellite",
-        "Common Space",
-        "medical study",
-        "space nonprofit"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBNI9ghs8uo7npwxkmO-8BRBRP3Efg2v0XY6v_YbcxGe20E6CKRfMzKxbYc9Y",
-      "related": [
-        {
-          "title": "Norwegian study found no benefit from two drugs during labour — News-Medical",
-          "url": "https://ua.news/en/dovkolo-svitu/u-norvegiyi-doslidzhennia-ne-pidtverdilo-koristi-dvokh-preparativ-pid-chas-pologiv-news-medical",
-          "source": "UA.NEWS"
-        },
-        {
-          "title": "No clear benefit from two drugs intended to increase spontaneous birth after induction in first-time moms",
-          "url": "https://medicalxpress.com/news/2026-11-benefit-drugs-spontaneous-birth-induction.html",
-          "source": "Medical Xpress"
-        },
-        {
-          "title": "Nonprofit Common Space will launch 1st 'humanitarian satellite' in 2027",
-          "url": "https://www.space.com/space-exploration/satellites/nonprofit-common-space-will-launch-1st-humanitarian-satellite-in-2027",
-          "source": "Space"
-        }
-      ],
-      "word_count": 526,
-      "page": "p/study-finds-no-benefit-from-labor-drugs-as-ngo-plans-humanitarian-satellite.html"
     }
   ]
 }
