@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "title": "Use CASE with LIKE or IN for partial matches in SQL Server",
+      "slug": "use-case-with-like-or-in-for-partial-matches-in-sql-server",
+      "date": "2026-12-11",
+      "excerpt": "Learn how to replace equality checks in CASE statements with pattern matching or set membership in SQL Server 2008.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "XmlSerializer: Strip Unwanted xsi/xsd Namespaces",
+      "slug": "xmlserializer-strip-unwanted-xsixsd-namespaces",
+      "date": "2026-12-11",
+      "excerpt": "Learn how to suppress the default xsi and xsd namespaces when serializing objects with XmlSerializer in .NET.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Serialize .NET Objects to XML Without Namespace Declarations",
+      "slug": "serialize-net-objects-to-xml-without-namespace-declarations",
+      "date": "2026-12-11",
+      "excerpt": "Learn how to remove unwanted xmlns attributes when serializing with XmlSerializer.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Show Only Changed Rows with diff in Bash \u2013 Quick Guide",
+      "slug": "show-only-changed-rows-with-diff-in-bash-quick-guide",
+      "date": "2026-12-11",
+      "excerpt": "Learn how to extract just the differing lines from two files using diff's custom format options and save them to a separate file.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Laravel Queue: Restart Not Killing Workers \u2013 Why and How to Fix",
+      "slug": "laravel-queue-restart-not-killing-workers-why-and-how-to-fix",
+      "date": "2026-12-11",
+      "excerpt": "Learn why `php artisan queue:restart` can fail on non\u2011Forge servers and how to reliably restart queue workers with Supervisor and Envoy.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Access Telegram Public Channel Messages Without Joining: Client API Guide",
+      "slug": "access-telegram-public-channel-messages-without-joining-client-api-guide",
+      "date": "2026-12-11",
+      "excerpt": "Learn how to pull historical posts from a public Telegram channel using the client API and Telethon, even when you\u2019re not a member.",
+      "source": "stackoverflow"
+    },
+    {
       "title": "Control Whitespace in HTML: Spaces, Tabs, and CSS Tricks",
       "slug": "control-whitespace-in-html-spaces-tabs-and-css-tricks",
       "date": "2026-12-04",

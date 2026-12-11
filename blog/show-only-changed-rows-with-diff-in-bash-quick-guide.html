@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Show Only Changed Rows with diff in Bash – Quick Guide | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to extract just the differing lines from two files using diff&#x27;s custom format options and save them to a separate file." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, linux,bash,unix,diff" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/show-only-changed-rows-with-diff-in-bash-quick-guide.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I keep the original line numbers in the output?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, replace '%L' with '%dn:%L' to prepend the line number from the second file."}}, {"@type": "Question", "name": "What if I need both added and removed lines?", "acceptedAnswer": {"@type": "Answer", "text": "Set '--old-line-format='%L' --new-line-format='%L'' to include both sides, then filter with grep if needed."}}, {"@type": "Question", "name": "Does this work with binary files?", "acceptedAnswer": {"@type": "Answer", "text": "No, diff treats binary files as a whole; use tools like cmp or hexdump for binary comparisons."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-11 · Q&A guide</p>
+    <h1>Show Only Changed Rows with diff in Bash – Quick Guide</h1>
+    <p class="lead">Learn how to extract just the differing lines from two files using diff&#x27;s custom format options and save them to a separate file.</p>
+    <div class="content">
+<h2>Why the default diff output isn’t enough</h2>
+<p>The standard diff command prints context, line numbers, and markers for added or removed lines. When you only need the rows that differ—like a single updated record—this extra information clutters the result. By customizing the output format, diff can act as a pure row‑filter.</p>
+<h2>Using diff’s --old-line-format and --new-line-format flags</h2>
+<p>diff allows you to define how each line type should be printed. Setting the old‑line format to an empty string suppresses lines that appear only in the first file, while the new‑line format prints the lines that appear only in the second file. This combination yields exactly the rows that changed.</p>
+<pre><code>diff \
+  --old-line-format=&#x27;&#x27; \
+  --new-line-format=&#x27;%L&#x27; \
+  file1.txt file2.txt &gt; changed_rows.txt</code></pre>
+<h2>One‑liner with process substitution for ad‑hoc checks</h2>
+<p>If you just need to view the differences on the terminal without creating a permanent file, wrap the command in a subshell. The result is printed directly, making it handy for quick debugging.</p>
+<pre><code>diff --old-line-format=&#x27;&#x27; --new-line-format=&#x27;%L&#x27; &lt;(cat file1.txt) &lt;(cat file2.txt)</code></pre>
+<h2>Storing the output for later processing</h2>
+<p>Redirect the customized diff output to any file you like. The file will contain only the rows that are present in the second file but differ from the first, exactly as required for further pipelines or reporting.</p>
+<pre><code>diff --old-line-format=&#x27;&#x27; --new-line-format=&#x27;%L&#x27; file1.txt file2.txt &gt; only_differences.txt</code></pre>
+<h2>Alternative approaches: comm and awk</h2>
+<p>When the files are already sorted, the comm utility can also isolate unique lines with the -3 flag. For unsorted data, an awk script comparing the two files line‑by‑line can achieve the same result, but diff’s built‑in formatting is usually the most concise and portable solution.</p>
+<pre><code>comm -23 &lt;(sort file1.txt) &lt;(sort file2.txt) &gt; only_differences.txt</code></pre>
+<p><strong>Takeaway:</strong> Use diff&#x27;s custom line‑format options to output just the rows that differ and redirect them to a file.</p>
+<h2>People also ask</h2>
+<h3>Can I keep the original line numbers in the output?</h3>
+<p>Yes, replace &#x27;%L&#x27; with &#x27;%dn:%L&#x27; to prepend the line number from the second file.</p>
+<h3>What if I need both added and removed lines?</h3>
+<p>Set &#x27;--old-line-format=&#x27;%L&#x27; --new-line-format=&#x27;%L&#x27;&#x27; to include both sides, then filter with grep if needed.</p>
+<h3>Does this work with binary files?</h3>
+<p>No, diff treats binary files as a whole; use tools like cmp or hexdump for binary comparisons.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/10379795/how-to-display-only-different-rows-using-diff-bash" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

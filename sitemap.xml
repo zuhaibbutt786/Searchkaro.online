@@ -111,6 +111,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://searchkaro.online/blog/access-telegram-public-channel-messages-without-joining-client-api-guide.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://searchkaro.online/blog/add-a-percent-defective-column-to-excel-pivot-tables.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
@@ -376,6 +381,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://searchkaro.online/blog/laravel-queue-restart-not-killing-workers-why-and-how-to-fix.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://searchkaro.online/blog/log-aspnet-core-31-api-response-body-and-latency-with-middleware.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
@@ -536,6 +546,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://searchkaro.online/blog/serialize-net-objects-to-xml-without-namespace-declarations.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://searchkaro.online/blog/set-default-json-value-in-laravel-migration-mysql-80.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
@@ -547,6 +562,11 @@
   </url>
   <url>
     <loc>https://searchkaro.online/blog/show-3-bootstrap-5-cards-per-carousel-slide-stepbystep-guide.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searchkaro.online/blog/show-only-changed-rows-with-diff-in-bash-quick-guide.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
   </url>
@@ -581,6 +601,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://searchkaro.online/blog/use-case-with-like-or-in-for-partial-matches-in-sql-server.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://searchkaro.online/blog/use-generics-to-reduce-boilerplate-in-spring-data-jpa-repositories.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
@@ -607,6 +632,11 @@
   </url>
   <url>
     <loc>https://searchkaro.online/blog/why-store-secrets-in-environment-variables-in-nodejs.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://searchkaro.online/blog/xmlserializer-strip-unwanted-xsixsd-namespaces.html</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.6</priority>
   </url>

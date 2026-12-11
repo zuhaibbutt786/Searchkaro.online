@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Use CASE with LIKE or IN for partial matches in SQL Server | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to replace equality checks in CASE statements with pattern matching or set membership in SQL Server 2008." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, sql-server,sql-server-2008" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/use-case-with-like-or-in-for-partial-matches-in-sql-server.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why use CHARINDEX instead of LIKE?", "acceptedAnswer": {"@type": "Answer", "text": "CHARINDEX can be faster in some cases and lets you test for a substring without the % syntax, but LIKE is more readable."}}, {"@type": "Question", "name": "Can I use regex in a CASE statement?", "acceptedAnswer": {"@type": "Answer", "text": "SQL Server 2008 does not support regex directly; you can use CLR functions or PATINDEX with pattern syntax."}}, {"@type": "Question", "name": "Does LIKE respect case sensitivity?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the collation. Use COLLATE to force case‑insensitive or case‑sensitive comparisons."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-11 · Q&A guide</p>
+    <h1>Use CASE with LIKE or IN for partial matches in SQL Server</h1>
+    <p class="lead">Learn how to replace equality checks in CASE statements with pattern matching or set membership in SQL Server 2008.</p>
+    <div class="content">
+<h2>Problem Overview</h2>
+<p>You want to label rows based on whether a column contains one of several medication names. A simple equality test only works for an exact match, so you need a way to test for substrings or a list of values.</p>
+<h2>Substring check with LIKE</h2>
+<p>The LIKE operator allows wildcard matching. Use % before and after the term to find the term anywhere in the string.</p>
+<pre><code>SELECT CASE WHEN MedColumn LIKE &#x27;%lactulose%&#x27; THEN &#x27;BP Medication&#x27; ELSE &#x27;&#x27; END AS BP_Medication</code></pre>
+<h2>Exact list with IN</h2>
+<p>When you have a small set of known values, IN is clearer and faster than multiple ORs.</p>
+<pre><code>SELECT CASE WHEN MedColumn IN (&#x27;lactulose&#x27;,&#x27;Lasix&#x27;,&#x27;furosemide&#x27;,&#x27;oxazepam&#x27;,&#x27;propranolol&#x27;,&#x27;rabeprazole&#x27;,&#x27;sertraline&#x27;) THEN &#x27;BP Medication&#x27; ELSE &#x27;&#x27; END AS BP_Medication</code></pre>
+<h2>Combining LIKE and IN</h2>
+<p>You can mix both techniques in a single CASE. For example, match a substring for one drug and an exact list for others.</p>
+<pre><code>SELECT CASE WHEN MedColumn LIKE &#x27;%lactulose%&#x27; OR MedColumn IN (&#x27;Lasix&#x27;,&#x27;furosemide&#x27;) THEN &#x27;BP Medication&#x27; ELSE &#x27;&#x27; END AS BP_Medication</code></pre>
+<h2>Performance Tips</h2>
+<p>If the column is indexed, LIKE with a leading wildcard (%term%) cannot use the index. Consider full‑text search or storing a separate flag column for faster lookups.</p>
+<p><strong>Takeaway:</strong> Use LIKE for partial matches and IN for a fixed list inside CASE to classify medication names.</p>
+<h2>People also ask</h2>
+<h3>Why use CHARINDEX instead of LIKE?</h3>
+<p>CHARINDEX can be faster in some cases and lets you test for a substring without the % syntax, but LIKE is more readable.</p>
+<h3>Can I use regex in a CASE statement?</h3>
+<p>SQL Server 2008 does not support regex directly; you can use CLR functions or PATINDEX with pattern syntax.</p>
+<h3>Does LIKE respect case sensitivity?</h3>
+<p>It depends on the collation. Use COLLATE to force case‑insensitive or case‑sensitive comparisons.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/10610412/case-contains-rather-than-equal-statement" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

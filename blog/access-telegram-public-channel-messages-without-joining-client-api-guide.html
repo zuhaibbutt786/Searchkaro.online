@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Access Telegram Public Channel Messages Without Joining: Client API Guide | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to pull historical posts from a public Telegram channel using the client API and Telethon, even when you’re not a member." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, telegram" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/access-telegram-public-channel-messages-without-joining-client-api-guide.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use the Bot API for this?", "acceptedAnswer": {"@type": "Answer", "text": "No. The Bot API only receives new messages via webhooks and cannot read historical logs."}}, {"@type": "Question", "name": "What about private or secret channels?", "acceptedAnswer": {"@type": "Answer", "text": "The client API requires membership or an invitation; you cannot fetch history from private or secret channels without proper access."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-11 · Q&A guide</p>
+    <h1>Access Telegram Public Channel Messages Without Joining: Client API Guide</h1>
+    <p class="lead">Learn how to pull historical posts from a public Telegram channel using the client API and Telethon, even when you’re not a member.</p>
+    <div class="content">
+<h2>Why the Client API Works for Public Channels</h2>
+<p>Telegram’s client API is designed for full‑featured applications. Public channels expose a username, so any authenticated user can resolve the channel and request its history. The API does not require channel membership; it simply needs the channel’s unique identifier.</p>
+<h2>Set Up an Authenticated Client</h2>
+<p>Create a Telegram application to obtain api_id and api_hash. Use a phone number that can receive the login code. Telethon handles the login flow and stores a session file for reuse.</p>
+<pre><code>from telethon import TelegramClient
+
+api_id = 123456
+api_hash = &#x27;your_api_hash&#x27;
+client = TelegramClient(&#x27;session&#x27;, api_id, api_hash)
+await client.start()</code></pre>
+<h2>Resolve the Public Channel Entity</h2>
+<p>Use the channel’s username to fetch its entity. Telethon will return an `InputPeerChannel` containing the channel_id and access_hash needed for subsequent calls.</p>
+<pre><code>channel = await client.get_entity(&#x27;channel_username&#x27;)</code></pre>
+<h2>Retrieve the Channel History</h2>
+<p>Call `iter_messages` or `get_messages` with the resolved entity. Specify `limit` for the number of posts per request and use `offset_id` or `max_id` to paginate.</p>
+<pre><code>async for message in client.iter_messages(channel, limit=100):
+    print(message.id, message.text)</code></pre>
+<h2>Handle Pagination and Edge Cases</h2>
+<p>Telegram does not guarantee consecutive message IDs. Use the `offset_id` parameter to continue from the last received ID. If you need the newest messages, start with `offset_id=0` and `limit=100`. For older messages, set `offset_id` to the smallest ID you have seen and request again.</p>
+<p><strong>Takeaway:</strong> By authenticating a user account and resolving a public channel’s username, you can fetch its entire message history through the client API without joining the channel.</p>
+<h2>People also ask</h2>
+<h3>Can I use the Bot API for this?</h3>
+<p>No. The Bot API only receives new messages via webhooks and cannot read historical logs.</p>
+<h3>What about private or secret channels?</h3>
+<p>The client API requires membership or an invitation; you cannot fetch history from private or secret channels without proper access.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/46117493/telegram-api-how-do-i-get-messages-from-a-public-channel-which-i-am-not-partic" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

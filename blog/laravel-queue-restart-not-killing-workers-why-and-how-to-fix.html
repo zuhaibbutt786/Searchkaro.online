@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Laravel Queue: Restart Not Killing Workers – Why and How to Fix | LearnWithZuhaib</title>
+  <meta name="description" content="Learn why `php artisan queue:restart` can fail on non‑Forge servers and how to reliably restart queue workers with Supervisor and Envoy." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, php,laravel,laravel-artisan,laravel-queue" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/laravel-queue-restart-not-killing-workers-why-and-how-to-fix.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does `queue:restart` work with `queue:listen`?", "acceptedAnswer": {"@type": "Answer", "text": "No, `queue:listen` does not check the restart file. Use `queue:work` instead."}}, {"@type": "Question", "name": "Why does `supervisorctl reload` work better than `supervisorctl restart`?", "acceptedAnswer": {"@type": "Answer", "text": "Reload keeps the same process IDs and avoids a brief downtime, while restart stops and starts each worker individually."}}, {"@type": "Question", "name": "Can I use `php artisan queue:restart` without Supervisor?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but you must manually kill the old workers or use a process manager like `supervisor`, `systemd`, or `pm2` to keep them running."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-11 · Q&A guide</p>
+    <h1>Laravel Queue: Restart Not Killing Workers – Why and How to Fix</h1>
+    <p class="lead">Learn why `php artisan queue:restart` can fail on non‑Forge servers and how to reliably restart queue workers with Supervisor and Envoy.</p>
+    <div class="content">
+<h2>How `queue:restart` Works</h2>
+<p>Laravel writes a timestamp to `storage/framework/queue/laravel-queue-restart`. Every `queue:work` process checks that file after each job. If the timestamp is newer than the one it read, the worker stops and a fresh worker is started by the process manager.</p>
+<h2>The Symlink Problem on Custom Deployments</h2>
+<p>When you deploy to a new release, the `current` symlink points to a fresh codebase. Your workers were started from the old release, so they read the timestamp file in the old `storage` directory. After deployment, `queue:restart` writes the new timestamp to the new release’s storage, which the old workers never see. Thus they keep running the stale code and fail on new classes or config.</p>
+<h2>Fix 1 – Restart Workers with Supervisor</h2>
+<p>Supervisor can be told to reload its configuration and restart all workers. Add a post‑deploy hook in Envoy to run:</p>
+<pre><code>php artisan queue:restart
+supervisorctl reload</code></pre>
+<h2>Fix 2 – Use a Shared Path for Workers</h2>
+<p>Instead of launching workers from the release directory, point them to a shared path that doesn’t change across releases. In your `supervisor.conf`:</p>
+<pre><code>[program:laravel-worker]
+command=php /home/data/app/shared/artisan queue:work database --sleep=3 --tries=3
+directory=/home/data/app/shared
+autostart=true
+autorestart=true
+user=data
+numprocs=4
+stopwaitsecs=3600</code></pre>
+<h2>Checklist for a Robust Deployment</h2>
+<p>1. Ensure `queue:restart` runs after the symlink is updated.
+2. Either restart Supervisor (`supervisorctl reload`) or use a shared worker path.
+3. Verify that workers point to the same `storage` directory used by the current release.
+4. Test by deploying a dummy job that references a new class; workers should pick it up after restart.</p>
+<p><strong>Takeaway:</strong> `queue:restart` only signals workers that share the same storage path – restart Supervisor or use a shared worker directory to ensure workers pick up new code.</p>
+<h2>People also ask</h2>
+<h3>Does `queue:restart` work with `queue:listen`?</h3>
+<p>No, `queue:listen` does not check the restart file. Use `queue:work` instead.</p>
+<h3>Why does `supervisorctl reload` work better than `supervisorctl restart`?</h3>
+<p>Reload keeps the same process IDs and avoids a brief downtime, while restart stops and starts each worker individually.</p>
+<h3>Can I use `php artisan queue:restart` without Supervisor?</h3>
+<p>Yes, but you must manually kill the old workers or use a process manager like `supervisor`, `systemd`, or `pm2` to keep them running.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/42248286/laravel-queuerestart-is-not-killing-workers" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

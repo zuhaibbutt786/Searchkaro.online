@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XmlSerializer: Strip Unwanted xsi/xsd Namespaces | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to suppress the default xsi and xsd namespaces when serializing objects with XmlSerializer in .NET." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, .net,xml,xml-serialization" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/xmlserializer-strip-unwanted-xsixsd-namespaces.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I remove namespaces for only specific elements?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, apply [XmlElement(Namespace = \"\") ] or [XmlAttribute(Namespace = \"\") ] to those members."}}, {"@type": "Question", "name": "Will this affect XML validation?", "acceptedAnswer": {"@type": "Answer", "text": "It will disable schema validation; use it only when validation is not required."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-11 · Q&A guide</p>
+    <h1>XmlSerializer: Strip Unwanted xsi/xsd Namespaces</h1>
+    <p class="lead">Learn how to suppress the default xsi and xsd namespaces when serializing objects with XmlSerializer in .NET.</p>
+    <div class="content">
+<h2>Why the namespaces appear</h2>
+<p>XmlSerializer automatically adds xmlns:xsi and xmlns:xsd to the root element to support schema validation. These are harmless but can clutter the output if not needed.</p>
+<h2>Solution: Use an empty namespace collection</h2>
+<p>Create an XmlSerializerNamespaces instance, add an empty prefix and namespace, and pass it to the Serialize method. This tells the serializer that no namespaces should be emitted.</p>
+<pre><code>var serializer = new XmlSerializer(typeof(MyClass));
+var ns = new XmlSerializerNamespaces();
+ns.Add(&quot;&quot;, &quot;&quot;);
+using (var writer = XmlWriter.Create(&quot;output.xml&quot;, new XmlWriterSettings { Indent = true }))
+{
+    serializer.Serialize(writer, myObject, ns);
+}</code></pre>
+<h2>Alternative: Decorate the root class</h2>
+<p>Apply [XmlRoot(Namespace = &quot;&quot;) ] to the root class. This removes the namespace declaration from the root element, but child elements may still carry the default xsi/xsd if not overridden.</p>
+<pre><code>[XmlRoot(Namespace = &quot;&quot;)]
+public class MyClass
+{
+    public string Property { get; set; }
+}</code></pre>
+<h2>When to keep the namespaces</h2>
+<p>If your XML will be validated against an XSD or consumed by systems that expect these declarations, leave them. Removing them is safe only for simple data interchange or when the consumer ignores namespaces.</p>
+<h2>Common pitfalls</h2>
+<p>1. Forgetting to pass the empty namespace collection to Serialize.
+2. Using XmlSerializerNamespaces.Add(&quot;xsi&quot;, &quot;http://www.w3.org/2001/XMLSchema-instance&quot;) by mistake.
+3. Expecting the root element to stay the same when only child elements need namespace removal; you must handle each level individually.</p>
+<p><strong>Takeaway:</strong> Pass an empty XmlSerializerNamespaces to Serialize or set XmlRoot(Namespace=&quot;&quot;) to eliminate default xsi/xsd declarations.</p>
+<h2>People also ask</h2>
+<h3>Can I remove namespaces for only specific elements?</h3>
+<p>Yes, apply [XmlElement(Namespace = &quot;&quot;) ] or [XmlAttribute(Namespace = &quot;&quot;) ] to those members.</p>
+<h3>Will this affect XML validation?</h3>
+<p>It will disable schema validation; use it only when validation is not required.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/760262/xmlserializer-remove-unnecessary-xsi-and-xsd-namespaces" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>
