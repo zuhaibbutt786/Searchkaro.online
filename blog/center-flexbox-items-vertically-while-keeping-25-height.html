@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Center Flexbox Items Vertically While Keeping 25% Height | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to keep a column flex container at full height, give each child exactly 25% of that space, and vertically center its content without extra padding." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, html,css,flexbox,grid-layout" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/center-flexbox-items-vertically-while-keeping-25-height.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I keep `height:25%` and still center the text?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but you must also make the child a flex container (`display:flex; align-items:center;`). The percentage height works only if the parent has a defined height."}}, {"@type": "Question", "name": "What if I need different heights for some items?", "acceptedAnswer": {"@type": "Answer", "text": "Replace `flex:1` with `flex:0 0 30%` (or any value) on the specific items; the rest can stay `flex:1` to share the remaining space."}}, {"@type": "Question", "name": "Is this approach compatible with older browsers?", "acceptedAnswer": {"@type": "Answer", "text": "All modern browsers support the required Flexbox properties. For IE10‑11 you may need the `-ms-` prefixes and a fallback layout."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-18 · Q&A guide</p>
+    <h1>Center Flexbox Items Vertically While Keeping 25% Height</h1>
+    <p class="lead">Learn how to keep a column flex container at full height, give each child exactly 25% of that space, and vertically center its content without extra padding.</p>
+    <div class="content">
+<h2>Why the default layout aligns to the top</h2>
+<p>When a container is declared `display:flex; flex-direction:column;` the browser stacks the children from the start edge. Each child’s own content follows normal block flow, so the text sits at the top of the box. Changing `justify-content` only moves the *boxes* inside the container, not the text inside each box.</p>
+<h2>Give every child an equal share of the container</h2>
+<p>Instead of fixing a static `height:25%` on each `&lt;div&gt;`, let Flexbox calculate the space. Setting `flex:1` (or `flex:1 1 0`) on the children tells the browser to distribute the container’s height equally among them, which automatically results in a 25 % share when there are four items.</p>
+<pre><code>section {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;          /* full‑viewport height */
+}
+
+section &gt; div {
+  flex: 1;               /* equal height */
+  border-top: 1px solid #ccc;
+  background: #f2f2f2;
+}</code></pre>
+<h2>Center the inner text without line‑height tricks</h2>
+<p>Now that each box has the correct height, we can treat the box itself as a flex container. Adding `display:flex; align-items:center; justify-content:center;` to the child elements centers any inline content both vertically and horizontally. This approach works on any screen size because it relies on the flex algorithm, not on hard‑coded padding or line‑height values.</p>
+<pre><code>section &gt; div {
+  flex: 1;
+  display: flex;          /* turn the box into a flex container */
+  align-items: center;    /* vertical centering */
+  justify-content: center;/* horizontal centering */
+  border-top: 1px solid #ccc;
+  background: #f2f2f2;
+}
+
+section &gt; div:first-child { border-top-color: transparent; }
+
+section &gt; div:hover { background: #fff; }</code></pre>
+<h2>Putting it all together – a responsive snippet</h2>
+<p>The final markup is unchanged; only the CSS is enhanced. The container stays at 100 % height, each item occupies exactly a quarter of that space, and the numbers 1‑4 are perfectly centered regardless of device width or height.</p>
+<pre><code>&lt;section&gt;
+  &lt;div&gt;1&lt;/div&gt;
+  &lt;div&gt;2&lt;/div&gt;
+  &lt;div&gt;3&lt;/div&gt;
+  &lt;div&gt;4&lt;/div&gt;
+&lt;/section&gt;
+
+&lt;style&gt;
+  html, body { height: 100%; margin: 0; }
+  section {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  section &gt; div {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #ccc;
+    background: #f2f2f2;
+  }
+  section &gt; div:first-child { border-top-color: transparent; }
+  section &gt; div:hover { background: #fff; }
+&lt;/style&gt;</code></pre>
+<p><strong>Takeaway:</strong> Use nested flex containers: let the outer column distribute height, and let each child flex‑box center its own content.</p>
+<h2>People also ask</h2>
+<h3>Can I keep `height:25%` and still center the text?</h3>
+<p>Yes, but you must also make the child a flex container (`display:flex; align-items:center;`). The percentage height works only if the parent has a defined height.</p>
+<h3>What if I need different heights for some items?</h3>
+<p>Replace `flex:1` with `flex:0 0 30%` (or any value) on the specific items; the rest can stay `flex:1` to share the remaining space.</p>
+<h3>Is this approach compatible with older browsers?</h3>
+<p>All modern browsers support the required Flexbox properties. For IE10‑11 you may need the `-ms-` prefixes and a fallback layout.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/23442692/css-flex-box-how-to-vertically-align-flex-items-to-middle-without-losing-flex" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

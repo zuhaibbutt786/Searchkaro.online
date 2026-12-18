@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix Terraform 0.12 String Concatenation Error in Azure Container Registry | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to correctly concatenate strings and reference variables in Terraform 0.12 when creating an Azure Container Registry." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, terraform,terraform-provider-azure" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/fix-terraform-012-string-concatenation-error-in-azure-container-registry.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I reference a variable inside a string?", "acceptedAnswer": {"@type": "Answer", "text": "Use `${var.name}` or simply `var.name` in a string without `${}` in Terraform 0.12+."}}, {"@type": "Question", "name": "Can I use the old interpolation syntax in Terraform 0.12?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but it is optional; prefer the newer, cleaner syntax."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-18 · Q&A guide</p>
+    <h1>Fix Terraform 0.12 String Concatenation Error in Azure Container Registry</h1>
+    <p class="lead">Learn how to correctly concatenate strings and reference variables in Terraform 0.12 when creating an Azure Container Registry.</p>
+    <div class="content">
+<h2>Understand the Error Message</h2>
+<p>Terraform reports *&quot;A reference to a resource type must be followed by at least one attribute access, specifying the resource name&quot;* when the parser sees a bare resource type such as `azurerm_resource_group` without a name. In Terraform 0.12+, resource references require the full address `azurerm_resource_group.&lt;name&gt;.&lt;attribute&gt;`.</p>
+<h2>Use Proper Interpolation Syntax</h2>
+<p>The old `${}` interpolation is optional in 0.12+. Use `format`, `concat`, or the `${}` syntax only when necessary. Avoid mixing string literals with `${}` inside a string that contains other interpolation.</p>
+<h2>Build the Name with locals</h2>
+<p>Define a local that resolves the namespace or environment, then use `replace` to strip dashes. The ternary operator works directly in the expression.</p>
+<pre><code>locals {
+  name_suffix = var.namespace != &quot;&quot; ? var.namespace : var.env
+}</code></pre>
+<h2>Reference Resource Group Correctly</h2>
+<p>Always include the resource name and attribute. For the location, use `azurerm_resource_group.my_rg.location`. The same applies to the resource group name.</p>
+<pre><code>resource &quot;azurerm_resource_group&quot; &quot;my_rg&quot; {
+  name     = &quot;rg-${var.env}&quot;
+  location = var.location
+}</code></pre>
+<h2>Complete Working Example</h2>
+<p>The following configuration compiles without error and creates an ACR with a name derived from the namespace or environment.</p>
+<pre><code>locals {
+  name_suffix = var.namespace != &quot;&quot; ? var.namespace : var.env
+}
+
+resource &quot;azurerm_container_registry&quot; &quot;my_acr&quot; {
+  name                = &quot;myacr${replace(local.name_suffix, &quot;-&quot;, &quot;&quot;)}&quot;
+  location            = azurerm_resource_group.my_rg.location
+  resource_group_name = azurerm_resource_group.my_rg.name
+  sku                 = &quot;Basic&quot;
+  admin_enabled       = true
+}</code></pre>
+<p><strong>Takeaway:</strong> Always use Terraform 0.12+ interpolation syntax and explicit resource references to avoid type reference errors.</p>
+<h2>People also ask</h2>
+<h3>How do I reference a variable inside a string?</h3>
+<p>Use `${var.name}` or simply `var.name` in a string without `${}` in Terraform 0.12+.</p>
+<h3>Can I use the old interpolation syntax in Terraform 0.12?</h3>
+<p>Yes, but it is optional; prefer the newer, cleaner syntax.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/57794202/a-reference-to-resource-type-must-be-followed-by-at-least-one-attribute-access" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Limit Parallel Bash Jobs to a Fixed Number of Processes | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to run a Bash loop with a maximum of N concurrent jobs, keeping CPU usage optimal while handling I/O efficiently." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, bash" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/limit-parallel-bash-jobs-to-a-fixed-number-of-processes.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I change the maximum number of parallel jobs while the script is running?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with the semaphore method you can adjust the token count by writing or reading extra tokens to the pipe; with xargs or parallel you would need to restart the pipeline with a new -P/-j value."}}, {"@type": "Question", "name": "What happens if one of the background tasks crashes?", "acceptedAnswer": {"@type": "Answer", "text": "The parent script can detect the non‑zero exit status in the semaphore version, or rely on GNU parallel’s `--halt` flag or xargs’s exit code to abort or log the failure."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-18 · Q&A guide</p>
+    <h1>Limit Parallel Bash Jobs to a Fixed Number of Processes</h1>
+    <p class="lead">Learn how to run a Bash loop with a maximum of N concurrent jobs, keeping CPU usage optimal while handling I/O efficiently.</p>
+    <div class="content">
+<h2>Why plain backgrounding is not enough</h2>
+<p>Appending an ampersand to a command launches it in the background, but it gives no control over how many jobs run simultaneously. On a four‑core machine, spawning dozens of CPU‑bound tasks can saturate the scheduler and degrade performance, especially when each task also performs I/O. Moreover, the script returns immediately, so you cannot reliably trigger follow‑up actions after all workers finish.</p>
+<h2>Semaphore pattern with a FIFO pipe</h2>
+<p>A classic Bash technique is to create a named pipe that acts as a token bucket. Each token represents a free slot; a worker grabs a token before it starts and returns it when it ends. The loop blocks when the bucket is empty, guaranteeing that no more than the desired number of jobs run at once.</p>
+<p>The pattern works on any POSIX‑compatible shell and does not require external utilities.</p>
+<p>The code is short, easy to read, and cleans up after itself.</p>
+<pre><code>#!/usr/bin/env bash
+
+max_jobs=4                     # desired parallelism
+fifo=$(mktemp -u)              # unique name for the pipe
+mkfifo &quot;$fifo&quot;
+exec 6&lt;&gt;&quot;$fifo&quot;               # open FD 6 for read/write
+# preload the pipe with $max_jobs tokens
+for ((i=0;i&lt;max_jobs;i++)); do
+  printf &#x27;\n&#x27; &gt;&amp;6
+done
+
+for foo in $(some-command); do
+  # acquire a token (blocks if none available)
+  read -r &lt;&amp;6
+  {
+    do-something &quot;$foo&quot;
+    # release the token back to the pool
+    printf &#x27;\n&#x27; &gt;&amp;6
+  } &amp;
+done
+
+wait   # wait for all background jobs to finish
+exec 6&gt;&amp;-   # close FD 6 and remove the pipe automatically
+rm -f &quot;$fifo&quot;</code></pre>
+<h2>One‑liner with xargs -P</h2>
+<p>If you prefer a compact solution and your command can read arguments from stdin, GNU xargs provides a built‑in parallel flag. The -P option tells xargs how many processes to launch concurrently. This approach is ideal for simple pipelines and avoids manual job‑control code.</p>
+<p>Keep in mind that xargs will still spawn a new process for each item, so very short tasks may incur extra overhead.</p>
+<pre><code>some-command | xargs -n1 -P4 -I{} bash -c &#x27;do-something &quot;{}&quot;&#x27;</code></pre>
+<h2>Robust parallelism with GNU parallel</h2>
+<p>When you need more features—such as load‑balancing, job‑retry, or output ordering—GNU parallel is the go‑to tool. It automatically respects the number of CPU cores, but you can override it with the -j flag. Parallel also captures each job&#x27;s exit status, making error handling straightforward.</p>
+<p>Because GNU parallel is a separate binary, it adds a dependency, but the payoff is a battle‑tested implementation that scales from a laptop to a cluster.</p>
+<pre><code>some-command | parallel -j4 --halt now,fail=1 do-something {}</code></pre>
+<h2>Ensuring clean shutdown and error handling</h2>
+<p>Regardless of the method you choose, always wait for the background jobs before the script exits. In the semaphore example, the final `wait` call guarantees that the script pauses until every child finishes. For xargs and GNU parallel, the command itself blocks until all workers are done, so no extra `wait` is needed.</p>
+<p>If a worker fails, you can capture its exit code. In the semaphore pattern, store `$?` in a variable and break the loop or set a flag. GNU parallel offers `--halt` to stop the whole job set on the first failure, while xargs returns a non‑zero status if any child exits with an error.</p>
+<p><strong>Takeaway:</strong> Use a semaphore, xargs -P, or GNU parallel to cap concurrent Bash jobs at a fixed number.</p>
+<h2>People also ask</h2>
+<h3>Can I change the maximum number of parallel jobs while the script is running?</h3>
+<p>Yes, with the semaphore method you can adjust the token count by writing or reading extra tokens to the pipe; with xargs or parallel you would need to restart the pipeline with a new -P/-j value.</p>
+<h3>What happens if one of the background tasks crashes?</h3>
+<p>The parent script can detect the non‑zero exit status in the semaphore version, or rely on GNU parallel’s `--halt` flag or xargs’s exit code to abort or log the failure.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/38160/parallelize-bash-script-with-maximum-number-of-processes" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

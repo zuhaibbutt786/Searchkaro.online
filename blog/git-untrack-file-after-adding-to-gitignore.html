@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Git Untrack File After Adding to .gitignore | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to make Git forget a tracked file that has been added to .gitignore, using git rm --cached and related commands." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, git,gitignore,git-rm" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/git-untrack-file-after-adding-to-gitignore.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Will git rm --cached delete the file from my local machine?", "acceptedAnswer": {"@type": "Answer", "text": "No, it only removes the file from the Git index; the local copy remains."}}, {"@type": "Question", "name": "Can I untrack a directory with .gitignore?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, use git rm -r --cached path/to/directory and then commit."}}, {"@type": "Question", "name": "What if I accidentally delete the file from the repo?", "acceptedAnswer": {"@type": "Answer", "text": "You can restore it from a previous commit using git checkout <commit> -- path/to/file."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-18 · Q&A guide</p>
+    <h1>Git Untrack File After Adding to .gitignore</h1>
+    <p class="lead">Learn how to make Git forget a tracked file that has been added to .gitignore, using git rm --cached and related commands.</p>
+    <div class="content">
+<h2>Why .gitignore Alone Isn’t Enough</h2>
+<p>The .gitignore file only prevents *untracked* files from appearing in git status. If a file has already been committed, Git still keeps it in the index. Even after adding the file to .gitignore, Git will continue to show changes because the file is still tracked.</p>
+<h2>Untracking a Single File</h2>
+<p>To stop Git from tracking a file, remove it from the index with the --cached flag. This deletes the file from the repository history but leaves the local copy untouched.</p>
+<pre><code>git rm --cached path/to/your_file
+# Commit the removal
+git commit -m &quot;Remove file from tracking&quot;
+# Push if needed
+git push</code></pre>
+<h2>Untracking Multiple or All Ignored Files</h2>
+<p>If you have many files that match .gitignore patterns, you can untrack them all in one step. First delete the index entries, then re‑add everything else.</p>
+<pre><code>git rm -r --cached .
+# Re‑add only the files you want to keep
+git add .
+# Commit the changes
+git commit -m &quot;Remove all ignored files from tracking&quot;
+# Push the update
+git push</code></pre>
+<h2>Local‑Only Ignoring (Optional)</h2>
+<p>When you want to keep a file tracked in the repo but ignore local edits, use the assume‑unchanged flag. This is a local setting and does not affect other collaborators.</p>
+<pre><code>git update-index --assume-unchanged path/to/file
+# To revert
+git update-index --no-assume-unchanged path/to/file</code></pre>
+<h2>Final Checklist</h2>
+<p>1. Verify the file is listed in .gitignore.
+2. Run git rm --cached (or the bulk command).
+3. Commit the removal.
+4. Push the commit if the repo is shared.
+5. Run git status to confirm the file no longer appears.</p>
+<p><strong>Takeaway:</strong> Use git rm --cached to untrack files and commit the change, then ensure the file is listed in .gitignore.</p>
+<h2>People also ask</h2>
+<h3>Will git rm --cached delete the file from my local machine?</h3>
+<p>No, it only removes the file from the Git index; the local copy remains.</p>
+<h3>Can I untrack a directory with .gitignore?</h3>
+<p>Yes, use git rm -r --cached path/to/directory and then commit.</p>
+<h3>What if I accidentally delete the file from the repo?</h3>
+<p>You can restore it from a previous commit using git checkout &lt;commit&gt; -- path/to/file.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/1274057/how-do-i-make-git-forget-about-a-file-that-was-tracked-but-is-now-in-gitignore" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

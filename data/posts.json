@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "title": "Git Untrack File After Adding to .gitignore",
+      "slug": "git-untrack-file-after-adding-to-gitignore",
+      "date": "2026-12-18",
+      "excerpt": "Learn how to make Git forget a tracked file that has been added to .gitignore, using git rm --cached and related commands.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Fix Terraform 0.12 String Concatenation Error in Azure Container Registry",
+      "slug": "fix-terraform-012-string-concatenation-error-in-azure-container-registry",
+      "date": "2026-12-18",
+      "excerpt": "Learn how to correctly concatenate strings and reference variables in Terraform 0.12 when creating an Azure Container Registry.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Connect a Java client to Kafka running in Docker",
+      "slug": "connect-a-java-client-to-kafka-running-in-docker",
+      "date": "2026-12-18",
+      "excerpt": "Learn why the host cannot resolve \"kafka:9092\" and how to configure Docker and the client so a Java producer reaches a Kafka broker on your local machine.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Limit Parallel Bash Jobs to a Fixed Number of Processes",
+      "slug": "limit-parallel-bash-jobs-to-a-fixed-number-of-processes",
+      "date": "2026-12-18",
+      "excerpt": "Learn how to run a Bash loop with a maximum of N concurrent jobs, keeping CPU usage optimal while handling I/O efficiently.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Center Flexbox Items Vertically While Keeping 25% Height",
+      "slug": "center-flexbox-items-vertically-while-keeping-25-height",
+      "date": "2026-12-18",
+      "excerpt": "Learn how to keep a column flex container at full height, give each child exactly 25% of that space, and vertically center its content without extra padding.",
+      "source": "stackoverflow"
+    },
+    {
+      "title": "Fix Premature End of JPEG Error in PHP Image Resizing",
+      "slug": "fix-premature-end-of-jpeg-error-in-php-image-resizing",
+      "date": "2026-12-18",
+      "excerpt": "Learn why camera\u2011taken JPEGs often trigger \"Premature end of JPEG file\" in PHP and how to reliably resize them with CodeIgniter.",
+      "source": "stackoverflow"
+    },
+    {
       "title": "Use CASE with LIKE or IN for partial matches in SQL Server",
       "slug": "use-case-with-like-or-in-for-partial-matches-in-sql-server",
       "date": "2026-12-11",

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Connect a Java client to Kafka running in Docker | LearnWithZuhaib</title>
+  <meta name="description" content="Learn why the host cannot resolve &quot;kafka:9092&quot; and how to configure Docker and the client so a Java producer reaches a Kafka broker on your local machine." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, java,docker,apache-kafka,containers" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/connect-a-java-client-to-kafka-running-in-docker.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to expose Zookeeper to the host?", "acceptedAnswer": {"@type": "Answer", "text": "Only if you run a client that talks directly to Zookeeper. For typical producers/consumers, exposing Zookeeper is unnecessary."}}, {"@type": "Question", "name": "What if I need multiple brokers on the same machine?", "acceptedAnswer": {"@type": "Answer", "text": "Assign each broker a unique host port (e.g., 9093, 9094) and set `KAFKA_ADVERTISED_LISTENERS` accordingly for each container."}}, {"@type": "Question", "name": "Why not use `kafka:9092` in the Java code?", "acceptedAnswer": {"@type": "Answer", "text": "`kafka` is a Docker‑internal DNS name; the host OS cannot resolve it. Use the host‑visible address instead."}}, {"@type": "Question", "name": "Can I keep the original `KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://kafka:9092` and still connect from the host?", "acceptedAnswer": {"@type": "Answer", "text": "Only by adding a second advertised listener for the host, e.g., `PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:9092`, and configuring the client to use the host listener."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-18 · Q&A guide</p>
+    <h1>Connect a Java client to Kafka running in Docker</h1>
+    <p class="lead">Learn why the host cannot resolve &quot;kafka:9092&quot; and how to configure Docker and the client so a Java producer reaches a Kafka broker on your local machine.</p>
+    <div class="content">
+<h2>Why the default Docker command fails</h2>
+<p>When you start the broker with `KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://kafka:9092`, the broker tells clients to connect to the hostname *kafka*. That name only exists inside the Docker network, not on the host OS. The Java client therefore tries to resolve &quot;kafka&quot; on the host and throws `Can&#x27;t resolve address: kafka:9092`.</p>
+<h2>Expose the broker with a host‑reachable address</h2>
+<p>Replace the internal hostname with an address the host can reach – either the host&#x27;s IP address or `localhost`. The broker must still listen on the container&#x27;s internal interface, so you keep a *listener* for Docker and add an *advertised* listener for the host.</p>
+<pre><code>docker run -d \
+  --net=confluent \
+  --name=kafka \
+  -p 9092:9092 \
+  -e KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181 \
+  -e KAFKA_LISTENERS=PLAINTEXT://0.0.0.0:9092 \
+  -e KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://localhost:9092 \
+  -e KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR=1 \
+  confluentinc/cp-kafka:4.1.0</code></pre>
+<h2>Alternative: Use the host&#x27;s IP address</h2>
+<p>If you run the client on a different machine on the same network, replace `localhost` with the host&#x27;s real IP (e.g., `192.168.1.100`). The same Docker command works; just change the `KAFKA_ADVERTISED_LISTENERS` value.</p>
+<p>```bash
+-e KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://192.168.1.100:9092
+```</p>
+<h2>Java producer configuration</h2>
+<p>Point the producer at the advertised address. The `bootstrap.servers` property must match the host‑side listener you defined above.</p>
+<p>```java
+Properties props = new Properties();
+props.put(&quot;bootstrap.servers&quot;, &quot;localhost:9092&quot;); // or host IP
+props.put(&quot;client.id&quot;, &quot;KafkaExampleProducer&quot;);
+props.put(&quot;key.serializer&quot;, &quot;org.apache.kafka.common.serialization.LongSerializer&quot;);
+props.put(&quot;value.serializer&quot;, &quot;org.apache.kafka.common.serialization.StringSerializer&quot;);
+KafkaProducer&lt;Long, String&gt; producer = new KafkaProducer&lt;&gt;(props);
+ProducerRecord&lt;Long, String&gt; record = new ProducerRecord&lt;&gt;(&quot;foo&quot;, 1L, &quot;Test 1&quot;);
+producer.send(record).get();
+producer.flush();
+producer.close();
+```</p>
+<h2>Validate the setup</h2>
+<p>1. Run `docker logs kafka` and look for a line like `advertised.listeners: PLAINTEXT://localhost:9092`.
+2. Use the Kafka console tools from the host to list topics: `docker exec -it kafka kafka-topics --bootstrap-server localhost:9092 --list`.
+3. If the producer still fails, check that the host firewall allows inbound traffic on port 9092 and that no other process is using the same port.</p>
+<p><strong>Takeaway:</strong> Expose Kafka with an advertised listener that resolves on the host (e.g., localhost) and point your client to that address.</p>
+<h2>People also ask</h2>
+<h3>Do I need to expose Zookeeper to the host?</h3>
+<p>Only if you run a client that talks directly to Zookeeper. For typical producers/consumers, exposing Zookeeper is unnecessary.</p>
+<h3>What if I need multiple brokers on the same machine?</h3>
+<p>Assign each broker a unique host port (e.g., 9093, 9094) and set `KAFKA_ADVERTISED_LISTENERS` accordingly for each container.</p>
+<h3>Why not use `kafka:9092` in the Java code?</h3>
+<p>`kafka` is a Docker‑internal DNS name; the host OS cannot resolve it. Use the host‑visible address instead.</p>
+<h3>Can I keep the original `KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://kafka:9092` and still connect from the host?</h3>
+<p>Only by adding a second advertised listener for the host, e.g., `PLAINTEXT://kafka:9092,PLAINTEXT_HOST://localhost:9092`, and configuring the client to use the host listener.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/51630260/connect-to-kafka-running-in-a-docker-container" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>
