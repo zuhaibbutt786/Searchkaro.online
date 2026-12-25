@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS3 Overlay Transition on Background Image | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to fade an rgba overlay over a background image using pure CSS3 transitions." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, css,overlay,background-image,css-transitions" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/css3-overlay-transition-on-background-image.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use a gradient instead of a solid color?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, replace the background value with a linear‑gradient or radial‑gradient; the transition still works on opacity."}}, {"@type": "Question", "name": "Does this work on mobile browsers?", "acceptedAnswer": {"@type": "Answer", "text": "All modern mobile browsers support CSS3 transitions on pseudo‑elements; test on iOS Safari and Android Chrome for edge cases."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2026-12-25 · Q&A guide</p>
+    <h1>CSS3 Overlay Transition on Background Image</h1>
+    <p class="lead">Learn how to fade an rgba overlay over a background image using pure CSS3 transitions.</p>
+    <div class="content">
+<h2>Why a Pseudo‑Element?</h2>
+<p>A background image is rendered behind the element’s content. To add a color overlay that can animate, the overlay must be a separate layer. The ::after pseudo‑element provides that layer without extra markup.</p>
+<h2>Set Up the Container</h2>
+<p>The parent must be positioned so the pseudo‑element can fill it. The overlay’s opacity will be animated.</p>
+<pre><code>.overlay-box {
+  background: url(&#x27;image.jpg&#x27;) center/cover no-repeat;
+  position: relative;
+  width: 300px;
+  height: 200px;
+}</code></pre>
+<h2>Create the Overlay Layer</h2>
+<p>The ::after element is absolutely positioned, covers the whole box, and starts fully transparent. The transition is declared on the pseudo‑element, not on the parent.</p>
+<pre><code>.overlay-box::after {
+  content: &#x27;&#x27;;
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}</code></pre>
+<h2>Trigger the Fade on Hover</h2>
+<p>When the container is hovered, the pseudo‑element’s opacity changes to 1, causing a smooth fade‑in.</p>
+<pre><code>.overlay-box:hover::after {
+  opacity: 1;
+}</code></pre>
+<h2>Full Working Example</h2>
+<p>Combine all snippets into a single stylesheet and add the HTML markup.</p>
+<pre><code>/* CSS */
+.overlay-box {
+  background: url(&#x27;image.jpg&#x27;) center/cover no-repeat;
+  position: relative;
+  width: 300px;
+  height: 200px;
+}
+.overlay-box::after {
+  content: &#x27;&#x27;;
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+.overlay-box:hover::after {
+  opacity: 1;
+}
+
+/* HTML */
+&lt;div class=&quot;overlay-box&quot;&gt;&lt;/div&gt;</code></pre>
+<p><strong>Takeaway:</strong> Apply the transition to the ::after pseudo‑element and keep the parent positioned relative for a clean, pure‑CSS overlay fade.</p>
+<h2>People also ask</h2>
+<h3>Can I use a gradient instead of a solid color?</h3>
+<p>Yes, replace the background value with a linear‑gradient or radial‑gradient; the transition still works on opacity.</p>
+<h3>Does this work on mobile browsers?</h3>
+<p>All modern mobile browsers support CSS3 transitions on pseudo‑elements; test on iOS Safari and Android Chrome for edge cases.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/17135830/overlay-a-background-image-with-an-rgba-color-with-a-css3-transition" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>
