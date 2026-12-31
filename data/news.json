@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T13:44:11.233862+00:00",
-  "updated_at_pkt": "2026-12-30 06:41 PM PKT",
+  "updated_at": "2026-12-31T13:57:15.921321+00:00",
+  "updated_at_pkt": "2026-12-31 06:55 PM PKT",
   "count": 500,
-  "new_in_this_run": 29,
+  "new_in_this_run": 30,
   "sources": [
     "https://trends.google.com/trending/rss?geo=PK",
     "https://trends.google.com/trending/rss?geo=IN",
@@ -11,6 +11,1175 @@
     "https://trends.google.com/trending/rss?geo=SA"
   ],
   "items": [
+    {
+      "title": "రైతుల ఓపిక నశిస్తోంది.. తక్షణం PABR నీళ్లు విడుదల చేయాలి",
+      "slug": "pabr",
+      "topic": "కరువు",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"కరువు\" is circulating in IN. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "కరువు: coverage and context for readers in IN. Summary of related reports and what to verify next.",
+      "keywords": [
+        "కరువు",
+        "కరువు news",
+        "IN",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjVoJs8IvTmNbrKiwBNaoVsTtLPixFgxOOVlaqV5g-pFjNyOUbpfOcz92KYXo",
+      "related": [
+        {
+          "title": "రైతుల ఓపిక నశిస్తోంది.. తక్షణం PABR నీళ్లు విడుదల చేయాలి",
+          "url": "https://www.sakshi.com/video/news-videos/sake-sailajanath-demands-immediate-pabr-right-canal-water-release-anantapur",
+          "source": "Sakshi"
+        },
+        {
+          "title": "రైతు సమస్యలపై ప్రభుత్వ వైఫల్యానికి నిరసనగా 8న ఉరవకొండలో ధర్నా",
+          "url": "https://visalaandhra.com/protest-to-be-held-in-uravakonda-on-the-8th-against-the-governments-failure-to-address-farmers-issues/",
+          "source": "విశాలాంధ్ర"
+        },
+        {
+          "title": "రైతులపై బాబుకు చిత్తశుద్ధి కరువు",
+          "url": "https://www.sakshi.com/telugu-news/ananthapur/3000618",
+          "source": "Sakshi"
+        }
+      ],
+      "word_count": 353,
+      "page": "p/pabr.html"
+    },
+    {
+      "title": "ڈرامہ: what readers need to know",
+      "slug": "what-readers-need-to-know-20261231",
+      "topic": "ڈرامہ",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"ڈرامہ\" is circulating in PK. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "ڈرامہ: coverage and context for readers in PK. Summary of related reports and what to verify next.",
+      "keywords": [
+        "ڈرامہ",
+        "ڈرامہ news",
+        "PK",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "100+",
+      "picture": "",
+      "related": [],
+      "word_count": 300,
+      "page": "p/what-readers-need-to-know-20261231.html"
+    },
+    {
+      "title": "ساعات صدام الأخيرة.. لأول مرة أحد منفذي الإعدام يكشف أسرار ليلة التنفيذ",
+      "slug": "news-1798725433",
+      "topic": "صحيفة سبق الإلكترونية",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"صحيفة سبق الإلكترونية\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "صحيفة سبق الإلكترونية: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "صحيفة سبق الإلكترونية",
+        "صحيفة سبق الإلكترونية news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMNFeqRl25Tms5eHuGezSKucd_S1fZCCY9KDLR6ePy5IdVsf_z2d4IOjjkZeA",
+      "related": [
+        {
+          "title": "ساعات صدام الأخيرة.. لأول مرة أحد منفذي الإعدام يكشف أسرار ليلة التنفيذ",
+          "url": "https://www.aljazeera.net/politics/2026/12/30/%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B5%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1%D8%A9-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A3%D8%AD%D8%AF-%D9%85%D9%86%D9%81%D8%B0%D9%8A-2",
+          "source": "الجزيرة نت"
+        },
+        {
+          "title": "العراق بعد 20 عاماً.. مواجهة مفتوحة مع السلاح والفساد",
+          "url": "https://www.skynewsarabia.com/program/altasiea/1914724-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-20-%D8%B9%D8%A7%D9%85%D8%A7-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D9%81%D8%B3%D8%A7%D8%AF",
+          "source": "سكاي نيوز عربية"
+        },
+        {
+          "title": "رغد صدام حسين بذكرى إعدام والدها... ماذا قالت عن الأوضاع في العراق (فيديو)",
+          "url": "https://www.annahar.com/arab-world/arabian-levant/379769/%D8%B1%D8%BA%D8%AF-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D8%B3%D9%8A%D9%86-%D8%A8%D8%B0%D9%83%D8%B1%D9%89-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AF%D9%87%D8%A7-%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%A7%D9%84%D8%AA-%D8%B9%D9%86-%D8%A7%D9%84%D8%A3%D9%88%D8%B6%D8%A7%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A%D8%AF%D9%8A%D9%88",
+          "source": "annahar.com"
+        }
+      ],
+      "word_count": 338,
+      "page": "p/news-1798725433.html"
+    },
+    {
+      "title": "رياضي / مدرب الاتحاد يؤكد جاهزية فريقه لمواجهة التعاون في الدوري السعودي",
+      "slug": "news-1798725416",
+      "topic": "الاتحاد والتعاون",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"الاتحاد والتعاون\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "الاتحاد والتعاون: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "الاتحاد والتعاون",
+        "الاتحاد والتعاون news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTosRyO141GRFT8CLj_PWTduITBEa3W4ebKMC1UayGiThRnZMXf0wtqsiFSYlE",
+      "related": [
+        {
+          "title": "رياضي / مدرب الاتحاد يؤكد جاهزية فريقه لمواجهة التعاون في الدوري السعودي",
+          "url": "https://www.spa.gov.sa/fa/N2768499",
+          "source": "وكالة الأنباء السعودية"
+        },
+        {
+          "title": "فيسينغ: غياب «مختار» يفقدنا التوازن.. ومن لا يعطيني 100% لن يلعب",
+          "url": "https://www.okaz.com.sa/sport/na/2283642",
+          "source": "عكاظ"
+        },
+        {
+          "title": "حمدالله في صراع \"التاريخي\" وهدف غائب أمام الاتحاد",
+          "url": "https://www.alarabiya.net/sport/2026/12/30/%D8%AD%D9%85%D8%AF%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%8A-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%88%D9%87%D8%AF%D9%81-%D8%BA%D8%A7%D8%A6%D8%A8-%D8%A7%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF",
+          "source": "العربية"
+        }
+      ],
+      "word_count": 327,
+      "page": "p/news-1798725416.html"
+    },
+    {
+      "title": "جدول مباريات اليوم الخميس 31 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+      "slug": "31-2026",
+      "topic": "الأهرام ضد البنك الاهلي",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"الأهرام ضد البنك الاهلي\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "الأهرام ضد البنك الاهلي: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "الأهرام ضد البنك الاهلي",
+        "الأهرام ضد البنك الاهلي news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "2000+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEwLP4D6TB9FMk_MV8NfWXezYhu0Hr8bura5lnXjszysu3GQTUcJ54E6URyZU",
+      "related": [
+        {
+          "title": "جدول مباريات اليوم الخميس 31 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+          "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-31-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt008f2a525b1c2996",
+          "source": "Kooora"
+        },
+        {
+          "title": "كأس مصر.. بيراميدز 0-0 البنك الأهلي.. فرصة هدف محقق",
+          "url": "https://www.yallakora.com/egypt-cup/3066/news/580407/%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-0-0-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%81%D8%B1%D8%B5%D8%A9-%D9%87%D8%AF%D9%81-%D9%85%D8%AD%D9%82%D9%82",
+          "source": "يلاكورة"
+        },
+        {
+          "title": "مواعيد مباريات اليوم الخميس 31 ديسمبر - الزمالك وبيراميدز في كأس مصر.. والدوري السعودي",
+          "url": "https://www.filgoal.com/articles/545297",
+          "source": "FilGoal"
+        }
+      ],
+      "word_count": 338,
+      "page": "p/31-2026.html"
+    },
+    {
+      "title": "Tributes for Ollie Cumber killed in Christmas Day Thornbury crash",
+      "slug": "tributes-for-ollie-cumber-killed-in-christmas-day-thornbury-crash",
+      "topic": "ollie cumber thornbury tribute",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"ollie cumber thornbury tribute\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "ollie cumber thornbury tribute: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "ollie cumber thornbury tribute",
+        "ollie cumber thornbury tribute news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzH-DVOpm2N9V3RUTQ0Ycn51WDmMDBl9l13GRn_3v79dMIKBwuj8Y3URRjXRk",
+      "related": [
+        {
+          "title": "Tributes for Ollie Cumber killed in Christmas Day Thornbury crash",
+          "url": "https://www.bbc.co.uk/news/articles/cxp88v1mgg40o",
+          "source": "BBC"
+        },
+        {
+          "title": "Heartbroken family pay tribute to 'wonderful' young man killed in Christmas collision",
+          "url": "https://www.bristolpost.co.uk/news/bristol-news/heartbroken-family-pay-tribute-wonderful-11297271",
+          "source": "Bristol Live"
+        },
+        {
+          "title": "Family pays tribute to ‘wonderful’ man who died after Christmas Day collision",
+          "url": "https://www.itv.com/news/westcountry/2026-12-31/family-pays-tribute-to-wonderful-man-who-died-after-christmas-day-collision",
+          "source": "ITVX"
+        }
+      ],
+      "word_count": 340,
+      "page": "p/tributes-for-ollie-cumber-killed-in-christmas-day-thornbury-crash.html"
+    },
+    {
+      "title": "TSA launches digital ID for PreCheck, eases Touchless ID access",
+      "slug": "tsa-launches-digital-id-for-precheck-eases-touchless-id-access",
+      "topic": "tsa precheck id",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"tsa precheck id\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "tsa precheck id: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "tsa precheck id",
+        "tsa precheck id news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxbEFjL-wU9bDXDRsVMToBayIFo45x58q9fY6u9BGVzDbxNC3_CU81k10kUuY",
+      "related": [
+        {
+          "title": "TSA launches digital ID for PreCheck, eases Touchless ID access",
+          "url": "https://www.newsnationnow.com/travel/tsa-digital-id-precheck-touchless-id/",
+          "source": "NewsNation"
+        },
+        {
+          "title": "TSA PreCheck launches new app for a faster security experience",
+          "url": "https://www.kbtx.com/2026/12/30/tsa-precheck-launches-new-app-faster-security-experience/",
+          "source": "KBTX News 3"
+        },
+        {
+          "title": "TSA rolls out new way to get through airport security faster",
+          "url": "https://www.cleveland.com/news/2026/12/tsa-rolls-out-new-way-to-get-through-airport-security-faster.html",
+          "source": "Cleveland.com"
+        }
+      ],
+      "word_count": 334,
+      "page": "p/tsa-launches-digital-id-for-precheck-eases-touchless-id-access.html"
+    },
+    {
+      "title": "Ramesh Aravind Returns to Horror with New Supernatural Thriller",
+      "slug": "ramesh-aravind-returns-to-horror-with-new-supernatural-thriller",
+      "topic": "ರಮೇಶ್ ಅರವಿಂದ್",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Veteran Kannada actor Ramesh Aravind has re-entered the horror genre with a new supernatural thriller. The film, which features a unique twist involving an English-speaking ghost, has generated significant buzz among fans and critics alike.",
+      "meta_description": "Kannada actor Ramesh Aravind has addressed fan concerns about his return to the horror genre. His new supernatural thriller, featuring an English-speaking ghost",
+      "keywords": [
+        "Ramesh Aravind",
+        "Kannada Cinema",
+        "Horror Film",
+        "Daijii",
+        "Sandalwood"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAvzI_WfC4-HE90gcw1X5flSDfzejIv7DOkXHWE24ayTXf1mh33F9KZIJSdqY",
+      "related": [
+        {
+          "title": "“ಆಪ್ತಮಿತ್ರ-3 ಬಂದ್ರೆ ನಟಿಸಬೇಡಿ!”: ಅಭಿಮಾನಿಗಳ ಆತಂಕದ ಮಾತು ಬಿಚ್ಚಿಟ್ಟು ಮತ್ತೆ ಹಾರರ್ ಲೋಕಕ್ಕೆ ಎಂಟ್ರಿ ಕೊಟ್ಟ ರಮೇಶ್ ಅರವಿಂದ್",
+          "url": "https://kannada.asianetnews.com/sandalwood/ramesh-aravind-fans-request-not-to-act-in-apthamitra-3-suh/articleshow-vg2cs9q",
+          "source": "Asianet News Kannada"
+        },
+        {
+          "title": "ವಿಷ್ಣುವರ್ಧನ್​, ಸೌಂದರ್ಯರಿಗೆ 'ಆಪ್ತಮಿತ್ರ' ಚಿತ್ರನೇ ಮುಳುವಾಯ್ತಾ? ನಟರಾದ ರಮೇಶ್​, ಅವಿನಾಶ್​ ಹೇಳಿದ್ದೇನು",
+          "url": "https://kannada.asianetnews.com/sandalwood/ramesh-and-avinash-denied-the-alligation-that-vishnuvaradha-and-soundaryas-death-due-to-aptamitra-movie-suc/articleshow-ok8xegm",
+          "source": "Asianet News Kannada"
+        },
+        {
+          "title": "ಇಂಗ್ಲಿಷ್ ಮಾತನಾಡುವ ದೆವ್ವವನ್ನು ಎದುರಿಸುವ ವಿಶಿಷ್ಟ ಅನುಭವ ಸಿಕ್ಕಿದೆ: ನಟ ರಮೇಶ್ ಅರವಿಂದ್!",
+          "url": "https://kannada.asianetnews.com/sandalwood/daijii-trailer-released-ramesh-aravind-supernatural-thriller-arrives-on-january-14-gvd/articleshow-0gxzfi9",
+          "source": "Asianet News Kannada"
+        }
+      ],
+      "word_count": 901,
+      "page": "p/ramesh-aravind-returns-to-horror-with-new-supernatural-thriller.html"
+    },
+    {
+      "title": "Pyramids Announce Egypt Cup Squad for National Bank Clash",
+      "slug": "pyramids-announce-egypt-cup-squad-for-national-bank-clash",
+      "topic": "pyramids vs national bank",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Pyramids FC has confirmed its lineup for the upcoming Egypt Cup match against National Bank. The squad announcement notably excludes Zico, as the team prepares to defend a recent title characterized by strong defensive performance.",
+      "meta_description": "Pyramids FC has named its squad for the Egypt Cup tie against National Bank, a match where the team aims to defend a title won with minimal goals conceded.",
+      "keywords": [
+        "Pyramids FC",
+        "National Bank",
+        "Egypt Cup",
+        "Zico",
+        "Football News"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5BWy5F7WJDMKVQNP2GqFwCZ5Ete_SjjNvKyYKuoJA-SPVTQM5agfAmOCcXuc",
+      "related": [
+        {
+          "title": "Pyramids name Egypt Cup squad for National Bank tie without Zico",
+          "url": "https://jadwallive.com/en/news/23245",
+          "source": "jadwallive.com"
+        },
+        {
+          "title": "Egypt Cup: Pyramids Defend a Title Won Conceding Just Once",
+          "url": "https://jadwallive.com/en/news/23251",
+          "source": "jadwallive.com"
+        },
+        {
+          "title": "Pyramids vs National Bank in Egypt Cup: kick-off time and venue",
+          "url": "https://jadwallive.com/en/news/22337",
+          "source": "jadwallive.com"
+        }
+      ],
+      "word_count": 956,
+      "page": "p/pyramids-announce-egypt-cup-squad-for-national-bank-clash.html"
+    },
+    {
+      "title": "Post Office Closure in Easton Sparks Community Outcry",
+      "slug": "post-office-closure-in-easton-sparks-community-outcry",
+      "topic": "post office",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Easton's historic post office has been closed for months, sparking frustration among locals. USPS has announced plans to reopen, but the timeline remains unclear.",
+      "meta_description": "Easton's historic post office remains closed, leaving residents frustrated as USPS announces plans to reopen. The delay raises questions about postal service re",
+      "keywords": [
+        "post office",
+        "Easton",
+        "USPS",
+        "postal services",
+        "community impact"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfRx1zdfTHiczLgTm-R0-h9BkY9PHo2c0gIwmnDmjF6cU2tGvmmUI6lHiFXnU",
+      "related": [
+        {
+          "title": "‘I'm not going to believe it until I see it’: 2 indefinitely closed Lehigh Valley post offices announce plans to reopen",
+          "url": "https://www.wfmz.com/news/area/lehighvalley/northampton-county/easton-area/im-not-going-to-believe-it-until-i-see-it-2-indefinitely-closed-lehigh-valley/article_7077c64e-73fa-4bc1-b9b9-a7af5105a8e8.html",
+          "source": "WFMZ.com"
+        },
+        {
+          "title": "USPS delivers update on historic Easton Post Office that’s been shuttered for months",
+          "url": "https://www.yahoo.com/news/us/articles/usps-delivers-historic-easton-post-121217742.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Two Lehigh Valley post offices have been closed for a while; when will they reopen?",
+          "url": "https://www.wfmz.com/news/area/lehighvalley/lehigh-county/two-lehigh-valley-post-offices-have-been-closed-for-a-while-when-will-they-reopen/article_a4e3a4a2-4afd-48b7-8089-9333b235bf3f.html",
+          "source": "WFMZ.com"
+        }
+      ],
+      "word_count": 570,
+      "page": "p/post-office-closure-in-easton-sparks-community-outcry.html"
+    },
+    {
+      "title": "Ola Aina is surely destined for Nottingham Forest exit after 'talks' open",
+      "slug": "ola-aina-is-surely-destined-for-nottingham-forest-exit-after-talks-open",
+      "topic": "ola aina",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"ola aina\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "ola aina: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "ola aina",
+        "ola aina news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4RsuSaTek6YckZl2BTho6kW4S0ONjxxdHcRYA8q0XXjutmabtE0NmW_-YkyA",
+      "related": [
+        {
+          "title": "Ola Aina is surely destined for Nottingham Forest exit after 'talks' open",
+          "url": "https://www.footballinsider247.com/nottingham-forest/ola-aina-is-surely-destined-for-nottingham-forest-exit-after-talks-open",
+          "source": "Football Insider"
+        },
+        {
+          "title": "‘An Initial Offer’ – Everton In With Bid For Nottingham Forest Man",
+          "url": "https://insidefutbol.com/2026/12/31/an-initial-offer-everton-in-with-bid-for-nottingham-forest-man/736961/",
+          "source": "Inside Futbol"
+        },
+        {
+          "title": "Transfer: Everton eye January move for Super Eagles defender",
+          "url": "https://dailypost.ng/2026/12/28/transfer-everton-eye-january-move-for-super-eagles-defender/",
+          "source": "Daily Post Nigeria"
+        }
+      ],
+      "word_count": 331,
+      "page": "p/ola-aina-is-surely-destined-for-nottingham-forest-exit-after-talks-open.html"
+    },
+    {
+      "title": "New Year's Eve road and station closures in London",
+      "slug": "new-years-eve-road-and-station-closures-in-london",
+      "topic": "sydney fireworks 2026",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"sydney fireworks 2026\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "sydney fireworks 2026: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "sydney fireworks 2026",
+        "sydney fireworks 2026 news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfQSjRyRo8t11TLi8OVcOZepFLmYmvhWPQsVBP2sYF5tuN7HKYttpBXwk07UU",
+      "related": [
+        {
+          "title": "New Year's Eve road and station closures in London",
+          "url": "https://www.bbc.co.uk/news/articles/cq4ggemnm38no",
+          "source": "BBC"
+        },
+        {
+          "title": "Londoners Are Being Told to Stay Away From These Areas on New Year’s Eve 2026",
+          "url": "https://www.timeout.com/london/news/london-new-years-eve-fireworks-2026-banned-restricted-areas-bridges-parliament-primrose-hill-122926",
+          "source": "Time Out Worldwide"
+        },
+        {
+          "title": "Last train times and list of Tube station closures on New Year’s Eve",
+          "url": "https://www.standard.co.uk/news/transport/last-trains-london-new-years-eve-tube-station-closures-overground-national-rail-b1310640.html",
+          "source": "London Evening Standard"
+        }
+      ],
+      "word_count": 344,
+      "page": "p/new-years-eve-road-and-station-closures-in-london.html"
+    },
+    {
+      "title": "NSE Releases 2027 Market Holiday Calendar, Clarifies January 1 Status",
+      "slug": "nse-releases-2027-market-holiday-calendar-clarifies-january-1-status",
+      "topic": "नेशनल स्टॉक एक्सचेंज",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Indian stock exchanges have finalized the holiday list for 2027, providing clarity on trading days. Investors are advised to note specific dates when markets will be shut.",
+      "meta_description": "The National Stock Exchange of India has published the 2027 holiday schedule, confirming which days the equity and derivative segments will remain closed for in",
+      "keywords": [
+        "NSE",
+        "stock market holidays",
+        "trading calendar 2027",
+        "BSE",
+        "investor update"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSepmSFBnlIs7CHcG3Rd_c9MbQalSNTTClMLfPc6sCbXnTr1XZqjr6Q9Cl3qJk",
+      "related": [
+        {
+          "title": "Stock Market Holiday 1st January: क्या कल 1 जनवरी को शेयर बाजार बंद रहेगा? यहां देखें NSE की छुट्टियों का कैलेंडर",
+          "url": "https://www.livemint.com/hindi/market/stock-market-holiday-on-january-1-or-not-check-complete-holiday-calendar-nse-and-bse-241798719262498.html",
+          "source": "Livemint"
+        },
+        {
+          "title": "Stock Market Holidays:निवेशक और ट्रेडर्स अभी नोट कर लें ये तारीख! साल 2027 में इतने दिन बंद रहेगा मार्केट",
+          "url": "https://www.naidunia.com/business/news-stock-market-holidays-2027-bse-releases-calendar-equity-and-derivative-segments-to-remain-shut-for-10-days-check-full-list-8487150",
+          "source": "Nai Dunia"
+        },
+        {
+          "title": "1 जनवरी को खुला रहेगा शेयर बाजार या नहीं? 2027 की छुट्टियों की पूरी लिस्ट",
+          "url": "https://www.livehindustan.com/business/will-the-stock-market-be-open-on-1-january-2027-complete-list-of-2027-market-holidays-201798722127229.html",
+          "source": "Hindustan"
+        }
+      ],
+      "word_count": 803,
+      "page": "p/nse-releases-2027-market-holiday-calendar-clarifies-january-1-status.html"
+    },
+    {
+      "title": "Microsoft AI chief warns of rogue AI risk and 2027 medical breakthroughs",
+      "slug": "microsoft-ai-chief-warns-of-rogue-ai-risk-and-2027-medical-breakthroughs",
+      "topic": "microsoft ai chief",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Microsoft's AI chief warned of a possible rogue AI event and highlighted expected medical breakthroughs by 2027. He called for urgent guardrails to keep superintelligent systems under control.",
+      "meta_description": "Microsoft's AI head Mustafa Suleyman cautions about a potential rogue AI incident and predicts major medical advances by 2027, urging stronger safeguards.",
+      "keywords": [
+        "Microsoft AI",
+        "Mustafa Suleyman",
+        "AI safety",
+        "2027 predictions",
+        "Pakistan"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDe6FrActwLPjNBHyoOwSoqUE-3qivpN4VywbLAnP3S823_F3Vht9OyhHxHdg",
+      "related": [
+        {
+          "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+          "url": "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/",
+          "source": "Reuters"
+        },
+        {
+          "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Microsoft AI chief warns of 'Alien' superintelligence by end of 2027: calls for guardrails",
+          "url": "https://www.thenews.com.pk/latest/1429679-microsoft-ai-chief-warns-of-alien-superintelligence-by-end-of-2027-calls-for-guardrails",
+          "source": "The News International"
+        }
+      ],
+      "word_count": 756,
+      "page": "p/microsoft-ai-chief-warns-of-rogue-ai-risk-and-2027-medical-breakthroughs.html"
+    },
+    {
+      "title": "Kurten, Texas oil fire largely contained; residents start returning",
+      "slug": "kurten-texas-oil-fire-largely-contained-residents-start-returning",
+      "topic": "kurten tx",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "A fire at an oil facility in Kurten, Texas, sent black smoke over the region and forced evacuations. Authorities say the blaze is now largely contained and some residents have been cleared to go back home.",
+      "meta_description": "A hazardous materials fire at an oil facility in Kurten, Texas sparked massive smoke, prompted evacuations and has now been mostly contained, allowing some resi",
+      "keywords": [
+        "Kurten",
+        "oil fire",
+        "hazardous materials",
+        "evacuation",
+        "Brazos County"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "1000+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHx_OJ0fkowrniXsk90YTFtR7qWormzOO9x4inyXDu-5gksz6g794TvK8-fd8",
+      "related": [
+        {
+          "title": "Kurten oil facility fire mostly contained; some residents cleared to return home",
+          "url": "https://www.kbtx.com/2026/12/30/evacuations-ordered-following-major-fire-explosion-northeastern-brazos-county/",
+          "source": "KBTX News 3"
+        },
+        {
+          "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+          "url": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
+          "source": "Fox News"
+        },
+        {
+          "title": "Brazos County Fire: Some residents being allowed to return home following hazardous materials fire",
+          "url": "https://www.fox26houston.com/news/brazos-county-fire-evacuation-orders-issued-due-hazardous-materials-fire",
+          "source": "FOX 26 Houston"
+        }
+      ],
+      "word_count": 721,
+      "page": "p/kurten-texas-oil-fire-largely-contained-residents-start-returning.html"
+    },
+    {
+      "title": "Kane Williamson to receive knighthood for services to cricket",
+      "slug": "kane-williamson-to-receive-knighthood-for-services-to-cricket",
+      "topic": "kane williamson",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Former New Zealand cricket captain Kane Williamson has been named in the upcoming honours list, set to be elevated to the rank of Knight Companion. This recognition highlights his decades of dedicated service to the game of cricket.",
+      "meta_description": "Former New Zealand cricket captain Kane Williamson is set to receive a knighthood in the 2027 Honours list, recognizing his significant contributions to the spo",
+      "keywords": [
+        "Kane Williamson",
+        "knighthood",
+        "New Zealand cricket",
+        "2027 Honours",
+        "Sir Kane"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNtxCsdTcO1Fmd8e6WQxZO0PviPhoT2A3pw6r2S-t1-tY5nPCURuncNGjpQr8",
+      "related": [
+        {
+          "title": "Sir Kane Williamson: Former NZ captain set to receive knighthood",
+          "url": "https://www.cricinfo.com/story/sir-kane-williamson-former-new-zealand-captain-set-to-receive-knighthood-1569770",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Sports Live: New Zealand great Kane Williamson knighted for services to cricket",
+          "url": "https://www.mid-day.com/sports/cricket/live-blog/sports-live-live-scores-match-updates-and-sports-news-mid-day-december-31-18332022",
+          "source": "Mid-Day"
+        },
+        {
+          "title": "Kane Williamson Becomes a Knight Companion in New Zealand’s 2027 Honours",
+          "url": "https://aroundprague.cz/en/news/world/kane-williamson-becomes-a-knight-companion-in-new-zealands-2027-honours",
+          "source": "Around Prague"
+        }
+      ],
+      "word_count": 822,
+      "page": "p/kane-williamson-to-receive-knighthood-for-services-to-cricket.html"
+    },
+    {
+      "title": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election",
+      "slug": "italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
+      "topic": "cyberattack",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Italian financial institutions are facing a significant increase in cyber threats as the country prepares for upcoming elections. Authorities have confirmed that dozens of firms have been impacted by recent attacks on IT providers.",
+      "meta_description": "Italian authorities report a sharp rise in cyber incidents affecting financial firms. The surge in attacks raises concerns for global digital security ahead of ",
+      "keywords": [
+        "cyberattack",
+        "Italy",
+        "financial sector",
+        "election security",
+        "data breach"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV9zQL64UImfsOSxE6glqT4jhTut4X7PXKg3KEJjMPp55g3lcLp_P1r9Vu2Qw",
+      "related": [
+        {
+          "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+          "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Italy Warns of Tenfold Surge in Cyberattacks Ahead of Election",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Italy’s Count of Cyber Incidents With Confirmed Impact Rises More Than Tenfold",
+          "url": "https://thedefiant.io/frontier/technology/italy-s-count-of-cyber-incidents-with-confirmed-impact-rises-more-than-tenfold",
+          "source": "The Defiant"
+        }
+      ],
+      "word_count": 709,
+      "page": "p/italy-warns-of-tenfold-surge-in-cyberattacks-ahead-of-election.html"
+    },
+    {
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning…",
+      "slug": "iran-says-it-is-locked-and-loaded-after-reports-trump-is-planning",
+      "topic": "trump iran news",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"trump iran news\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "trump iran news: coverage and context for readers in GB. Summary of related reports and what to verify next.",
+      "keywords": [
+        "trump iran news",
+        "trump iran news news",
+        "GB",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHZbLB3LoQQ4pNqBn7fSxMbiVYWU0MvNjkSrpxuBoUMf4x2rx2aM9I9eTWNZE",
+      "related": [
+        {
+          "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+          "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+          "url": "https://uk.news.yahoo.com/iran-says-us-attack-threaten-085154309.html",
+          "source": "Yahoo News UK"
+        },
+        {
+          "title": "Iran war live: Araghchi warns any US attack threatens the entire region",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+          "source": "Al Jazeera"
+        }
+      ],
+      "word_count": 347,
+      "page": "p/iran-says-it-is-locked-and-loaded-after-reports-trump-is-planning.html"
+    },
+    {
+      "title": "Indian small‑savings schemes to offer lower rates for 2027 fiscal year",
+      "slug": "indian-smallsavings-schemes-to-offer-lower-rates-for-2027-fiscal-year",
+      "topic": "small savings schemes interest rates",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "The government has announced a slight dip in the interest rates for small‑savings instruments for the first quarter of 2027. Investors in PPF, NSC and SCSS will need to adjust their expectations accordingly.",
+      "meta_description": "India’s small‑savings schemes will see a modest decline in interest rates for the January‑March 2027 period, affecting PPF, NSC and SCSS holders.",
+      "keywords": [
+        "small savings scheme",
+        "interest rates",
+        "PPF",
+        "NSC",
+        "SCSS"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "2000+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCNYyouChIloRxPhgh4da-9lUDUbPzw3h38eA61XGdxqw9yLiHvZ6fL87fRPY",
+      "related": [
+        {
+          "title": "Small savings scheme interest rates for January-March 2027; announcement expected today, December 31",
+          "url": "https://upstox.com/news/personal-finance/investing/small-savings-scheme-interest-rates-for-january-march-2027-announcement-on-december-31/article-205785/",
+          "source": "Upstox"
+        },
+        {
+          "title": "Post Office Schemes 2027: Important Update For Account Holders",
+          "url": "https://www.caclubindia.com/articles/post-office-schemes-2027-important-update-for-account-holders-57021.asp",
+          "source": "CAclubindia"
+        },
+        {
+          "title": "PPF vs NSC vs SCSS interest rates in 2027: Could PPF investors get higher returns from January? Here's what to know",
+          "url": "https://www.livemint.com/money/personal-finance/ppf-vs-nsc-vs-scss-interest-rates-in-2027-could-ppf-investors-get-higher-returns-from-january-heres-what-to-know-11798638757554.html",
+          "source": "Livemint"
+        }
+      ],
+      "word_count": 679,
+      "page": "p/indian-smallsavings-schemes-to-offer-lower-rates-for-2027-fiscal-year.html"
+    },
+    {
+      "title": "Indian IPOs Raise Record ₹2.21 Lakh Crore in 2026",
+      "slug": "indian-ipos-raise-record-221-lakh-crore-in-2026",
+      "topic": "રોકાણ",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "In 2026, Indian companies raised a staggering ₹2.21 lakh crore through initial public offerings, setting a new record for the market. This surge reflects growing investor confidence and a robust corporate sector.",
+      "meta_description": "India's stock market saw a record ₹2.21 lakh crore raised through IPOs in 2026, marking a significant milestone for investment and corporate fundraising.",
+      "keywords": [
+        "Indian IPOs",
+        "investment",
+        "stock market",
+        "2026",
+        "corporate fundraising"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3jm5MwXrixF1q-NJBMEExHrp34mRqftB9UfqLnzjF34y-AzvCl5Lsgk0ZQ38",
+      "related": [
+        {
+          "title": "શેરબજારમાં આઈપીઓનો રેકોર્ડ: 2026માં કંપનીઓએ આઈપીઓ મારફતે રૂ. 2.21 લાખ કરોડ એકત્ર કર્યા, જાણો કુલ કેટલું એકત્ર થયું?",
+          "url": "https://m.dailyhunt.in/news/india/gujarati/hum+dekhenge+news-epaper-humdekhn/sherabajarama+aaipiono+rekord+2026ma+kampanioe+aaipio+maraphate+ru+221+lakh+karod+ekatr+karya+jano+kul+ketalu+ekatr+thayu-newsid-n2000916936",
+          "source": "Dailyhunt"
+        }
+      ],
+      "word_count": 641,
+      "page": "p/indian-ipos-raise-record-221-lakh-crore-in-2026.html"
+    },
+    {
+      "title": "IPL Franchises Poised to Acquire Melbourne Renegades in BBL Sale",
+      "slug": "ipl-franchises-poised-to-acquire-melbourne-renegades-in-bbl-sale",
+      "topic": "melbourne renegades",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "The Melbourne Renegades are nearing a change of hands, with two IPL franchises emerging as front‑runners. Sunrisers Hyderabad has entered a direct contest for the Australian club.",
+      "meta_description": "Two Indian Premier League owners are in the final stages of buying the Melbourne Renegades, as a shortlist of six bidders narrows and Sunrisers Hyderabad intens",
+      "keywords": [
+        "Melbourne Renegades",
+        "IPL franchise",
+        "BBL sale",
+        "Sunrisers Hyderabad",
+        "cricket ownership"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRksYK9N_wxCdx_7gAMHdpTtgK0IDPP2o875e4VtXcauO2lb-GCr2Cy7zSNjcA",
+      "related": [
+        {
+          "title": "Melbourne Renegades sale could come down to two IPL franchises",
+          "url": "https://www.cricbuzz.com/cricket-news/141484/melbourne-renegades-sale-could-come-down-to-two-ipl-franchises",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "Six on shortlist for Melbourne Renegades sale, 'high likelihood' of IPL ownership",
+          "url": "https://www.cricinfo.com/story/bbl-news-six-on-shortlist-for-melbourne-renegades-sale-high-likelihood-of-ipl-ownership-1568628",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "IPL Franchise Challenges Sunrisers Hyderabad In Race To Acquire Big Bash League Team",
+          "url": "https://sports.ndtv.com/cricket/ipl-franchise-challenges-sunrisers-hyderabad-in-race-to-acquire-big-bash-league-team-12535067",
+          "source": "NDTV Sports"
+        }
+      ],
+      "word_count": 598,
+      "page": "p/ipl-franchises-poised-to-acquire-melbourne-renegades-in-bbl-sale.html"
+    },
+    {
+      "title": "High-value TTP-linked terrorist arrested in Karachi’s Lyari by Rangers",
+      "slug": "high-value-ttp-linked-terrorist-arrested-in-karachis-lyari-by-rangers",
+      "topic": "terrorism",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "The Sindh Rangers, together with the Counter Terrorism Department, have detained a high‑value terrorist linked to the Tehrik‑i‑Taliban Pakistan in Lyari, Karachi. The suspect was found with explosives and is being investigated for potential",
+      "meta_description": "Pakistan's Sindh Rangers and Counter Terrorism Department seize a high-value TTP-linked terrorist with explosives in Lyari, Karachi, raising security concerns.",
+      "keywords": [
+        "terrorism",
+        "Karachi",
+        "Rangers",
+        "TTP",
+        "Lyari"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN8ZnI_7CQH7pda01AIE5Dx6__qPRUhf6BzU4MJ027lw7wr_UYhXPwlMRi_Lw",
+      "related": [
+        {
+          "title": "Rangers claim 'high-value' terrorist arrested in IBO in Karachi's Lyari",
+          "url": "https://www.dawn.com/news/2054974",
+          "source": "Dawn"
+        },
+        {
+          "title": "Rangers, CTD arrest wanted terrorist in Karachi",
+          "url": "https://minutemirror.com.pk/rangers-ctd-arrest-wanted-terrorist-in-karachi-681624/",
+          "source": "Minute Mirror"
+        },
+        {
+          "title": "Sindh Rangers, CTD arrest wanted TTP-linked terrorist with explosives in Karachi's Lyari",
+          "url": "https://tribune.com.pk/story/2648283/sindh-rangers-ctd-arrest-wanted-ttp-linked-terrorist-with-explosives-in-karachis-lyari",
+          "source": "The Express Tribune"
+        }
+      ],
+      "word_count": 462,
+      "page": "p/high-value-ttp-linked-terrorist-arrested-in-karachis-lyari-by-rangers.html"
+    },
+    {
+      "title": "General Hospital’s Jonathan Bennett Teases Joe’s Past and Growing…",
+      "slug": "general-hospitals-jonathan-bennett-teases-joes-past-and-growing",
+      "topic": "jonathan bennett",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"jonathan bennett\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "jonathan bennett: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "jonathan bennett",
+        "jonathan bennett news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSchrn0_E8E01l-HyOQEuUSlXmGiMz-a7ps8pmDmooyEpu5EddY6cj-RsMwIvk",
+      "related": [
+        {
+          "title": "General Hospital’s Jonathan Bennett Teases Joe’s Past and Growing Connection to Lucas (Exclusive)",
+          "url": "https://www.soapoperadigest.com/content/general-hospitals-jonathan-bennett-teases-joes-past-and-growing-connection-to-lucas-exclusive/",
+          "source": "Soap Opera Digest"
+        },
+        {
+          "title": "General Hospital’s Jonathan Bennett Teases Joe’s Past and Feelings for Lucas",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/general-hospital-jonathan-bennett-teases-172310249.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "General Hospital's Jonathan Bennett Says Joe Fitzpatrick Has \"Very Deep\" Reason For Moving To Port Charles",
+          "url": "https://www.thethings.com/general-hospital-jonathan-bennett-says-joe-fitzpatrick-has-very-deep-reason-for-moving-to-port-charles/",
+          "source": "TheThings"
+        }
+      ],
+      "word_count": 342,
+      "page": "p/general-hospitals-jonathan-bennett-teases-joes-past-and-growing.html"
+    },
+    {
+      "title": "Edinburgh prepares record‑breaking Hogmanay fireworks for 2026‑27",
+      "slug": "edinburgh-prepares-recordbreaking-hogmanay-fireworks-for-202627",
+      "topic": "scotland",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Edinburgh is set to host its biggest Hogmanay fireworks display yet, with thousands of torch‑bearers and new ticketing arrangements for the 2026‑27 celebrations. Organisers expect a surge in visitors and heightened security measures.",
+      "meta_description": "Edinburgh's Hogmanay celebrations gear up for 2026 with massive fireworks, torch processions and new ticketing, promising a tourism boost for Scotland.",
+      "keywords": [
+        "Edinburgh",
+        "Hogmanay",
+        "fireworks",
+        "Scotland",
+        "2026"
+      ],
+      "geos": [
+        "GB"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6bcIDA-XZX-FVHZYgo0MGZ6uHNjmp4KeTvxcFJek7kGy3DjakTn2zH1GDt_E",
+      "related": [
+        {
+          "title": "Edinburgh's Hogmanay fireworks set to blast Scotland into 2027",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgg8exx9p4o",
+          "source": "BBC"
+        },
+        {
+          "title": "Edinburgh Hogmanay 2026: Fireworks, street party times, tickets and travel information",
+          "url": "https://www.scottishnews.com/articles/edinburgh-hogmanay-2026-fireworks-street-party-times-tickets-and-travel-information",
+          "source": "ScottishNews.com"
+        },
+        {
+          "title": "Video. Thousands carry flaming torches through Edinburgh to kick off Hogmanay",
+          "url": "https://www.euronews.com/video/2026/12/30/thousands-carry-flaming-torches-through-edinburgh-to-kick-off-hogmanay",
+          "source": "Euronews.com"
+        }
+      ],
+      "word_count": 854,
+      "page": "p/edinburgh-prepares-recordbreaking-hogmanay-fireworks-for-202627.html"
+    },
+    {
+      "title": "Does Sanpete Have Hygge?",
+      "slug": "does-sanpete-have-hygge",
+      "topic": "hygge",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"hygge\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "hygge: coverage and context for readers in US. Summary of related reports and what to verify next.",
+      "keywords": [
+        "hygge",
+        "hygge news",
+        "US",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo8Yy97HaAMQDJ39r0BGGplRAK2sN8uszZNSRIhn5fhdBCKhBwOJIbXGHjhZY",
+      "related": [
+        {
+          "title": "Does Sanpete Have Hygge?",
+          "url": "https://www.heraldextra.com/sanpete-county/2026/dec/30/does-sanpete-have-hygge/",
+          "source": "heraldextra.com"
+        },
+        {
+          "title": "What Is Hygge? Inside the Danish Tradition That Makes Even the Darkest Winter Days Feel Cozy",
+          "url": "https://parade.com/living/what-is-hygge",
+          "source": "Parade Magazine"
+        }
+      ],
+      "word_count": 310,
+      "page": "p/does-sanpete-have-hygge.html"
+    },
+    {
+      "title": "Chinese New Year 2027 Falls on February 17, Heralding the Year of the Fire Goat",
+      "slug": "chinese-new-year-2027-falls-on-february-17-heralding-the-year-of-the-fire-goat",
+      "topic": "when is chinese new year 2027",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Chinese New Year 2027 is set for February 17, ushering in the Year of the Fire Goat. The date and its cultural implications are outlined for readers across the United States.",
+      "meta_description": "Chinese New Year 2027 falls on February 17, marking the Year of the Fire Goat. The date, zodiac sign and cultural significance are explained for US readers.",
+      "keywords": [
+        "Chinese New Year 2027",
+        "Year of the Fire Goat",
+        "lunar calendar",
+        "Chinese zodiac",
+        "US celebrations"
+      ],
+      "geos": [
+        "US"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOsLhNDtoIf56AWHF5nJPJszgxO-XzjDR-56tNj7ESYWhb27fDEof03l-Nd0U",
+      "related": [
+        {
+          "title": "When Is Chinese New Year 2027? Get Ready For The Year Of The Fire Goat",
+          "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/30/when-is-chinese-new-year-2027-get-ready-for-the-year-of-the-fire-goat/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Is 2027 the Year of the Goat, Sheep or Ram? It’s down to one Chinese character",
+          "url": "https://www.scmp.com/lifestyle/chinese-culture/article/3379775/2027-year-goat-sheep-or-ram-debate-comes-down-one-chinese-character",
+          "source": "South China Morning Post"
+        },
+        {
+          "title": "Rat's 2027 Chinese Horoscope Is Here With What To Expect All Year",
+          "url": "https://www.yourtango.com/zodiac/rat-chinese-horoscope-2027-what-expect-all-year",
+          "source": "YourTango"
+        }
+      ],
+      "word_count": 486,
+      "page": "p/chinese-new-year-2027-falls-on-february-17-heralding-the-year-of-the-fire-goat.html"
+    },
+    {
+      "title": "Bahrain's New Corporate Tax Law Takes Effect, Aiming to Boost Employment",
+      "slug": "bahrains-new-corporate-tax-law-takes-effect-aiming-to-boost-employment",
+      "topic": "قانون الضريبة",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "The deputy king has approved a new corporate tax law that introduces a 15% levy on company profits. The legislation is framed as a tool to encourage hiring and diversify revenue sources.",
+      "meta_description": "Bahrain's deputy king signs a 15% corporate tax law, set to start next fiscal year, with the goal of stimulating job creation rather than merely raising revenue",
+      "keywords": [
+        "Bahrain corporate tax",
+        "tax law",
+        "employment stimulus",
+        "Shura Council",
+        "Deputy King"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "100+",
+      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjnCd6Jxg27sbZCG8mW-4Sgnv0TFckEBDaJWjYhE-UZEnjbj4bHQ97-2P6OWs",
+      "related": [
+        {
+          "title": "نائب الملك يُصادق على قانون ضريبة الشركات",
+          "url": "https://www.alayam.com/alayam/first/1156711/News.html",
+          "source": "Alayam.com"
+        },
+        {
+          "title": "ضريبة الشركات في البحرين تبدأ غدًا بعد صدور القانون.. من يدفع ومتى أول سداد فعلي؟",
+          "url": "https://www.mltzm.com/30637",
+          "source": "www.mltzm.com"
+        },
+        {
+          "title": "الشورى يودع 2026 بإقرار ضريبة الشركات وزير المالية: القانون ليس لجمع الإيرادات بل للتحفيز على التوظيف",
+          "url": "https://akhbar-alkhaleej.com/news/article/1462481",
+          "source": "أخبار الخليج"
+        }
+      ],
+      "word_count": 673,
+      "page": "p/bahrains-new-corporate-tax-law-takes-effect-aiming-to-boost-employment.html"
+    },
+    {
+      "title": "Andhra Pradesh Extends PRC Deadline Amid Push for Immediate IR Disclosure",
+      "slug": "andhra-pradesh-extends-prc-deadline-amid-push-for-immediate-ir-disclosure",
+      "topic": "ఉద్యోగి",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "The state government has pushed the 12th PRC deadline to mid‑January 2027. Officials also demand that the 30% IR figure be declared without delay, a move that could affect thousands of workers.",
+      "meta_description": "The Andhra Pradesh government has extended the 12th PRC deadline to Jan 13, 2027, while urging the immediate announcement of a 30% IR target, impacting employee",
+      "keywords": [
+        "Andhra Pradesh",
+        "PRC deadline",
+        "Industrial Relations",
+        "employee rights",
+        "government policy"
+      ],
+      "geos": [
+        "IN"
+      ],
+      "traffic": "500+",
+      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCznzjUh0dX9moBmt1Ab120JnR9rZebjB4Ct5Wn4YnJJf__SIIvWJwhoQN3ng",
+      "related": [
+        {
+          "title": "AP PRC Update: ఏపీ ఉద్యోగులకు సూపర్ న్యూస్.. 12వ పీఆర్సీ గడువు పొడిగింపు.. లాస్ట్ డేట్ ఇదే!",
+          "url": "https://www.10tv.in/telugu-news/andhra-pradesh/andhra-pradesh-12th-prc-deadline-extended-until-january-13-2027-sn-1176900.html",
+          "source": "10TV Telugu"
+        },
+        {
+          "title": "30 శాతం ఐఆర్‌ తక్షణమే ప్రకటించాలి",
+          "url": "https://www.sakshi.com/telugu-news/prakasam/3002124",
+          "source": "Sakshi"
+        },
+        {
+          "title": "ఐఆర్‌ 30శాతం ప్రకటించాలి",
+          "url": "https://prajasakti.com/te-IN/ap-news/amaravati/ir-should-be-announced-at-30-percent",
+          "source": "Prajasakti"
+        }
+      ],
+      "word_count": 589,
+      "page": "p/andhra-pradesh-extends-prc-deadline-amid-push-for-immediate-ir-disclosure.html"
+    },
+    {
+      "title": "Adelaide Strikers surge to league summit after dominant win over Melbourne Stars",
+      "slug": "adelaide-strikers-surge-to-league-summit-after-dominant-win-over-melbourne-stars",
+      "topic": "adelaide strikers vs melbourne stars standings",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "The Strikers' comprehensive win over the Stars lifted them to first place in the BBL table. Ben Stokes and Haris Rauf were the standout performers, driving the victory.",
+      "meta_description": "Adelaide Strikers leap to the top of the Big Bash League standings after a convincing victory over Melbourne Stars, propelled by Ben Stokes' all‑round display a",
+      "keywords": [
+        "Adelaide Strikers",
+        "Melbourne Stars",
+        "Big Bash League",
+        "Ben Stokes",
+        "Haris Rauf"
+      ],
+      "geos": [
+        "PK"
+      ],
+      "traffic": "10000+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMJ8k-tpAeLdTD0ePSOrEilwbuza01q_ae7A8UlNGc1somUXha6wKUA9OMvBc",
+      "related": [
+        {
+          "title": "Stokes' all-round show takes Adelaide Strikers to the top",
+          "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/adelaide-strikers-vs-melbourne-stars-18th-match-1545515/match-report",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Stokes, Rauf propel Strikers to the top with big win over Stars",
+          "url": "https://www.cricbuzz.com/cricket-news/141485/ben-stokes-haris-rauf-propel-adelaide-strikers-to-the-top-with-big-win-over-melbourne-stars",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "Big Bash Tips Matches 18, 19 & 20: Players to bet for New Year bonanza",
+          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-18-19-20-three-players-to-bet-for-new-year-bonanza-301226-194.html",
+          "source": "Betfair"
+        }
+      ],
+      "word_count": 906,
+      "page": "p/adelaide-strikers-surge-to-league-summit-after-dominant-win-over-melbourne-stars.html"
+    },
+    {
+      "title": "\"NeoVision\": الذهب عند 4500 دولار بنهاية 2027.. وقد يبلغ 5 آلاف",
+      "slug": "neovision-4500-2027-5",
+      "topic": "سعر",
+      "date": "2026-12-31",
+      "date_pkt": "2026-12-31 06:55 PM PKT",
+      "excerpt": "Coverage linked to \"سعر\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
+      "meta_description": "سعر: coverage and context for readers in SA. Summary of related reports and what to verify next.",
+      "keywords": [
+        "سعر",
+        "سعر news",
+        "SA",
+        "latest updates",
+        "breaking context"
+      ],
+      "geos": [
+        "SA"
+      ],
+      "traffic": "200+",
+      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR7FXkxsdjJJ9K__Kn7WRDQa7rRbXRX5kpLMB9_41ye3Lww3Ibl6KQbB0M4Uc",
+      "related": [
+        {
+          "title": "\"NeoVision\": الذهب عند 4500 دولار بنهاية 2027.. وقد يبلغ 5 آلاف",
+          "url": "https://www.alarabiya.net/aswaq/videos/market-pulse/2026/12/31/neovision-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%B9%D9%86%D8%AF-4500-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2027-%D9%88%D9%82%D8%AF-%D9%8A%D8%A8%D9%84%D8%BA-5-%D8%A7%D9%84%D8%A7%D9%81",
+          "source": "العربية"
+        },
+        {
+          "title": "خسارة كبيرة لسعر الذهب في مصر خلال 2026.. هل الوقت مناسب للشراء؟",
+          "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/31/%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%83%D8%A8%D9%8A%D8%B1%D8%A9-%D9%84%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-2026-%D9%87%D9%84-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D9%84%D9%84%D8%B4%D8%B1%D8%A7%D8%A1-",
+          "source": "العربية"
+        },
+        {
+          "title": "الذهب يهبط إلى أدنى مستوى في شهر تحت ضغط الدولار",
+          "url": "https://sabq.org/article/yvtblof",
+          "source": "صحيفة سبق الإلكترونية"
+        }
+      ],
+      "word_count": 325,
+      "page": "p/neovision-4500-2027-5.html"
+    },
     {
       "title": "মুখ ফেরাচ্ছে বন্ধুরা! রাশিয়া-চিনের দাবিতে বিশেষ বৈঠকে রাষ্ট্রপুঞ্জ,…",
       "slug": "news-1798638248",
@@ -18633,1185 +19802,6 @@
       ],
       "word_count": 328,
       "page": "p/news-1797295148.html"
-    },
-    {
-      "title": "مرموش يشارك في 11 دقيقة فقط خلال خسارة توتنهام من هال سيتي",
-      "slug": "11",
-      "topic": "توتنهام",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"توتنهام\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "توتنهام: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "توتنهام",
-        "توتنهام news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN03YVztp1LF3KZOiwtR5czLVRZISWA1RxPnhKHbitUsN_x1RMqmBVHPLRArY",
-      "related": [
-        {
-          "title": "مرموش يشارك في 11 دقيقة فقط خلال خسارة توتنهام من هال سيتي",
-          "url": "https://www.alarabiya.net/sport/2026/12/15/%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D9%8A%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-11-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D9%81%D9%82%D8%B7-%D8%AE%D9%84%D8%A7%D9%84-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%85%D9%86-%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A",
-          "source": "العربية"
-        },
-        {
-          "title": "بعد 18 عاما.. هال سيتي يسقط توتنام",
-          "url": "https://arriyadiyah.com/907134/%D8%A8%D8%B9%D8%AF-18--%D8%B9%D8%A7%D9%85%D8%A7..-%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D8%B3%D9%82%D8%B7-%D8%AA%D9%88%D8%AA%D9%86%D8%A7%D9%85",
-          "source": "صحيفة الرياضية"
-        },
-        {
-          "title": "«البريمرليغ»: بمشاركة مرموش... توتنهام يسقط أمام هال سيتي",
-          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5352735-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D8%B1%D9%84%D9%8A%D8%BA-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%8A%D8%B3%D9%82%D8%B7-%D8%A3%D9%85%D8%A7%D9%85-%D9%87%D8%A7%D9%84-%D8%B3%D9%8A%D8%AA%D9%8A",
-          "source": "الشرق الأوسط"
-        }
-      ],
-      "word_count": 319,
-      "page": "p/11.html"
-    },
-    {
-      "title": "النصر.. بوستيكوجلو يستدعي الصاعدين في غياب العمري وكومان",
-      "slug": "news-1797295141",
-      "topic": "عبد الإله العمري",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"عبد الإله العمري\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "عبد الإله العمري: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "عبد الإله العمري",
-        "عبد الإله العمري news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQY5hf70Db_hYVvRx49VAzZKFSI0trK0bdCwMQdKtJdshDVn7ePS9hQWqquWw",
-      "related": [
-        {
-          "title": "النصر.. بوستيكوجلو يستدعي الصاعدين في غياب العمري وكومان",
-          "url": "https://arriyadiyah.com/907127/%D8%A7%D9%84%D9%86%D8%B5%D8%B1..-%D8%A8%D9%88%D8%B3%D8%AA%D9%8A%D9%83%D9%88%D8%AC%D9%84%D9%88-%D9%8A%D8%B3%D8%AA%D8%AF%D8%B9%D9%8A-%D8%A7%D9%84%D8%B5%D8%A7%D8%B9%D8%AF%D9%8A%D9%86-%D9%81%D9%8A-%D8%BA%D9%8A%D8%A7%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D9%8A-%D9%88%D9%83%D9%88%D9%85%D8%A7%D9%86",
-          "source": "صحيفة الرياضية"
-        },
-        {
-          "title": "مارتينيز يطرد شبح الإصابة",
-          "url": "https://www.okaz.com.sa/sport/na/2280634",
-          "source": "عكاظ"
-        },
-        {
-          "title": "ضربة موجعة تصعق النصر قبل السوبر السعودي",
-          "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B6%D8%B1%D8%A8%D8%A9-%D9%85%D9%88%D8%AC%D8%B9%D8%A9-%D8%AA%D8%B5%D8%B9%D9%82-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A/blt11103bf71f717d32",
-          "source": "Kooora"
-        }
-      ],
-      "word_count": 320,
-      "page": "p/news-1797295141.html"
-    },
-    {
-      "title": "إسبانيول يواجه سيلتا فيغو بخطة 3-5-2 وثنائي هجومي يقوده هداف الموسم…",
-      "slug": "3-5-2",
-      "topic": "إسبانيول ضد سلتا فيغو",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"إسبانيول ضد سلتا فيغو\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "إسبانيول ضد سلتا فيغو: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "إسبانيول ضد سلتا فيغو",
-        "إسبانيول ضد سلتا فيغو news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "1000+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoey2CBgnAJbNB1i0m5x4DXd9-8EUXayeigRCXD11Zd-ZoljfYQNU_45j7Q0c",
-      "related": [
-        {
-          "title": "إسبانيول يواجه سيلتا فيغو بخطة 3-5-2 وثنائي هجومي يقوده هداف الموسم روبرتو فيرنانديز",
-          "url": "https://ajel.sa/sports/nlj011ahr",
-          "source": "صحيفة عاجل"
-        },
-        {
-          "title": "«لا ليغا»: سيلتا فيغو يخطف التعادل من إسبانيول",
-          "url": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/5352734-%D9%84%D8%A7-%D9%84%D9%8A%D8%BA%D8%A7-%D8%B3%D9%8A%D9%84%D8%AA%D8%A7-%D9%81%D9%8A%D8%BA%D9%88-%D9%8A%D8%AE%D8%B7%D9%81-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D9%85%D9%86-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D9%88%D9%84",
-          "source": "الشرق الأوسط"
-        },
-        {
-          "title": "مشاهدة مباراة إسبانيول وسيلتا فيجو في الدوري الإسباني بث مباشر",
-          "url": "https://twaslnews1.twaslnews.com/9554534/",
-          "source": "شبكة تواصل الإخبارية"
-        }
-      ],
-      "word_count": 342,
-      "page": "p/3-5-2.html"
-    },
-    {
-      "title": "hilary swank: what readers need to know",
-      "slug": "hilary-swank-what-readers-need-to-know",
-      "topic": "hilary swank",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"hilary swank\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "hilary swank: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "hilary swank",
-        "hilary swank news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "200+",
-      "picture": "",
-      "related": [],
-      "word_count": 306,
-      "page": "p/hilary-swank-what-readers-need-to-know.html"
-    },
-    {
-      "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York…",
-      "slug": "teenager-pleads-not-guilty-to-murder-of-liang-jie-cai-in-new-york",
-      "topic": "naizaya gaddist",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"naizaya gaddist\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "naizaya gaddist: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "naizaya gaddist",
-        "naizaya gaddist news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCC6Q2evpWsO-Vh3jzvPqBhdKVMCeDwyMZQzfiS2C9f5mVG65rEEw8FxrXME0",
-      "related": [
-        {
-          "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
-          "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o",
-          "source": "BBC"
-        },
-        {
-          "title": "New York to try 17-year-old as an adult for subway killing of Jacky Liang, judge rules",
-          "url": "https://www.theguardian.com/us-news/2026/dec/14/new-york-subway-killing-17-year-old-tried-adult",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Teen charged as an adult in Jacky Liang’s killing could face life in prison, DA says",
-          "url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
-          "source": "CNN"
-        }
-      ],
-      "word_count": 346,
-      "page": "p/teenager-pleads-not-guilty-to-murder-of-liang-jie-cai-in-new-york.html"
-    },
-    {
-      "title": "Tampa Bay weather: Flood watch, flight delays, schools letting out early",
-      "slug": "tampa-bay-weather-flood-watch-flight-delays-schools-letting-out-early",
-      "topic": "tampa tornado warning",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"tampa tornado warning\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "tampa tornado warning: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "tampa tornado warning",
-        "tampa tornado warning news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "50000+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHvrw3pnAZLPtLDnKTUxe2rHu9bJ40g_rOZDFeacC1plYPa7S0pjpA5duBZGI",
-      "related": [
-        {
-          "title": "Tampa Bay weather: Flood watch, flight delays, schools letting out early",
-          "url": "https://www.tampabay.com/news/environment/2026/12/14/weather-tampa-hillsborough-schools-pinellas/",
-          "source": "Tampa Bay Times"
-        },
-        {
-          "title": "Live Updates: Tampa weather closures and updates",
-          "url": "https://www.fox13news.com/live-blog/news/live-updates-tampa-weather-closures-updates",
-          "source": "FOX 13 Tampa Bay"
-        },
-        {
-          "title": "MCO ground stop lifted, flight delays and can­cel­la­tions remain as severe weather continues",
-          "url": "https://mynews13.com/fl/orlando/traffic/2026/12/14/orlando-airport-delays",
-          "source": "Spectrum News 13"
-        }
-      ],
-      "word_count": 341,
-      "page": "p/tampa-bay-weather-flood-watch-flight-delays-schools-letting-out-early.html"
-    },
-    {
-      "title": "Strictly Come Dancing 2026 celeb won't be at final due to \"personal…",
-      "slug": "strictly-come-dancing-2026-celeb-wont-be-at-final-due-to-personal",
-      "topic": "why did chris appleton pull out of the strictly come dancing final and what did he say about it",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"why did chris appleton pull out of the strictly come dancing final and what did he say about it\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "why did chris appleton pull out of the strictly come dancing final and what did he say about it: coverage and context for readers in GB. Summary of related repo",
-      "keywords": [
-        "why did chris appleton pull out of the strictly come dancing final and what did he say about it",
-        "why did chris appleton pull out of the strictly come dancing final and what did he say about it news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLST0dCjVFLc8TFLfmvCC4dAe4PJNsy19YmCMOtqAZOkdnO59U5DBiBf1gJSU",
-      "related": [
-        {
-          "title": "Strictly Come Dancing 2026 celeb won't be at final due to \"personal commitment\"",
-          "url": "https://www.digitalspy.com/tv/a74700750/strictly-come-dancing-2026-final-chris-appleton/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "Second Strictly contestant to miss final after EastEnders' Lacey Turner withdrew",
-          "url": "https://uk.news.yahoo.com/second-strictly-contestant-miss-final-223000587.html",
-          "source": "Yahoo News UK"
-        },
-        {
-          "title": "Strictly star ‘pulls out’ of final days before live show",
-          "url": "https://www.dailystar.co.uk/tv/strictly-star-pulls-out-final-37978073",
-          "source": "Daily Star"
-        }
-      ],
-      "word_count": 419,
-      "page": "p/strictly-come-dancing-2026-celeb-wont-be-at-final-due-to-personal.html"
-    },
-    {
-      "title": "Steiner pushes Piastri to seek new team as McLaren strategy criticised",
-      "slug": "steiner-pushes-piastri-to-seek-new-team-as-mclaren-strategy-criticised",
-      "topic": "oscar piastri",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "McLaren's recent strategic missteps have prompted team boss Guenther Steiner to advise Oscar Piastri to consider other opportunities. The Australian driver faces a pivotal moment as the team evaluates its future direction.",
-      "meta_description": "McLaren boss Guenther Steiner urges Oscar Piastri to look at the F1 driver market after a strategy error, saying the team's approach was worse than Ferrari's.",
-      "keywords": [
-        "Oscar Piastri",
-        "McLaren",
-        "Guenther Steiner",
-        "F1 driver market",
-        "team strategy"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYQUJDSzYUpIQCmdr3-Mc4jtcyuUvg6e8pWZm5gQ3C5UZgxlyeCotcVe5_pu0",
-      "related": [
-        {
-          "title": "Oscar Piastri told to leave McLaren in Guenther Steiner verdict",
-          "url": "https://www.planetf1.com/news/oscar-piastri-mclaren-exit-guenther-steiner-2027",
-          "source": "PlanetF1"
-        },
-        {
-          "title": "Steiner identifies a team even worse than Ferrari on strategy: 'I'm speechless'",
-          "url": "https://www.gpblog.com/en/news/steiner-finds-mclaren-worse-than-ferrari-after-piastris-victory-slips-away",
-          "source": "GPblog"
-        },
-        {
-          "title": "Guenther Steiner urges Oscar Piastri to put himself on the F1 driver market",
-          "url": "https://www.motorsport.com/f1/news/guenther-steiner-urges-oscar-piastri-to-put-himself-on-the-f1-driver-market/10882263/",
-          "source": "Motorsport.com"
-        }
-      ],
-      "word_count": 588,
-      "page": "p/steiner-pushes-piastri-to-seek-new-team-as-mclaren-strategy-criticised.html"
-    },
-    {
-      "title": "Sri Lanka Stuns India in Visakhapatnam ODI, Sparking Team Selection Debate",
-      "slug": "sri-lanka-stuns-india-in-visakhapatnam-odi-sparking-team-selection-debate",
-      "topic": "భారత జాతీయ క్రికెట్ జట్టు",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Sri Lanka secured a convincing win over India in the opening ODI at Visakhapatnam, leaving Indian batsmen stunned. The loss has ignited a debate over squad choices, especially the exclusion of fast bowler Mohammed Siraj.",
-      "meta_description": "Sri Lanka defeated India in the first ODI at Visakhapatnam, prompting shock from Shubman Gill and criticism over Mohammed Siraj's omission, as the Indian team f",
-      "keywords": [
-        "India cricket",
-        "Sri Lanka ODI",
-        "Shubman Gill",
-        "Mohammed Siraj",
-        "team selection"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "5000+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBjhF9aw0c6H9kaLx5m7b0GbtXw5LOXPb0vEYG0ZPLHioqDT1I027TcfS5WGw",
-      "related": [
-        {
-          "title": "Shubman Gill: నాకే ఆశ్చర్యంగా ఉంది.. ఓడిపోయామంటే నమ్మలేకపోతున్నాను..",
-          "url": "https://ntvtelugu.com/news/shubman-gill-india-vs-sri-lanka-1st-odi-loss-dew-ishan-kishan-1044766.html",
-          "source": "NTV Telugu"
-        },
-        {
-          "title": "IND vs SL: టీమిండియా ఓటమి వేళ సిరాజ్‌ను పక్కన పెట్టడంపై విమర్శలు",
-          "url": "https://tv9telugu.com/sports/cricket-news/ind-vs-sl-mohammed-sirajs-omission-draws-criticism-after-indias-defeat-in-first-odi-1979988.html",
-          "source": "TV9 Telugu"
-        },
-        {
-          "title": "కోహ్లీ, రోహిత్ సెంచరీలు వృథా.. భారత్⁬పై శ్రీలంక ఘన విజయం",
-          "url": "https://www.v6velugu.com/sri-lanka-beat-india-in-1st-odi-at-visakhapatnam",
-          "source": "V6 Velugu"
-        }
-      ],
-      "word_count": 762,
-      "page": "p/sri-lanka-stuns-india-in-visakhapatnam-odi-sparking-team-selection-debate.html"
-    },
-    {
-      "title": "Silver Palace codes spark excitement as new PS5 RPG launches in Pakistan",
-      "slug": "silver-palace-codes-spark-excitement-as-new-ps5-rpg-launches-in-pakistan",
-      "topic": "silver palace codes",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "The free RPG Silver Palace has arrived on PS5 with a set of redeemable codes. Pakistani players are also exploring its detective gacha version on the Steam Deck.",
-      "meta_description": "Silver Palace, a free RPG for PS5, launches with redeemable codes that let Pakistani gamers access exclusive items, while the detective gacha version reaches St",
-      "keywords": [
-        "Silver Palace",
-        "PS5",
-        "gaming codes",
-        "Pakistan",
-        "Steam Deck"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyXIN_OqCXufFciO-WvNlSXnntvK5Q1MxAtSpxp12n2uzlirLB02nzrZzPYO8",
-      "related": [
-        {
-          "title": "[GUIDE] Silver Palace Codes & How to Redeem Them",
-          "url": "https://www.gamerbraves.com/guide-silver-palace-codes-how-to-redeem-them/",
-          "source": "GamerBraves"
-        },
-        {
-          "title": "PS5 free RPG launch has a Resident Evil meets Genshin Impact vibe that is weirdly cool",
-          "url": "https://www.gamingbible.com/news/platform/playstation/ps5-free-rpg-launch-silver-palace-resident-evil-genshin-011210-20261210",
-          "source": "GAMINGbible"
-        },
-        {
-          "title": "Silver Palace is An Interesting Detective Gacha Game That is Playable on the Steam Deck",
-          "url": "https://steamdeckhq.com/news/silver-palace-is-a-detective-gacha-steam-deck/",
-          "source": "Steam Deck HQ"
-        }
-      ],
-      "word_count": 669,
-      "page": "p/silver-palace-codes-spark-excitement-as-new-ps5-rpg-launches-in-pakistan.html"
-    },
-    {
-      "title": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
-      "slug": "scuffling-76ers-booed-after-hard-to-watch-loss-to-magic",
-      "topic": "magic vs 76ers",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"magic vs 76ers\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "magic vs 76ers: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "magic vs 76ers",
-        "magic vs 76ers news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn1foemusCaCKHAnCR0OIzAffwb99Lk7yBc4xJy-gT7Sm5T809tNq8WpDkPYQ",
-      "related": [
-        {
-          "title": "Scuffling 76ers booed after 'hard to watch' loss to Magic",
-          "url": "https://www.espn.com/nba/story/_/id/50767389/scuffling-76ers-booed-hard-watch-loss-magic",
-          "source": "ESPN"
-        },
-        {
-          "title": "Franz Wagner Injury Update | Orlando Magic",
-          "url": "https://orlandomagic.com/news/franz-wagner-injury-update-left-ankle-sprain-20261213",
-          "source": "NBA.com"
-        },
-        {
-          "title": "It's a left ankle sprain. Ankle injuries have now cost …",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/14/its-a-left-ankle-sprain-ankle-injuries-have-now-cost/93226905007/",
-          "source": "HoopsHype"
-        }
-      ],
-      "word_count": 328,
-      "page": "p/scuffling-76ers-booed-after-hard-to-watch-loss-to-magic.html"
-    },
-    {
-      "title": "Preview: Benfica vs Braga - prediction, team news, lineups",
-      "slug": "preview-benfica-vs-braga---prediction-team-news-lineups",
-      "topic": "benfica vs braga",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"benfica vs braga\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "benfica vs braga: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "benfica vs braga",
-        "benfica vs braga news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA",
-      "related": [
-        {
-          "title": "Preview: Benfica vs Braga - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Licensable picture: SL Benfica X SC Braga - Liga Portugal Betclic 26/27",
-          "url": "https://www.reutersconnect.com/item/sl-benfica-x-sc-braga-liga-portugal-betclic-2627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDA4UlEyWlE",
-          "source": "Reuters Connect"
-        },
-        {
-          "title": "Benfica vs Braga – Match highlights | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4578268",
-          "source": "懂球帝"
-        }
-      ],
-      "word_count": 329,
-      "page": "p/preview-benfica-vs-braga---prediction-team-news-lineups.html"
-    },
-    {
-      "title": "Oregon football transfer portal tracker: Who’s in, who’s out for the Ducks?",
-      "slug": "oregon-football-transfer-portal-tracker-whos-in-whos-out-for-the-ducks",
-      "topic": "dylan raiola",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"dylan raiola\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "dylan raiola: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "dylan raiola",
-        "dylan raiola news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvneM-7jOX8OvUJk_2HXgWalOiwvCoK0c8-qI5VVt4aSm_uzZdIJZyhaVzoFU",
-      "related": [
-        {
-          "title": "Oregon football transfer portal tracker: Who’s in, who’s out for the Ducks?",
-          "url": "https://www.oregonlive.com/ducks/2026/12/oregon-football-transfer-portal-tracker-whos-in-whos-out-for-the-ducks.html",
-          "source": "OregonLive.com"
-        },
-        {
-          "title": "2027 Oregon Football Transfer Portal Tracker: Latest news, rumors, commitments and departures",
-          "url": "https://247sports.com/college/oregon/longformarticle/2027-oregon-football-transfer-portal-tracker-latest-news-rumors-commitments-and-departures-294125066/",
-          "source": "247Sports"
-        },
-        {
-          "title": "Alabama ‘Reaching Out’ to $60 Million HC Amid Kalen DeBoer Rumors, Claims Ex-QB",
-          "url": "https://sports.yahoo.com/college-football/articles/alabama-reaching-60-million-hc-045627450.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "word_count": 337,
-      "page": "p/oregon-football-transfer-portal-tracker-whos-in-whos-out-for-the-ducks.html"
-    },
-    {
-      "title": "Mahesh Babu's 'Varanasi' Outperforms 'RRR' in Box Office Projections",
-      "slug": "mahesh-babus-varanasi-outperforms-rrr-in-box-office-projections",
-      "topic": "వారణాసి",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "The much-anticipated collaboration between Mahesh Babu and S.S. Rajamouli is generating unprecedented buzz in the Indian film industry. Early reports suggest the film's commercial potential significantly exceeds that of the global hit 'RRR'",
-      "meta_description": "Mahesh Babu's upcoming film 'Varanasi' is projected to earn six times more than 'RRR' in initial estimates. The project, directed by S.S. Rajamouli, has sparked",
-      "keywords": [
-        "Varanasi",
-        "Mahesh Babu",
-        "S.S. Rajamouli",
-        "Telugu Cinema",
-        "Box Office"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsb_HtNEfus05R9Mh7iMXbycDKm_RLd6cB5Xvz6liDvSlQmx0lDP0Gu7chE_A",
-      "related": [
-        {
-          "title": "Varanasi: ‘ఆర్‌ఆర్‌ఆర్‌’కి ఐదారు రెట్లు భారీగా ‘వారణాసి’",
-          "url": "https://www.eenadu.net/telugu-news/movies/mahesh-babu-and-director-rajamouli-are-teaming-up-for-the-prestigious-film-varanasi/0299/126228064",
-          "source": "Eenadu"
-        },
-        {
-          "title": "Varanasi: ‘వారణాసి’ రిలీజ్ పై రాజమౌళి ప్లానేంటి?",
-          "url": "https://tv9telugu.com/videos/entertainment-videos/mahesh-babus-varanasi-release-date-is-ss-rajamouli-planning-to-postpone-the-film-video-tv9d-1976651.html",
-          "source": "TV9 Telugu"
-        },
-        {
-          "title": "Suriya, Rajamouli : వారణాసి థియేట్రికల్ హక్కు హైప్‌కు సూర్యనే కారణమా?",
-          "url": "https://telugu.webdunia.com/article/telugu-cinema-gossips/is-suriya-the-reason-for-the-hype-surrounding-the-theatrical-rights-of-varanasi-126121000003_1.html",
-          "source": "Webdunia Telugu"
-        }
-      ],
-      "word_count": 571,
-      "page": "p/mahesh-babus-varanasi-outperforms-rrr-in-box-office-projections.html"
-    },
-    {
-      "title": "Living Senior Citizen Declared Dead in Telangana Records, Pension Halted",
-      "slug": "living-senior-citizen-declared-dead-in-telangana-records-pension-halted",
-      "topic": "పింఛను",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "A 75‑year‑old woman in Khammam district was declared dead in government records, stopping her pension. The error has raised questions about record‑keeping in Telangana’s welfare schemes.",
-      "meta_description": "A living senior citizen in Telangana was mistakenly recorded as dead, halting her pension payments and sparking concerns over administrative accuracy in the sta",
-      "keywords": [
-        "pension",
-        "Telangana",
-        "record error",
-        "senior citizen",
-        "government oversight"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcoeAlXKHRxRmRP-pKkNaOsc_FV00BqVOmBsucWLv4BuRpLqfLb3Z3KUYTnOA",
-      "related": [
-        {
-          "title": "బతికుండగానే రికార్డుల్లో చంపేశారు",
-          "url": "https://www.manatelangana.news/telangana-breaking-news/elederl-woman-declared-dead-in-government-records-1660796",
-          "source": "మన తెలంగాణ"
-        },
-        {
-          "title": "బతికున్న వృద్ధురాలిని రికార్డుల్లో చంపేశారు!",
-          "url": "https://www.ntnews.com/telangana/official-blunder-halts-pension-for-living-senior-citizen-in-khammam-district-2584636",
-          "source": "Namasthe Telangana"
-        },
-        {
-          "title": "Sangareddy: బతికున్న దివ్యాంగురాలిని చనిపోయినట్లు నమోదు చేసిన అధికారులు!",
-          "url": "https://www.hmtvlive.com/telugu-news/medak-sangareddy/officials-record-alive-differently-abled-woman-as-dead-225142",
-          "source": "HMTV"
-        }
-      ],
-      "word_count": 446,
-      "page": "p/living-senior-citizen-declared-dead-in-telangana-records-pension-halted.html"
-    },
-    {
-      "title": "Juventus Fall to Monza in Serie A Upset",
-      "slug": "juventus-fall-to-monza-in-serie-a-upset",
-      "topic": "juventus vs monza",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Juventus were defeated by Monza in a Serie A clash that stunned fans and analysts alike. The result raises questions about the club’s strategy and the growing competitiveness of the league.",
-      "meta_description": "Juventus lost to Monza in a surprising Serie A match, sparking debate about the club's future and the rise of smaller teams in Italy.",
-      "keywords": [
-        "Juventus",
-        "Monza",
-        "Serie A",
-        "Italian football",
-        "match outcome"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "related": [
-        {
-          "title": "Juventus vs Monza: Italian Serie A stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cm93r2p273yrt",
-          "source": "BBC"
-        },
-        {
-          "title": "Woltemade on target but Juventus lose to Monza in Serie A",
-          "url": "https://www.dawn.com/news/2051355/woltemade-on-target-but-juventus-lose-to-monza-in-serie-a",
-          "source": "Dawn"
-        },
-        {
-          "title": "Press Room | Interviews after Juventus-Monza",
-          "url": "https://www.juventus.com/en/news/articles/press-room-interviews-after-juventus-monza",
-          "source": "Juventus.com"
-        }
-      ],
-      "word_count": 608,
-      "page": "p/juventus-fall-to-monza-in-serie-a-upset.html"
-    },
-    {
-      "title": "Is Jaguars QB Trevor Lawrence living up to his predraft hype under Liam…",
-      "slug": "is-jaguars-qb-trevor-lawrence-living-up-to-his-predraft-hype-under-liam",
-      "topic": "liam coen",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"liam coen\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "liam coen: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "liam coen",
-        "liam coen news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "1000+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMHmOnMf9zrgOGXMILKm0iQ0l_O2iUDSZezwHvcI3d1GpE1hl24aywVEsK8kU",
-      "related": [
-        {
-          "title": "Is Jaguars QB Trevor Lawrence living up to his predraft hype under Liam Coen?",
-          "url": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
-          "source": "ESPN"
-        },
-        {
-          "title": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
-          "url": "https://www.espnlacrosse.com/2026/12/14/is-trevor-lawrence-living-up-to-the-hype-under-liam-coen-what-the-jaguars-qb-still-needs-to-prove/",
-          "source": "ESPN La Crosse 105.5"
-        },
-        {
-          "title": "‘Worst Take of the Season,’ ‘Just Stop It’ — NFL Fans Call Out 2-Time Super Bowl Champ for Urging Jaguars to ‘Move On’ From Trevor Lawrence",
-          "url": "https://sports.yahoo.com/nfl/articles/worst-season-just-stop-nfl-025057770.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "word_count": 359,
-      "page": "p/is-jaguars-qb-trevor-lawrence-living-up-to-his-predraft-hype-under-liam.html"
-    },
-    {
-      "title": "Hyderabad Kingsmen secure record deal with Mitchell Marsh as PSL expands",
-      "slug": "hyderabad-kingsmen-secure-record-deal-with-mitchell-marsh-as-psl-expands",
-      "topic": "hyderabad kingsmen",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "The Hyderabad Kingsmen have inked a record‑breaking deal with former Australian all‑rounder Mitchell Marsh, drawing attention to the growing trend of PSL teams signing players who have left the IPL. The move raises questions about player mo",
-      "meta_description": "Hyderabad Kingsmen have signed Mitchell Marsh to a record USD 8.4 million, three‑year contract, marking a new chapter in Pakistan Super League player recruitmen",
-      "keywords": [
-        "Hyderabad Kingsmen",
-        "Mitchell Marsh",
-        "Pakistan Super League",
-        "player poaching",
-        "IPL retirement"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgA_yACU1wigQPy4QGniAJZ9neoZNLHRxtzvzri970eYqxo0_P8tqo6q0SsAI",
-      "related": [
-        {
-          "title": "Explainer: How PSL has found a way to poach players from IPL",
-          "url": "https://www.cricinfo.com/story/how-psl-has-found-a-way-to-poach-players-from-ipl-1566972",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Marsh signs record USD 8.4 million three-year deal with Hyderabad Kingsmen",
-          "url": "https://www.espn.in/cricket/story/_/id/50781840/psl-2027-mitchell-marsh-signs-record-usd-84-million-three-year-deal-hyderabad-kingsmen",
-          "source": "ESPN India"
-        },
-        {
-          "title": "Marsh confirms IPL retirement to take up Pakistan T20 deal",
-          "url": "https://www.cricket.com.au/news/4622964/mitchell-marsh-retires-ipl-indian-premier-league-lucknow-super-giants-pakistan-super-league-contract-odi-world-cup-year-auction",
-          "source": "cricket.com.au"
-        }
-      ],
-      "word_count": 1510,
-      "page": "p/hyderabad-kingsmen-secure-record-deal-with-mitchell-marsh-as-psl-expands.html"
-    },
-    {
-      "title": "Ground Ceremonies Mark Second Phase of Telangana’s Indiramma Housing Scheme",
-      "slug": "ground-ceremonies-mark-second-phase-of-telanganas-indiramma-housing-scheme",
-      "topic": "ఇందిరమ్మ ఇళ్ల పథకం",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "The second phase of Telangana’s Indiramma houses scheme has begun with ground‑puja ceremonies in Balmoor and Veldanda mandals, and local officials urge eligible families to take advantage of the program.",
-      "meta_description": "The Telangana government has begun the second phase of its Indiramma houses scheme, with ground‑puja ceremonies in Balmoor and Veldanda mandals, urging eligible",
-      "keywords": [
-        "Indiramma houses",
-        "Telangana housing scheme",
-        "Balmoor mandal",
-        "Veldanda",
-        "ground puja"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPwA_5-CBXCEcwtdvlwPWS0ymdgTy3OMTtkwhv-R_X0UqOWXPH3mXYwibEzls",
-      "related": [
-        {
-          "title": "Nagarkurnool: బల్మూర్ మండలంలో రెండో విడత ఇందిరమ్మ ఇళ్లకు భూమిపూజ!",
-          "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/bhoomi-puja-for-second-phase-indiramma-houses-in-balmoor-mandal-225128",
-          "source": "HMTV"
-        },
-        {
-          "title": "Veldanda: వెల్దండలో ఇందిరమ్మ ఇంటికి భూమిపూజ చేసిన సర్పంచ్ యాదమ్మ",
-          "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/veldanda-sarpanch-performs-bhoomi-puja-for-indiramma-house-225315",
-          "source": "HMTV"
-        },
-        {
-          "title": "Nagarkurnool: ఇందిరమ్మ ఇళ్ల పథకాన్ని అర్హులు సద్వినియోగం చేసుకోవాలి: సర్పంచ్!",
-          "url": "https://www.hmtvlive.com/telugu-news/mahaboobnagar/eligible-beneficiaries-must-utilize-indiramma-illu-225054",
-          "source": "HMTV"
-        }
-      ],
-      "word_count": 566,
-      "page": "p/ground-ceremonies-mark-second-phase-of-telanganas-indiramma-housing-scheme.html"
-    },
-    {
-      "title": "Google launches free Gemini Agent as part of major AI overhaul",
-      "slug": "google-launches-free-gemini-agent-as-part-of-major-ai-overhaul",
-      "topic": "google ai",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Google has released a free version of its Gemini AI agent within the Gemini app, aiming to strengthen its position against rivals. The move has generated significant interest among Pakistani users and developers.",
-      "meta_description": "Google has revamped its Gemini AI agent, making it free in the Gemini app and adding new features to compete with rivals like Muse and Dots, sparking interest a",
-      "keywords": [
-        "Google Gemini",
-        "AI agent",
-        "free rollout",
-        "Pakistan",
-        "tech competition"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1W6w7-8QKVFdJaHjFxzJx41AUmCk5EXNvQbMPM-1jB9Dr0pHyKs5UehM-Ia4",
-      "related": [
-        {
-          "title": "Meet the new Gemini agent, built to stay steps ahead",
-          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-          "source": "blog.google"
-        },
-        {
-          "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "The free Gemini Agent begins rolling out in Gemini app today",
-          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-          "source": "Ars Technica"
-        }
-      ],
-      "word_count": 637,
-      "page": "p/google-launches-free-gemini-agent-as-part-of-major-ai-overhaul.html"
-    },
-    {
-      "title": "Espanyol Host Celta in Crucial La Liga Relegation Clash",
-      "slug": "espanyol-host-celta-in-crucial-la-liga-relegation-clash",
-      "topic": "espanyol vs celta",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Espanyol travel to the RCDE Stadium to face Celta Vigo in a match that could decide their fate in La Liga. Both sides have announced line‑ups, with returning players adding intrigue.",
-      "meta_description": "Espanyol and Celta Vigo meet in a La Liga showdown as both clubs battle to avoid relegation, with key players returning and line‑ups revealed.",
-      "keywords": [
-        "Espanyol",
-        "Celta Vigo",
-        "La Liga",
-        "relegation battle",
-        "Pakistan football fans"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRwOvZeQ1RCOectFBbNzb90RO0iFo7744EKusCTrxY7EliGaxoFxKykWOMiEA",
-      "related": [
-        {
-          "title": "Espanyol vs Celta Vigo: Spanish La Liga stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cqx2wdldnrdgt",
-          "source": "BBC"
-        },
-        {
-          "title": "Urko and Hinojo return to Espanyol's squad to face Celta",
-          "url": "https://www.tufutbolero.com/en/news/urko-and-hinojo-return-to-espanyol-s-squad-to-face-celta-c085b1",
-          "source": "Tu Futbolero"
-        },
-        {
-          "title": "Line-ups for the relegation showdown: Espanyol host Celta in LaLiga",
-          "url": "https://onefootball.com/en/news/line-ups-for-the-relegation-showdown-espanyol-host-celta-in-laliga-43961665",
-          "source": "OneFootball"
-        }
-      ],
-      "word_count": 797,
-      "page": "p/espanyol-host-celta-in-crucial-la-liga-relegation-clash.html"
-    },
-    {
-      "title": "EastEnders 2026 Christmas and New Year spoilers: Your day-by-day guide",
-      "slug": "eastenders-2026-christmas-and-new-year-spoilers-your-day-by-day-guide",
-      "topic": "eastenders spoilers",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"eastenders spoilers\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "eastenders spoilers: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "eastenders spoilers",
-        "eastenders spoilers news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXQis3KkAAgN_1gpK-vkEJbzVFKDDvPjBFsR3lSqOEmuHSP2IMh7PblYGgg-M",
-      "related": [
-        {
-          "title": "EastEnders 2026 Christmas and New Year spoilers: Your day-by-day guide",
-          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-christmas-new-year-spoilers-linda-carter-wed-max-branning-slaters-discovery/",
-          "source": "Radio Times"
-        },
-        {
-          "title": "EastEnders' Kat to discover big Max secret in dramatic new Christmas trailer",
-          "url": "https://www.digitalspy.com/soaps/eastenders/a74696547/eastenders-spoilers-kat-max-secret-christmas-trailer/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "EastEnders Christmas trailer reveals Linda's heartbreaking Mick discovery",
-          "url": "https://metro.co.uk/2026/12/14/eastenders-christmas-trailer-reveals-lindas-heartbreaking-mick-discovery-29849368/",
-          "source": "Metro.co.uk"
-        }
-      ],
-      "word_count": 332,
-      "page": "p/eastenders-2026-christmas-and-new-year-spoilers-your-day-by-day-guide.html"
-    },
-    {
-      "title": "Delhi Declares School Holiday for Guru Tegh Bahadur Shaheedi Diwas, Uttar Pradesh Reverses Closure",
-      "slug": "delhi-declares-school-holiday-for-guru-tegh-bahadur-shaheedi-diwas-uttar-pradesh-reverses-",
-      "topic": "public holiday",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Delhi announced a holiday for schools and colleges on Guru Tegh Bahadur Shaheedi Diwas. Uttar Pradesh, however, reversed a previously announced closure for the same day.",
-      "meta_description": "India observes Guru Tegh Bahadur Shaheedi Diwas as a public holiday; Delhi schools close while Uttar Pradesh cancels a planned shutdown, prompting mixed reactio",
-      "keywords": [
-        "Guru Tegh Bahadur Shaheedi Diwas",
-        "public holiday",
-        "Delhi schools",
-        "Uttar Pradesh education",
-        "India holidays"
-      ],
-      "geos": [
-        "IN"
-      ],
-      "traffic": "2000+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTq6m5VuruaUp_NpqPAGpekfoSULiMMVdxnn20-91T-xCTVkEiV2-oB-9trvxY",
-      "related": [
-        {
-          "title": "Guru Tegh Bahadur Shaheedi Diwas: Schools, Colleges to Remain Closed Today? Check Details",
-          "url": "https://www.telegraphindia.com/edugraph/news/educational-institutions-to-remain-closed-today-for-guru-tegh-bahadur-shaheedi-diwas-2026/cid/2194276",
-          "source": "Telegraph India"
-        },
-        {
-          "title": "Vice President pays tributes to Guru Tegh Bahadur on Shaheedi Diwas",
-          "url": "https://theprint.in/india/vice-president-pays-tributes-to-guru-tegh-bahadur-on-shaheedi-diwas/3125850/",
-          "source": "ThePrint"
-        },
-        {
-          "title": "Delhi declares school holiday on Shaheedi Diwas, UP cancels December 14 school closure",
-          "url": "https://bestcolleges.indiatoday.in/latest-news/delhi-declares-school-holiday-on-shaheedi-diwas-up-cancels-december-14-school-closure-13038",
-          "source": "India Today"
-        }
-      ],
-      "word_count": 821,
-      "page": "p/delhi-declares-school-holiday-for-guru-tegh-bahadur-shaheedi-diwas-uttar-pradesh-reverses-.html"
-    },
-    {
-      "title": "Brian Thomas Jr. Week 14 Preview vs. the Steelers",
-      "slug": "brian-thomas-jr-week-14-preview-vs-the-steelers",
-      "topic": "brian thomas jr",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"brian thomas jr\" is circulating in US. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "brian thomas jr: coverage and context for readers in US. Summary of related reports and what to verify next.",
-      "keywords": [
-        "brian thomas jr",
-        "brian thomas jr news",
-        "US",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUVoflV9l4614wAeNrNSgZ7eQwNM__wN89VFqIjXH9xM70cKIlRmO1JLEHr8E",
-      "related": [
-        {
-          "title": "Brian Thomas Jr. Week 14 Preview vs. the Steelers",
-          "url": "https://www.newsbreak.com/iheartsports-399562707/5069029603812-brian-thomas-jr-week-14-preview-vs-the-steelers",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Jaguars need to bench Brian Thomas Jr. to see what their young receivers can do",
-          "url": "https://blackandteal.com/jaguars-need-to-bench-brian-thomas-jr-to-see-what-their-young-receivers-can-do-cj-williams",
-          "source": "Black and Teal"
-        }
-      ],
-      "word_count": 327,
-      "page": "p/brian-thomas-jr-week-14-preview-vs-the-steelers.html"
-    },
-    {
-      "title": "Bigg Boss 20 Finale Week: Ex-Contestants Return for High-Stakes Reunion",
-      "slug": "bigg-boss-20-finale-week-ex-contestants-return-for-high-stakes-reunion",
-      "topic": "bigg boss contestants",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "The finale week of Bigg Boss 20 has begun with the return of several evicted contestants to the house. Tensions rise as Love Gill confronts former housemates over past conflicts.",
-      "meta_description": "Bigg Boss 20 enters its final week as Mahhi Vij, Kanika Mann, and other former housemates return to the house. Love Gill also confronts old rivals during the re",
-      "keywords": [
-        "Bigg Boss 20",
-        "Love Gill",
-        "Mahhi Vij",
-        "Kanika Mann",
-        "Reality TV"
-      ],
-      "geos": [
-        "PK"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDc9BOOoq2RY2Sn72s6W-X-gn6-yTIrntIbhV-oGdeUFe0xx8hyF2kUA_THMw",
-      "related": [
-        {
-          "title": "Love Gill Confronts Former Housemates During Bigg Boss 20 Reunion",
-          "url": "https://www.zoomtventertainment.com/telly-talk/love-gill-confronts-housemates-bigg-boss-20-reunion-article-156674310",
-          "source": "Zoom TV"
-        },
-        {
-          "title": "Bigg Boss 20 finale week: Mahhi Vij, Kanika Mann, others return to house",
-          "url": "https://www.business-standard.com/entertainment/bigg-boss-20-finale-week-ex-contestants-return-meanwhile-midweek-eviction-nc-126121400889_1.html",
-          "source": "Business Standard"
-        },
-        {
-          "title": "Love Gill reunites with Scout and Gullu after their Bigg Boss 20 car remarks",
-          "url": "https://punjabimania.com/post/love-gill-reunites-with-scout-and-gullu-after-their-bigg-boss-20-car-remarks",
-          "source": "Punjabi Mania"
-        }
-      ],
-      "word_count": 856,
-      "page": "p/bigg-boss-20-finale-week-ex-contestants-return-for-high-stakes-reunion.html"
-    },
-    {
-      "title": "Austin Butler and Michael B. Jordan continuing to film Miami Vice '85…",
-      "slug": "austin-butler-and-michael-b-jordan-continuing-to-film-miami-vice-85",
-      "topic": "austin butler",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"austin butler\" is circulating in GB. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "austin butler: coverage and context for readers in GB. Summary of related reports and what to verify next.",
-      "keywords": [
-        "austin butler",
-        "austin butler news",
-        "GB",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "GB"
-      ],
-      "traffic": "100+",
-      "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHMomIKt2tkIg1yjCmHV-U7ApsSSQNrZdAQCjlXr5HTbsWWDi5pnQ_9rjwl5g",
-      "related": [
-        {
-          "title": "Austin Butler and Michael B. Jordan continuing to film Miami Vice '85 is a holiday gift for our eyes",
-          "url": "https://www.laineygossip.com/austin-butler-michael-b-jordan-continuing-to-film-miami-vice-85-a-holiday-gift-for-our-eyes/",
-          "source": "LaineyGossip"
-        },
-        {
-          "title": "Shirtless Michael B Jordan has six pack on show as he plays basketball on Miami Vice set",
-          "url": "https://www.digitalspy.com/movies/a74695766/michael-b-jordan-shirtless-miami-vice/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "Miami Vice comes home — with $1 million in Miami-Dade taxpayer money",
-          "url": "https://politicalcortadito.com/2026/12/07/miami-vice-85-filming-noise-taxpayer-money/",
-          "source": "Political Cortadito"
-        }
-      ],
-      "word_count": 345,
-      "page": "p/austin-butler-and-michael-b-jordan-continuing-to-film-miami-vice-85.html"
-    },
-    {
-      "title": "Anant Ambani reaches out to help Mumbai woman seen serving guests with…",
-      "slug": "anant-ambani-reaches-out-to-help-mumbai-woman-seen-serving-guests-with",
-      "topic": "anant ambani",
-      "date": "2026-12-15",
-      "date_pkt": "2026-12-15 05:37 AM PKT",
-      "excerpt": "Coverage linked to \"anant ambani\" is circulating in SA. Here is a concise news-style briefing based on related publisher headlines.",
-      "meta_description": "anant ambani: coverage and context for readers in SA. Summary of related reports and what to verify next.",
-      "keywords": [
-        "anant ambani",
-        "anant ambani news",
-        "SA",
-        "latest updates",
-        "breaking context"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGU6NRk5dJS6bCc8e1oh5C_7Tu6Fem1ScZFvm_RIm2UOznXQpAhDyQp1Dj3Iw",
-      "related": [
-        {
-          "title": "Anant Ambani reaches out to help Mumbai woman seen serving guests with one hand",
-          "url": "https://www.indiatoday.in/trending-news/story/anant-ambani-reaches-out-to-help-mumbai-woman-seen-serving-guests-with-one-hand-3060745-2026-12-14",
-          "source": "India Today"
-        },
-        {
-          "title": "One-handed woman’s viral video draws help from businessman, who offers job and home",
-          "url": "https://www.india.com/viral/one-handed-womans-viral-video-draws-help-from-businessman-who-offers-job-and-home-8552397/",
-          "source": "India.com"
-        },
-        {
-          "title": "Woman with one hand serves guests at wedding, wins praise",
-          "url": "https://inshorts.com/en/news/woman-with-one-hand-serves-guests-at-wedding--wins-praise-1796812548057",
-          "source": "Inshorts"
-        }
-      ],
-      "word_count": 336,
-      "page": "p/anant-ambani-reaches-out-to-help-mumbai-woman-seen-serving-guests-with.html"
-    },
-    {
-      "title": "Whitney Lauenstein Overcomes Fear, Shines in Return to Nebraska",
-      "slug": "whitney-lauenstein-overcomes-fear-shines-in-return-to-nebraska",
-      "topic": "whitney lauenstein",
-      "date": "2026-12-13",
-      "date_pkt": "2026-12-14 01:56 AM PKT",
-      "excerpt": "Whitney Lauenstein says she is done being afraid and backs it up with a dominant showing at Nebraska. Her performance adds a new chapter to a long‑standing rivalry.",
-      "meta_description": "Penn State volleyball star Whitney Lauenstein confronts past anxieties and delivers a standout performance at Nebraska's Devaney Center, highlighting a complex ",
-      "keywords": [
-        "Whitney Lauenstein",
-        "Penn State volleyball",
-        "Nebraska volleyball",
-        "college sports",
-        "Devaney Center"
-      ],
-      "geos": [
-        "US"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ202XKkR-YZxt3Z2ZmeVpAG21yZasW4770NyZVAxXAj7ZtLeMOODgqC0I6Xr4",
-      "related": [
-        {
-          "title": "Penn State volleyball's Whitney Lauenstein is done being afraid",
-          "url": "https://www.espn.com/college-sports/story/_/id/50656347/penn-state-volleyball-whitney-lauenstein-fear-strength",
-          "source": "ESPN"
-        },
-        {
-          "title": "Whitney Lauenstein Has Complicated Relationship With Nebraska Volleyball",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/whitney-lauenstein-complicated-relationship-nebraska-184257771.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Lauenstein Puts on a Show in Her Return to the Devaney Center",
-          "url": "https://www.si.com/college/nebraska/volleyball/lauenstein-puts-on-a-show-in-her-return-to-the-devaney-center-2026",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "word_count": 748,
-      "page": "p/whitney-lauenstein-overcomes-fear-shines-in-return-to-nebraska.html"
-    },
-    {
-      "title": "USMNT faces Jamaica with fresh faces and new coach Cherundolo",
-      "slug": "usmnt-faces-jamaica-with-fresh-faces-and-new-coach-cherundolo",
-      "topic": "usa vs jamaica",
-      "date": "2026-12-13",
-      "date_pkt": "2026-12-14 01:56 AM PKT",
-      "excerpt": "The United States men’s national team meets Jamaica in a high‑profile friendly, fielding several newcomers under first‑year coach Steve Cherundolo. South African viewers will be watching the tactical shifts and player breakthroughs closely.",
-      "meta_description": "The United States men's soccer team takes on Jamaica in Fort Lauderdale, unveiling a revamped lineup and giving emerging talents a chance under coach Steve Cher",
-      "keywords": [
-        "USMNT",
-        "Jamaica",
-        "Steve Cherundolo",
-        "Cavan Sullivan",
-        "Julian Hall"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "200+",
-      "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpTK1b5S5T2LdG3HcJvI6SC3nUhCyZcwJewZJX2tYpQEV0ZYqOqEtTi4AWSB4",
-      "related": [
-        {
-          "title": "Starting XI & Lineup Notes: USMNT vs. Jamaica",
-          "url": "https://www.ussoccer.com/stories/2026/12/usmnt/starting-xi-lineup-notes-vs-jamaica-fort-lauderdale-florida",
-          "source": "US Soccer"
-        },
-        {
-          "title": "Cherundolo opens the door to the next generation of US talent",
-          "url": "https://www.besoccer.com/new/cherundolo-opens-the-door-to-the-next-generation-of-us-talent-1447207",
-          "source": "BeSoccer Livescore"
-        },
-        {
-          "title": "Cavan Sullivan's time to shine, Julian Hall's scoring surge and Steve Cherundolo's audition? Five USMNT storylines to watch against Jamaica",
-          "url": "https://www.goal.com/en-us/originals/cavan-sullivan-julian-hall-usmnt-jamaica-steve-cherundolo/bltc8a83ca1a5569225",
-          "source": "Goal.com"
-        }
-      ],
-      "word_count": 966,
-      "page": "p/usmnt-faces-jamaica-with-fresh-faces-and-new-coach-cherundolo.html"
-    },
-    {
-      "title": "Sudanese Army Captures RSF Leader, Advances in West Kordofan",
-      "slug": "sudanese-army-captures-rsf-leader-advances-in-west-kordofan",
-      "topic": "الجيش السوداني",
-      "date": "2026-12-13",
-      "date_pkt": "2026-12-14 01:56 AM PKT",
-      "excerpt": "The Sudanese Armed Forces announced the capture of a senior Rapid Support Forces commander. Simultaneously, joint military operations have intensified in the West Kordofan region.",
-      "meta_description": "The Sudanese Armed Forces have captured a Rapid Support Forces commander and launched new operations in West Kordofan, marking a significant shift in the ongoin",
-      "keywords": [
-        "Sudanese Army",
-        "Rapid Support Forces",
-        "West Kordofan",
-        "Sudan Conflict",
-        "Military Operations"
-      ],
-      "geos": [
-        "SA"
-      ],
-      "traffic": "500+",
-      "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnVz0_MjzraLlM_-K9x9Zux6whGsQIa4l409YCl-HqxfejJ-IK5ve_MJPN0gU",
-      "related": [
-        {
-          "title": "الجيش السوداني يعتقل قائدا في الدعم السريع ويتقدم غرب كردفان",
-          "url": "https://www.aljazeera.net/news/2026/12/12/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B9%D8%AA%D9%82%D9%84-%D9%82%D8%A7%D8%A6%D8%AF%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D8%B9%D9%85",
-          "source": "الجزيرة نت"
-        },
-        {
-          "title": "الجيش السوداني والقوات المساندة يبدآن عمليات نوعية في غرب كردفان",
-          "url": "https://www.alarabiya.net/arab-and-world/2026/12/12/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%86%D8%AF%D8%A9-%D9%8A%D8%A8%D8%AF%D8%A7%D9%86-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D9%86%D9%88%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D9%83%D8%B1%D8%AF%D9%81%D8%A7%D9%86",
-          "source": "العربية"
-        },
-        {
-          "title": "الجيش السوداني ينفذ عمليات نوعية خلف خطوط الدعم السريع في غرب كردفان",
-          "url": "https://sabq.org/article/gu9s1bl",
-          "source": "صحيفة سبق الإلكترونية"
-        }
-      ],
-      "word_count": 1000,
-      "page": "p/sudanese-army-captures-rsf-leader-advances-in-west-kordofan.html"
     }
   ]
 }
