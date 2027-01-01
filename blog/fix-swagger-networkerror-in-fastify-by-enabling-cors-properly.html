@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix Swagger NetworkError in Fastify by Enabling CORS Properly | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to configure CORS in Fastify so Swagger UI can fetch API docs without errors." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, node.js,swagger,fastify" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/fix-swagger-networkerror-in-fastify-by-enabling-cors-properly.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why does the onSend hook break Swagger?", "acceptedAnswer": {"@type": "Answer", "text": "Because it parses an already serialized payload and assigns undefined, causing JSON.parse to fail."}}, {"@type": "Question", "name": "Can I enable CORS only for Swagger?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, register fastify-cors with a routePrefix that matches the Swagger UI path."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2027-01-01 · Q&A guide</p>
+    <h1>Fix Swagger NetworkError in Fastify by Enabling CORS Properly</h1>
+    <p class="lead">Learn how to configure CORS in Fastify so Swagger UI can fetch API docs without errors.</p>
+    <div class="content">
+<h2>Why Swagger Fails After Adding an onSend Hook</h2>
+<p>The onSend hook runs after Fastify has already serialized the response. Parsing the payload inside this hook and reassigning it corrupts the JSON that Swagger expects. The error &quot;SyntaxError: Unexpected token u&quot; comes from trying to parse an undefined value. This is why the hook breaks Swagger while it works fine in Postman.</p>
+<h2>Use the fastify-cors Plugin Instead of onSend</h2>
+<p>Fastify ships with a dedicated CORS plugin that adds the correct headers before the response is sent. This keeps the response untouched and satisfies browsers and Swagger UI.</p>
+<pre><code>const fastify = require(&#x27;fastify&#x27;)();
+const fastifyCors = require(&#x27;fastify-cors&#x27;);
+
+// Register the plugin globally
+fastify.register(fastifyCors, {
+  origin: &#x27;*&#x27;, // allow all origins
+  methods: [&#x27;GET&#x27;, &#x27;POST&#x27;, &#x27;PUT&#x27;, &#x27;DELETE&#x27;, &#x27;OPTIONS&#x27;],
+  allowedHeaders: [&#x27;Origin&#x27;, &#x27;X-Requested-With&#x27;, &#x27;Content-Type&#x27;, &#x27;Accept&#x27;]
+});</code></pre>
+<h2>Configure Swagger to Use the Same CORS Settings</h2>
+<p>When you register swagger (fastify-swagger), it will automatically inherit the global CORS headers. No extra configuration is needed. If you want to limit CORS only for the docs route, you can register the plugin with a route prefix:</p>
+<pre><code>fastify.register(fastifyCors, {
+  origin: &#x27;*&#x27;,
+  routePrefix: &#x27;/documentation&#x27;
+});</code></pre>
+<h2>Verify the Setup</h2>
+<p>Restart the server and open http://localhost:3002/documentation. The Swagger UI should load without network errors. Test an endpoint from the UI; the response should appear correctly. If you still see CORS issues, check the browser console for any missing headers.</p>
+<h2>Common Pitfalls to Avoid</h2>
+<p>1. Do not parse the payload in an onSend hook unless you are certain the body is a string. 2. Register the CORS plugin before any routes that need it. 3. If you use a custom reply object, ensure you call reply.send() instead of modifying reply.res directly.</p>
+<p><strong>Takeaway:</strong> Register fastify-cors globally to solve Swagger NetworkError without manipulating payloads.</p>
+<h2>People also ask</h2>
+<h3>Why does the onSend hook break Swagger?</h3>
+<p>Because it parses an already serialized payload and assigns undefined, causing JSON.parse to fail.</p>
+<h3>Can I enable CORS only for Swagger?</h3>
+<p>Yes, register fastify-cors with a routePrefix that matches the Swagger UI path.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/59517737/swagger-sends-this-error-typeerror-networkerror-when-attempting-to-fetch-resou" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

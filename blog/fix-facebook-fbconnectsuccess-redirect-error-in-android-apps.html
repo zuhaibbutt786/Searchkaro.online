@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix Facebook fbconnect://success redirect error in Android apps | LearnWithZuhaib</title>
+  <meta name="description" content="Learn why the fbconnect://success URL shows a browser error and how to capture the access token correctly with intent filters and the latest SDK." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, java,android,authentication,fbconnect" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/fix-facebook-fbconnectsuccess-redirect-error-in-android-apps.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I still need the fbconnect://success scheme with the new SDK?", "acceptedAnswer": {"@type": "Answer", "text": "No. The new SDK uses fb{APP_ID}://authorize and handles the intent automatically."}}, {"@type": "Question", "name": "Why does the login dialog close but my app never receives a token?", "acceptedAnswer": {"@type": "Answer", "text": "Because Android cannot find an activity that matches the callback URI, so the URL is opened in a browser instead of your app."}}, {"@type": "Question", "name": "How can I verify my key hash is correct?", "acceptedAnswer": {"@type": "Answer", "text": "Run `keytool -exportcert -alias YOUR_ALIAS -keystore YOUR_KEYSTORE | openssl sha1 -binary | openssl base64` and compare the output with the hash listed in Facebook's developer console."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2027-01-01 · Q&A guide</p>
+    <h1>Fix Facebook fbconnect://success redirect error in Android apps</h1>
+    <p class="lead">Learn why the fbconnect://success URL shows a browser error and how to capture the access token correctly with intent filters and the latest SDK.</p>
+    <div class="content">
+<h2>Why the browser shows a fbconnect://success page</h2>
+<p>When the Facebook login flow finishes, the SDK tries to return to your app using a custom URI scheme (fbconnect://success#access_token=...). If no component in your app is registered to handle that scheme, Android opens the default browser, which cannot resolve the URL and displays a generic error page. The token is actually present in the URL fragment, but your app never receives it.</p>
+<h2>Register the custom scheme in AndroidManifest.xml</h2>
+<p>Add an &lt;intent-filter&gt; to the activity that initiates the login. The filter must match the scheme &quot;fbconnect&quot; and the host &quot;success&quot;. This tells Android to launch your activity when the callback URL is hit.</p>
+<pre><code>&lt;activity android:name=&quot;.FacebookActivity&quot;
+          android:label=&quot;@string/app_name&quot;
+          android:launchMode=&quot;singleTask&quot;&gt;
+    &lt;intent-filter&gt;
+        &lt;action android:name=&quot;android.intent.action.VIEW&quot; /&gt;
+        &lt;category android:name=&quot;android.intent.category.DEFAULT&quot; /&gt;
+        &lt;category android:name=&quot;android.intent.category.BROWSABLE&quot; /&gt;
+        &lt;data android:scheme=&quot;fbconnect&quot; android:host=&quot;success&quot; /&gt;
+    &lt;/intent-filter&gt;
+&lt;/activity&gt;</code></pre>
+<h2>Use the current Facebook Android SDK (v3+)</h2>
+<p>The old fbconnect flow is deprecated. Switch to the official SDK and its Session class. The SDK automatically builds the callback URL (fb{APP_ID}://authorize) and registers the required intent filter when you call Session.openActiveSession(). This eliminates the manual fbconnect://success handling.</p>
+<h2>Generate and add the correct key hash</h2>
+<p>Facebook validates the Android key hash for security. Use the OpenSSL command with your debug or release keystore, then paste the resulting hash into the Facebook app settings under &quot;Key Hashes&quot;. A missing or mismatched hash will cause the login dialog to appear but the token will never be returned.</p>
+<h2>Sample activity that receives the token</h2>
+<p>Below is a minimal activity that starts the login, receives the callback, and stores the token in SharedPreferences.</p>
+<pre><code>public class FacebookActivity extends Activity {
+    private static final String APP_ID = &quot;YOUR_APP_ID&quot;;
+    private UiLifecycleHelper uiHelper;
+    private Session.StatusCallback statusCallback = new Session.StatusCallback() {
+        @Override
+        public void call(Session session, SessionState state, Exception exception) {
+            if (session.isOpened()) {
+                String token = session.getAccessToken();
+                long expires = session.getExpirationDate().getTime();
+                saveToken(token, expires);
+            }
+        }
+    };
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        uiHelper = new UiLifecycleHelper(this, statusCallback);
+        uiHelper.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_facebook);
+        Session.openActiveSession(this, true, statusCallback);
+    }
+
+    @Override
+    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        uiHelper.onActivityResult(requestCode, resultCode, data);
+    }
+
+    private void saveToken(String token, long expires) {
+        getSharedPreferences(&quot;facebook-credentials&quot;, MODE_PRIVATE)
+            .edit()
+            .putString(&quot;access_token&quot;, token)
+            .putLong(&quot;expires_in&quot;, expires)
+            .apply();
+    }
+}</code></pre>
+<p><strong>Takeaway:</strong> Register the fbconnect://success intent filter or migrate to the modern SDK so the access token returns directly to your app.</p>
+<h2>People also ask</h2>
+<h3>Do I still need the fbconnect://success scheme with the new SDK?</h3>
+<p>No. The new SDK uses fb{APP_ID}://authorize and handles the intent automatically.</p>
+<h3>Why does the login dialog close but my app never receives a token?</h3>
+<p>Because Android cannot find an activity that matches the callback URI, so the URL is opened in a browser instead of your app.</p>
+<h3>How can I verify my key hash is correct?</h3>
+<p>Run `keytool -exportcert -alias YOUR_ALIAS -keystore YOUR_KEYSTORE | openssl sha1 -binary | openssl base64` and compare the output with the hash listed in Facebook&#x27;s developer console.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/13880622/facebook-integration-on-android-fbconnect-broken-link" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

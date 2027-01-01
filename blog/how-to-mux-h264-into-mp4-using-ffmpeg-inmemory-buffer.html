@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>How to Mux H264 into MP4 Using FFmpeg In‑Memory Buffer | LearnWithZuhaib</title>
+  <meta name="description" content="Learn the correct way to use a custom AVIOContext for writing an MP4 container directly into RAM with FFmpeg." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, c++,c,ffmpeg" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/how-to-mux-h264-into-mp4-using-ffmpeg-inmemory-buffer.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to implement a read callback for memory output?", "acceptedAnswer": {"@type": "Answer", "text": "No. The MP4 muxer only writes data; a read callback is required only for input formats."}}, {"@type": "Question", "name": "Can I reuse the same buffer for multiple files?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Reset the position counter (io.pos = 0) after each file; realloc only if a larger capacity is needed."}}, {"@type": "Question", "name": "What happens if the buffer overflows?", "acceptedAnswer": {"@type": "Answer", "text": "Return AVERROR(EIO) from the write callback; FFmpeg will abort the muxing operation."}}, {"@type": "Question", "name": "Is av_interleaved_write_frame mandatory?", "acceptedAnswer": {"@type": "Answer", "text": "It is the recommended API because it handles stream interleaving and timestamp ordering automatically."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2027-01-01 · Q&A guide</p>
+    <h1>How to Mux H264 into MP4 Using FFmpeg In‑Memory Buffer</h1>
+    <p class="lead">Learn the correct way to use a custom AVIOContext for writing an MP4 container directly into RAM with FFmpeg.</p>
+    <div class="content">
+<h2>Why a custom AVIOContext is required</h2>
+<p>FFmpeg expects a file‑like object for output. By providing a custom AVIOContext you replace the default file I/O with callbacks that copy data into a pre‑allocated memory region. This is the only supported method for in‑memory muxing; using the standard file API would always hit the filesystem.</p>
+<h2>Allocate the buffer and initialise the context</h2>
+<p>Reserve a buffer large enough for the expected MP4 size. The buffer can be re‑allocated on overflow, but the simplest approach is to over‑estimate. The AVIOContext is created with avio_alloc_context, passing your write callback and a pointer to a small helper struct that tracks the write offset.</p>
+<pre><code>struct MemIO {
+    uint8_t *buf;      // allocated buffer
+    size_t   size;     // total capacity
+    size_t   pos;      // bytes already written
+};
+
+static int mem_write(void *opaque, uint8_t *src, int src_len)
+{
+    MemIO *io = (MemIO *)opaque;
+    if (io-&gt;pos + src_len &gt; io-&gt;size) {
+        // optional: grow the buffer with realloc
+        return AVERROR(EIO);
+    }
+    memcpy(io-&gt;buf + io-&gt;pos, src, src_len);
+    io-&gt;pos += src_len;
+    return src_len;
+}
+
+MemIO io = { .buf = (uint8_t *)av_malloc(buf_capacity),
+             .size = buf_capacity,
+             .pos = 0 };
+AVIOContext *avio = avio_alloc_context(io.buf, io.size, 1, &amp;io,
+                                      NULL, mem_write, NULL);
+if (!avio) {
+    // handle error
+}</code></pre>
+<h2>Attach the context to AVFormatContext and write packets</h2>
+<p>Create the format context for MP4, assign the custom AVIOContext to its pb field, and set AVFMT_FLAG_CUSTOM_IO. Then call avformat_write_header, feed each encoded NAL unit with av_interleaved_write_frame, and finally close the file with av_write_trailer. No read callbacks are needed because the muxer only pulls data from the supplied packets.</p>
+<pre><code>AVFormatContext *fmt = NULL;
+avformat_alloc_output_context2(&amp;fmt, NULL, &quot;mp4&quot;, NULL);
+fmt-&gt;pb = avio;
+fmt-&gt;flags |= AVFMT_FLAG_CUSTOM_IO;
+
+// add video stream, codec parameters, etc.
+// ...
+
+avformat_write_header(fmt, NULL);
+
+for (each encoded packet) {
+    AVPacket pkt = { .data = nal_buf, .size = nal_size, .stream_index = video_stream_index };
+    av_interleaved_write_frame(fmt, &amp;pkt);
+}
+
+av_write_trailer(fmt);
+
+// at this point io.pos holds the exact MP4 size
+size_t mp4_len = io.pos;
+// io.buf contains the complete container</code></pre>
+<h2>Retrieving and re‑using the buffer</h2>
+<p>After av_write_trailer the buffer is ready for consumption. If you need to send it over a network or store it elsewhere, copy the bytes up to io.pos. Resetting the struct for a new file is as simple as setting io.pos back to zero; the underlying allocation can stay unchanged for reuse.</p>
+<pre><code>void get_mp4(uint8_t **out_buf, size_t *out_len) {
+    *out_buf = io.buf;      // pointer to internal buffer
+    *out_len = io.pos;      // valid data length
+    io.pos = 0;             // reuse for next file
+}
+
+// Example: send via HTTP
+uint8_t *data; size_t len;
+get_mp4(&amp;data, &amp;len);
+// http_send(data, len);</code></pre>
+<h2>Common pitfalls and debugging tips</h2>
+<p>Do not forget to set the write flag (the third argument of avio_alloc_context) to 1, otherwise FFmpeg treats the context as read‑only. Always check the return values of avformat_write_header, av_interleaved_write_frame and av_write_trailer; a non‑zero return indicates that the muxer tried to write beyond the buffer. If you need a dynamically growing buffer, replace the static memcpy with a realloc‑based growth strategy inside mem_write.</p>
+<p><strong>Takeaway:</strong> Use a custom AVIOContext with a write callback to safely mux H264 into an MP4 buffer entirely in RAM.</p>
+<h2>People also ask</h2>
+<h3>Do I need to implement a read callback for memory output?</h3>
+<p>No. The MP4 muxer only writes data; a read callback is required only for input formats.</p>
+<h3>Can I reuse the same buffer for multiple files?</h3>
+<p>Yes. Reset the position counter (io.pos = 0) after each file; realloc only if a larger capacity is needed.</p>
+<h3>What happens if the buffer overflows?</h3>
+<p>Return AVERROR(EIO) from the write callback; FFmpeg will abort the muxing operation.</p>
+<h3>Is av_interleaved_write_frame mandatory?</h3>
+<p>It is the recommended API because it handles stream interleaving and timestamp ordering automatically.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/30670385/ffmpeg-i-o-output-buffer" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

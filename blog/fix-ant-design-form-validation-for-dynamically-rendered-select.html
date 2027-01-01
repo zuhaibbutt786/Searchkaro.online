@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix Ant Design Form Validation for Dynamically Rendered Select | LearnWithZuhaib</title>
+  <meta name="description" content="Learn why Ant Design validation fails when a Select component is stored in state and how to render it conditionally so values and rules work correctly." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, javascript,reactjs,antd" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/fix-ant-design-form-validation-for-dynamically-rendered-select.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I add a new field to an Ant Design form after the component has mounted?", "acceptedAnswer": {"@type": "Answer", "text": "Yes – render the field conditionally and let `getFieldDecorator` run on the next render; the form store will pick it up automatically."}}, {"@type": "Question", "name": "Why does the Select value stay empty when I use the Ant Design `Select` component?", "acceptedAnswer": {"@type": "Answer", "text": "Because the field was never registered due to JSX being stored in state. Rendering the Select directly inside `render` fixes the issue."}}, {"@type": "Question", "name": "Do I need to call `setState` to update the Select options?", "acceptedAnswer": {"@type": "Answer", "text": "Only if the options themselves change. The selected value is managed by the form, not by component state."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2027-01-01 · Q&A guide</p>
+    <h1>Fix Ant Design Form Validation for Dynamically Rendered Select</h1>
+    <p class="lead">Learn why Ant Design validation fails when a Select component is stored in state and how to render it conditionally so values and rules work correctly.</p>
+    <div class="content">
+<h2>Why JSX in State Breaks Ant Design Validation</h2>
+<p>Ant Design’s `Form.create` wraps each field with `getFieldDecorator`. The decorator registers the field during the initial render. When you store a `&lt;Form.Item&gt;` (or any JSX) in component state and later replace it, the decorator is never re‑registered, so validation rules are ignored and the field value never syncs. React treats the stored JSX as a plain object, not as a new component instance, which prevents Ant Design from hooking into the field lifecycle.</p>
+<h2>Render the Select Conditionally Instead of Storing It</h2>
+<p>Keep the form layout in the render method and use a simple boolean (or the selected radio value) to decide whether the extra `Select` should appear. This lets `getFieldDecorator` run on every render cycle, guaranteeing that validation rules are attached and that the field value updates correctly.</p>
+<h2>Update the Select Value Correctly</h2>
+<p>When the `Select` is rendered through `getFieldDecorator`, Ant Design automatically wires `onChange` to the form store. No extra state handling is required. Just ensure the `Select` component receives a `placeholder` and that each `Option` has a unique `value`.</p>
+<p>If you need to react to a change (e.g., load more options), use the form’s `onValuesChange` prop or call `form.setFieldsValue` manually.</p>
+<h2>Refactored Example</h2>
+<p>Below is a minimal, working version that fixes validation and value updates. The extra `Select` appears only when the user picks the &quot;p&quot; radio option.</p>
+<p>```jsx
+import React from &quot;react&quot;;
+import { Form, Radio, Button, Select } from &quot;antd&quot;;</p>
+<p>const apiData = [&quot;a&quot;, &quot;b&quot;, &quot;c&quot;];</p>
+<p>class NormalLoginForm extends React.Component {
+  state = { showSelect: false };</p>
+<p>handleRadioChange = e =&gt; {
+    this.setState({ showSelect: e.target.value === &quot;p&quot; });
+  };</p>
+<p>handleSubmit = e =&gt; {
+    e.preventDefault();
+    this.props.form.validateFields((err, values) =&gt; {
+      if (!err) console.log(&quot;Form values:&quot;, values);
+    });
+  };</p>
+<p>renderSelect = () =&gt; {
+    const { getFieldDecorator } = this.props.form;
+    const options = apiData.map(v =&gt; (
+      &lt;Select.Option key={v} value={v}&gt;
+        {v}
+      &lt;/Select.Option&gt;
+    ));
+    return (
+      &lt;Form.Item label=&quot;Brunch&quot;&gt;
+        {getFieldDecorator(&quot;brunch&quot;, {
+          rules: [{ required: true, message: &quot;Please select your brunch!&quot; }]
+        })(&lt;Select placeholder=&quot;Select brunch&quot;&gt;{options}&lt;/Select&gt;)}
+      &lt;/Form.Item&gt;
+    );
+  };</p>
+<p>render() {
+    const { getFieldDecorator } = this.props.form;
+    return (
+      &lt;Form onSubmit={this.handleSubmit} layout=&quot;vertical&quot;&gt;
+        &lt;Form.Item label=&quot;Option&quot;&gt;
+          {getFieldDecorator(&quot;option&quot;, {
+            rules: [{ required: true, message: &quot;Please select an option!&quot; }]
+          })(
+            &lt;Radio.Group onChange={this.handleRadioChange}&gt;
+              &lt;Radio value=&quot;p&quot;&gt;p&lt;/Radio&gt;
+              &lt;Radio value=&quot;q&quot;&gt;q&lt;/Radio&gt;
+            &lt;/Radio.Group&gt;
+          )}
+        &lt;/Form.Item&gt;</p>
+<p>{this.state.showSelect &amp;&amp; this.renderSelect()}</p>
+<p>&lt;Form.Item&gt;
+          &lt;Button type=&quot;primary&quot; htmlType=&quot;submit&quot;&gt;
+            Submit
+          &lt;/Button&gt;
+        &lt;/Form.Item&gt;
+      &lt;/Form&gt;
+    );
+  }
+}</p>
+<p>export default Form.create({ name: &quot;dynamic_select_form&quot; })(NormalLoginForm);
+```</p>
+<h2>Common Pitfalls &amp; Tips</h2>
+<p>• **Never store JSX in state** – keep only primitive data (flags, ids) that drive rendering.
+• **Give each Form.Item a stable `key`** if you render a list; this prevents React from re‑using the wrong element.
+• **Use `Form.create` only once** per component; wrapping a child component again will reset the internal field registry.
+• **If you must add fields after the first render**, call `form.validateFields` or `form.getFieldValue` after the new field appears; Ant Design will auto‑register it on the next render.</p>
+<p><strong>Takeaway:</strong> Render Ant Design form fields conditionally, not from state, to keep validation and value syncing functional.</p>
+<h2>People also ask</h2>
+<h3>Can I add a new field to an Ant Design form after the component has mounted?</h3>
+<p>Yes – render the field conditionally and let `getFieldDecorator` run on the next render; the form store will pick it up automatically.</p>
+<h3>Why does the Select value stay empty when I use the Ant Design `Select` component?</h3>
+<p>Because the field was never registered due to JSX being stored in state. Rendering the Select directly inside `render` fixes the issue.</p>
+<h3>Do I need to call `setState` to update the Select options?</h3>
+<p>Only if the options themselves change. The selected value is managed by the form, not by component state.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/57771064/ant-design-form-validation-is-not-working-and-not-updating-input-values-when-com" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

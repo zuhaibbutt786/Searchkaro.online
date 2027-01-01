@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix Visual Studio cl.exe Exit Code 2 When Installing MuJoCo for Python | LearnWithZuhaib</title>
+  <meta name="description" content="Learn how to resolve the cl.exe exit code 2 error that occurs while installing MuJoCo and running OpenAI Gym on Windows." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, python,compiler-errors,mujoco" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/fix-visual-studio-clexe-exit-code-2-when-installing-mujoco-for-python.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to compile MuJoCo on Windows?", "acceptedAnswer": {"@type": "Answer", "text": "No. Starting with MuJoCo 2.3 the official package ships pre‑compiled wheels, so a proper C++ toolchain is only required for the legacy `mujoco-py`."}}, {"@type": "Question", "name": "What does exit code 2 from cl.exe mean?", "acceptedAnswer": {"@type": "Answer", "text": "It indicates a compilation failure, usually caused by missing headers, libraries, or an incompatible SDK version."}}, {"@type": "Question", "name": "Can I use Conda instead of pip?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. `conda install -c conda-forge mujoco` will pull the pre‑built binary and set the environment variables automatically."}}, {"@type": "Question", "name": "Why does the script reference `InvertedDoublePendulum-v2`?", "acceptedAnswer": {"@type": "Answer", "text": "Gym 0.21 still uses the old naming; newer Gymnasium releases renamed it to `-v4`. Updating the package avoids deprecation warnings."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2027-01-01 · Q&A guide</p>
+    <h1>Fix Visual Studio cl.exe Exit Code 2 When Installing MuJoCo for Python</h1>
+    <p class="lead">Learn how to resolve the cl.exe exit code 2 error that occurs while installing MuJoCo and running OpenAI Gym on Windows.</p>
+    <div class="content">
+<h2>Why the Build Fails</h2>
+<p>The MuJoCo Python bindings need to compile native C++ extensions. On Windows this compilation is performed by the Microsoft C++ compiler (`cl.exe`). An exit code 2 means the compiler hit a fatal error—most often because required headers, libraries, or the correct build tools are missing. The default Build Tools 2019 package does not always include the Windows 10 SDK or the exact MSVC version that the MuJoCo source expects, leading to the failure you observed.</p>
+<h2>Install the Correct Toolchain</h2>
+<p>1. Uninstall any old &quot;Build Tools 2019&quot; that you may have installed.
+2. Download and install **Microsoft Visual Studio 2022 Build Tools** (the free version). During the installation select the &quot;Desktop development with C++&quot; workload and be sure to check:
+   - &quot;MSVC v143 – VS 2022 C++ x64/x86 build tools&quot;
+   - &quot;Windows 10 SDK (10.0.19041.0)&quot; (or a newer SDK)
+   - &quot;C++ CMake tools for Windows&quot;
+3. After installation, open a **Developer Command Prompt for VS 2022** and verify the compiler works with `cl.exe`.</p>
+<p>These steps guarantee that the header files (`Python.h`, `numpy/arrayobject.h`) and the linker can find the required libraries.</p>
+<h2>Prepare the Python Environment</h2>
+<p>Use a clean virtual environment to avoid version clashes:
+```bash
+python -m venv mujoco-env
+mujoco-env\Scripts\activate
+pip install --upgrade pip setuptools wheel
+```
+The latest MuJoCo release (2.3.0) provides pre‑compiled wheels for Windows, so you no longer need to compile `mujoco-py`. Install the official package instead of the legacy one:
+```bash
+pip install mujoco==2.3.0
+```
+If you still need `mujoco-py` for older code, install the matching version after the toolchain is ready:
+```bash
+pip install mujoco-py==2.1.2
+```</p>
+<h2>Set MuJoCo Binary Paths</h2>
+<p>Download the MuJoCo binaries from the official site and extract them, e.g., to `C:\Users\YourName\.mujoco\mjpro150`. Then tell the Python package where to find them:
+```bash
+set MUJOCO_PY_MUJOCO_PATH=C:\Users\YourName\.mujoco\mjpro150
+set MUJOCO_PY_MJKEY_PATH=C:\Users\YourName\.mujoco\mjkey.txt
+```
+On PowerShell you would use `$env:MUJOCO_PY_MUJOCO_PATH = &quot;C:\...&quot;`. After setting these variables, re‑run the script.</p>
+<p>If you are using the new `mujoco` package, the path is automatically detected when the folder is named `mujoco` and placed under `%USERPROFILE%\.mujoco`.</p>
+<h2>Run the Sample Gym Script</h2>
+<p>With the correct toolchain and MuJoCo binaries in place, the import should succeed. Here is a minimal script that works on Windows:
+```python
+import gymnasium as gym  # gymnasium is the maintained fork of gym</p>
+<p>env_name = &quot;InvertedDoublePendulum-v4&quot;  # newer version name
+env = gym.make(env_name)
+obs, info = env.reset()
+for _ in range(200):
+    env.render()
+    action = env.action_space.sample()
+    obs, reward, terminated, truncated, info = env.step(action)
+    if terminated or truncated:
+        obs, info = env.reset()
+env.close()
+```
+If you still see a `cl.exe` error, run the build command manually to capture the full compiler output:
+```bash
+python -m pip install --force-reinstall --no-binary :all: mujoco-py
+```
+The detailed log will point to the missing header or library, which you can then install via the VS Installer.</p>
+<p><strong>Takeaway:</strong> Install VS 2022 Build Tools with the C++ workload and use the new `mujoco` package to avoid compiling native extensions.</p>
+<h2>People also ask</h2>
+<h3>Do I need to compile MuJoCo on Windows?</h3>
+<p>No. Starting with MuJoCo 2.3 the official package ships pre‑compiled wheels, so a proper C++ toolchain is only required for the legacy `mujoco-py`.</p>
+<h3>What does exit code 2 from cl.exe mean?</h3>
+<p>It indicates a compilation failure, usually caused by missing headers, libraries, or an incompatible SDK version.</p>
+<h3>Can I use Conda instead of pip?</h3>
+<p>Yes. `conda install -c conda-forge mujoco` will pull the pre‑built binary and set the environment variables automatically.</p>
+<h3>Why does the script reference `InvertedDoublePendulum-v2`?</h3>
+<p>Gym 0.21 still uses the old naming; newer Gymnasium releases renamed it to `-v4`. Updating the package avoids deprecation warnings.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/70517059/error-c-program-files-x86-microsoft-visual-studio-2019-buildtools-vc-t" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>

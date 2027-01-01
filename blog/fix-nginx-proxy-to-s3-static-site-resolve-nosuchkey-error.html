@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fix Nginx Proxy to S3 Static Site: Resolve NoSuchKey Error | LearnWithZuhaib</title>
+  <meta name="description" content="When proxying a domain subpath to an S3 static website, a missing trailing slash in proxy_pass can cause a 404 NoSuchKey response." />
+  <meta name="keywords" content="programming help, stack overflow answers, coding tutorial, amazon-web-services,nginx,amazon-s3" />
+  <link rel="canonical" href="https://zuhaibbutt786.github.io/tech-blog-courses/blog/fix-nginx-proxy-to-s3-static-site-resolve-nosuchkey-error.html" />
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does the Host header need to be set for S3?", "acceptedAnswer": {"@type": "Answer", "text": "S3 website endpoints ignore the Host header, but setting it to the original domain can help with logs and analytics."}}, {"@type": "Question", "name": "Can I use a rewrite instead of proxy_pass?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, rewrite /frontend-beta/(.*) /$1 break; then proxy_pass to the S3 endpoint."}}, {"@type": "Question", "name": "Will this work with HTTPS for the S3 bucket?", "acceptedAnswer": {"@type": "Answer", "text": "S3 website endpoints support HTTPS only via CloudFront; otherwise use the bucket’s REST endpoint with HTTPS."}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="../index.html">Learn<span>With</span>Zuhaib</a>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="./" class="active">Tech Blog</a>
+        <a href="../courses/">Free Courses</a>
+        <a href="../scholarships/">Scholarships</a>
+        <a href="../jobs/">Jobs</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container article">
+    <p class="date">2027-01-01 · Q&A guide</p>
+    <h1>Fix Nginx Proxy to S3 Static Site: Resolve NoSuchKey Error</h1>
+    <p class="lead">When proxying a domain subpath to an S3 static website, a missing trailing slash in proxy_pass can cause a 404 NoSuchKey response.</p>
+    <div class="content">
+<h2>Why the 404 Appears</h2>
+<p>S3 website endpoints map the requested URI directly to a bucket key. The bucket contains index.html, but the request sent by Nginx is /frontend-beta/index.html, which does not exist.</p>
+<h2>Nginx proxy_pass Rules</h2>
+<p>If the proxy_pass URL ends without a slash, Nginx forwards the full original URI. In a location /frontend-beta/ block, the request /frontend-beta/ is sent to http://frontend-beta/frontend-beta/, producing the NoSuchKey error.</p>
+<pre><code>location /frontend-beta/ {
+    proxy_pass http://frontend-beta;   # wrong – keeps the /frontend-beta prefix
+}</code></pre>
+<h2>Correct Configuration</h2>
+<p>Add a trailing slash to the proxy_pass target so that the /frontend-beta prefix is removed before the request reaches S3.</p>
+<pre><code>location /frontend-beta/ {
+    proxy_pass http://frontend-beta/;   # correct – forwards to http://frontend-beta/
+    proxy_set_header Host $host;        # optional, keeps original host
+}</code></pre>
+<h2>Alternative Approaches</h2>
+<p>1. Serve the S3 content directly via HTTPS using the bucket’s website endpoint in a CNAME record.
+2. Use CloudFront to front‑end the bucket, which automatically handles path mapping and adds caching.</p>
+<h2>Verification Steps</h2>
+<p>1. Restart Nginx after editing.
+2. Request http://mydomain.com/frontend-beta/ in a browser.
+3. Observe that index.html loads and the 404 disappears.</p>
+<p><strong>Takeaway:</strong> Add a trailing slash to proxy_pass or adjust the location so the URI sent to S3 matches the bucket key.</p>
+<h2>People also ask</h2>
+<h3>Does the Host header need to be set for S3?</h3>
+<p>S3 website endpoints ignore the Host header, but setting it to the original domain can help with logs and analytics.</p>
+<h3>Can I use a rewrite instead of proxy_pass?</h3>
+<p>Yes, rewrite /frontend-beta/(.*) /$1 break; then proxy_pass to the S3 endpoint.</p>
+<h3>Will this work with HTTPS for the S3 bucket?</h3>
+<p>S3 website endpoints support HTTPS only via CloudFront; otherwise use the bucket’s REST endpoint with HTTPS.</p>
+<p class="note">Inspired by a public discussion on <a href="https://stackoverflow.com/questions/53752047/awss3nosuchkey-the-specified-key-does-not-exist" rel="noopener nofollow">Stack Overflow</a>. This article is an original explanation for learners.</p>
+    </div>
+    <p><a href="./">← All posts</a></p>
+  </main>
+</body>
+</html>
